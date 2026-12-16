@@ -1,0 +1,125 @@
+[
+ {
+  "id": "luong-the-vinh",
+  "name": "Lương Thế Vinh (Trạng Lường)",
+  "years": "1441–1496",
+  "origin": "Đại Việt",
+  "topics": [
+   "T5.DL",
+   "T5.STN.BON-BUOC",
+   "T5.PS.GIAI-TOAN",
+   "T5.STPPT.GIAI-TOAN"
+  ],
+  "sort": 1,
+  "highlight": "Đỗ Trạng nguyên năm 1463, đời vua Lê Thánh Tông, khi chỉ khoảng 22 tuổi.",
+  "path": "Từ nhỏ ông ham quan sát, thích đo đạc mọi thứ quanh mình. Ông chăm học và đứng đầu trong 44 người thi Đình năm đó.",
+  "contribution": "Ông được ghi nhận là người soạn sách Đại thành toán pháp. Sách dạy cộng, trừ, nhân, chia, tính diện tích ruộng, và cách đo chiều rộng sông hay chiều cao cây mà không cần trèo. Ông còn dạy toán và lo việc xây dựng cung điện, đường sá, đê điều.",
+  "folk": "Người ta kể ông cân một con voi bằng cách dắt voi lên thuyền, đánh dấu mực nước, rồi chất đá vào thuyền đến đúng vạch đó và cân số đá.",
+  "lesson": "Giỏi toán là để giúp ích cho cuộc sống quanh mình.",
+  "challenge": "Quyển sách dày 2 cm gồm 200 tờ giấy. Mỗi tờ dày bao nhiêu mi-li-mét?",
+  "source": "Báo Đại Đoàn Kết. Lưu ý: có nhà nghiên cứu cho rằng sách toán này được nhiều người biên soạn qua nhiều thời kì, nên thẻ dùng chữ \"được ghi nhận\"."
+ },
+ {
+  "id": "fibonacci",
+  "name": "Fibonacci",
+  "years": "khoảng 1170 – khoảng 1250",
+  "origin": "người Ý",
+  "topics": [
+   "T5.STP.CAU-TAO",
+   "T5.STP.DOC-VIET",
+   "T5.STN"
+  ],
+  "sort": 2,
+  "highlight": "Ông giúp châu Âu dùng các chữ số 0 đến 9, chính là chữ số em viết mỗi ngày.",
+  "path": "Ông lớn lên ở Bắc Phi, nơi cha làm việc cho các thương nhân. Ông đi nhiều nơi như Ai Cập, Syria, Hy Lạp để học cách tính toán của nhiều dân tộc.",
+  "contribution": "Cuốn sách của ông năm 1202 đưa cách viết số theo hàng (đơn vị, chục, trăm) vào châu Âu. Bài toán về đàn thỏ trong sách sinh ra dãy số nổi tiếng 1, 1, 2, 3, 5, 8…",
+  "lesson": "Học hỏi từ mọi nơi, và dám đổi cách làm cũ khi có cách tốt hơn.",
+  "challenge": "Mỗi số trong dãy 1, 1, 2, 3, 5, 8… bằng tổng hai số đứng trước. Số thứ mười là bao nhiêu?",
+  "source": "MacTutor – Fibonacci."
+ },
+ {
+  "id": "simon-stevin",
+  "name": "Simon Stevin",
+  "years": "1548–1620",
+  "origin": "người vùng Flanders (nay thuộc Bỉ)",
+  "topics": [
+   "T5.STP",
+   "T5.STPPT"
+  ],
+  "sort": 3,
+  "highlight": "Ông viết một cuốn sách mỏng 29 trang giải thích số thập phân thật dễ hiểu.",
+  "path": "Ông từng làm kế toán, thủ quỹ và nhân viên thuế, ngày nào cũng tính toán. Khoảng 35 tuổi ông mới vào đại học. Học không bao giờ là muộn.",
+  "contribution": "Cuốn sách năm 1585 của ông đưa số thập phân vào toán học châu Âu. Người Ả Rập và Trung Quốc đã dùng số thập phân từ trước, nhưng ông giúp nó lan rộng. Ông còn nghiên cứu sức ép của nước, và làm kĩ sư cối xay gió, cửa cống, bến cảng.",
+  "lesson": "Giải thích điều khó cho người khác hiểu cũng là một việc lớn.",
+  "challenge": "0,5 và 0,35, số nào lớn hơn? Vì sao?",
+  "source": "MacTutor – Stevin."
+ },
+ {
+  "id": "al-khwarizmi",
+  "name": "Al-Khwarizmi",
+  "years": "khoảng 780 – khoảng 850",
+  "origin": "nhà bác học ở Baghdad",
+  "topics": [
+   "T5.PS",
+   "T5.TSPT"
+  ],
+  "sort": 4,
+  "highlight": "Tên ông trở thành từ \"thuật toán\" (algorithm), nghĩa là cách giải theo từng bước.",
+  "path": "Ông làm việc ở \"Ngôi nhà Trí tuệ\" tại Baghdad. Ông dịch sách khoa học của người đi trước, rồi viết lại cho rõ ràng.",
+  "contribution": "Cuốn sách \"al-jabr\" của ông cho ra từ \"đại số\" (algebra). Ông viết về cách ghi số theo hàng của người Ấn Độ, cách tính diện tích, thể tích, và lập bảng toạ độ cho hơn 2.400 địa điểm.",
+  "lesson": "Làm bài theo từng bước rõ ràng thì bài khó cũng giải được.",
+  "challenge": "Viết các bước để tìm 25% của 80.",
+  "source": "MacTutor – Al-Khwarizmi."
+ },
+ {
+  "id": "hypatia",
+  "name": "Hypatia",
+  "years": "khoảng 370 – 415",
+  "origin": "nữ nhà toán học ở Alexandria, Ai Cập",
+  "topics": [],
+  "sort": 5,
+  "highlight": "Bà được xem là người phụ nữ đầu tiên có đóng góp đáng kể cho toán học.",
+  "path": "Bà học toán từ cha là nhà toán học Theon. Thời đó rất ít phụ nữ được đi học, nhưng khoảng năm 400 bà đã đứng đầu một trường học, dạy toán và triết học.",
+  "contribution": "Bà cùng cha biên soạn lại bộ sách Cơ sở của Euclid. Bà viết lời giảng cho những sách toán và thiên văn khó, giúp người sau hiểu và giữ gìn tri thức.",
+  "lesson": "Kiên trì theo đuổi điều mình yêu thích, và giúp bạn cùng hiểu bài.",
+  "challenge": "Tìm các phân số có tử và mẫu là số có một chữ số, nằm giữa 1/2 và 2/3. Em tìm được bao nhiêu phân số?",
+  "source": "MacTutor – Hypatia. Các tác phẩm của bà đã thất lạc; những gì biết về bà chủ yếu qua ghi chép của người khác."
+ },
+ {
+  "id": "archimedes",
+  "name": "Archimedes",
+  "years": "287–212 trước Công nguyên",
+  "origin": "thành Syracuse, đảo Sicily",
+  "topics": [
+   "T5.DL.THE-TICH",
+   "T5.DL.DON-VI-THE-TICH",
+   "T5.DL.HOP-CHU-NHAT",
+   "T5.DL.HINH-TRON"
+  ],
+  "sort": 6,
+  "highlight": "Ông vừa là nhà toán học vừa là nhà phát minh lớn nhất thời cổ đại.",
+  "path": "Ông say mê tìm lời giải cho cả bài toán trên giấy lẫn việc thật trong đời sống, như bơm nước hay kéo thuyền.",
+  "contribution": "Ông tính được số π nằm giữa 3 10/71 và 3 1/7, tức khoảng 3,14. Ông tìm ra thể tích hình cầu bằng 2/3 thể tích hình trụ bao quanh nó. Ông phát minh chiếc vít bơm nước và hệ ròng rọc, và tìm ra quy luật về vật nổi trong nước.",
+  "folk": "Nhà văn La Mã Vitruvius kể rằng Archimedes dùng nước để kiểm tra chiếc vương miện của nhà vua có bị pha bạc hay không, rồi reo lên \"Eureka!\", nghĩa là \"Tìm ra rồi!\". Chuyện được kể lại khoảng 200 năm sau, nên có thể có phần thêm thắt.",
+  "lesson": "Ý tưởng hay có thể đến từ những điều quan sát được hằng ngày.",
+  "challenge": "Thả một viên đá vào bình, nước dâng thêm 250 ml. Thể tích viên đá là bao nhiêu xăng-ti-mét khối?",
+  "source": "MacTutor – Archimedes; Britannica về câu chuyện vương miện."
+ },
+ {
+  "id": "euclid",
+  "name": "Euclid",
+  "years": "khoảng 325 – khoảng 265 trước Công nguyên",
+  "origin": "Alexandria, Ai Cập",
+  "topics": [
+   "T5.HH"
+  ],
+  "sort": 7,
+  "highlight": "Bộ sách Cơ sở của ông được dùng để dạy toán trong khoảng 2.000 năm.",
+  "path": "Ông dạy học ở Alexandria. Ông gom kiến thức của nhiều người đi trước, sắp xếp lại thành hệ thống, và chứng minh cẩn thận từng điều.",
+  "contribution": "Bộ sách Cơ sở gồm 13 quyển, viết về hình phẳng, về số, và về hình khối.",
+  "folk": "Nhà vua hỏi có cách nào học hình học nhanh hơn không. Euclid đáp: không có con đường riêng nào dành cho vua để học hình học.",
+  "lesson": "Muốn giỏi phải đi vững từng bậc, giống như leo từng bậc cầu thang.",
+  "challenge": "Hình chữ nhật có chu vi 24 cm. Hình nào có diện tích lớn nhất?",
+  "source": "MacTutor – Euclid. Người ta biết rất ít về cuộc đời của ông."
+ }
+]

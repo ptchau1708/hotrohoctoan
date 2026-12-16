@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Khi em trả lời sai</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#17325C}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #EEF4FB; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #13233A; display: flex; flex-direction: column; gap: 12px; padding: 18px 18px 20px; overflow: hidden">
+  <header style="display: flex; align-items: center; gap: 10px">
+    <a href="Main.dc.html" aria-label="Về Nhiệm vụ hôm nay" style="width: 44px; height: 44px; border-radius: 14px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#17325C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+    </a>
+    <div style="flex: 1">
+      <div style="font-weight: 700; font-size: 15px">So sánh số thập phân</div>
+      <div style="display: flex; gap: 5px; margin-top: 6px">
+        <div style="flex: 1; height: 6px; border-radius: 9px; background: #2463EB"></div>
+        <div style="flex: 1; height: 6px; border-radius: 9px; background: #2463EB"></div>
+        <div style="flex: 1; height: 6px; border-radius: 9px; background: #F97316"></div>
+        <div style="flex: 1; height: 6px; border-radius: 9px; background: #D5DEEA"></div>
+        <div style="flex: 1; height: 6px; border-radius: 9px; background: #D5DEEA"></div>
+      </div>
+    </div>
+    <span style="font-size: 13px; color: #52627A">3/5</span>
+  </header>
+
+  <section style="background: #FFFFFF; border-radius: 22px; padding: 16px">
+    <h1 style="margin: 0; font-size: 15px; font-weight: 600; color: #52627A">Điền dấu &gt;, &lt;, = vào chỗ chấm</h1>
+    <div style="display: flex; align-items: center; justify-content: center; gap: 14px; margin: 12px 0 14px; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 40px">
+      <span>0,25</span>
+      <span style="width: 56px; height: 56px; border-radius: 16px; border: 3px solid #EA580C; background: #FFF1E6; color: #9A3412; display: flex; align-items: center; justify-content: center">&gt;</span>
+      <span>0,3</span>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+      <button type="button" style="height: 48px; border-radius: 14px; border: 2px solid #CBD6E6; background: #FFFFFF; font-size: 22px; font-weight: 700; color: #17325C; font-family: inherit">&lt;</button>
+      <button type="button" style="height: 48px; border-radius: 14px; border: 2px solid #CBD6E6; background: #FFFFFF; font-size: 22px; font-weight: 700; color: #17325C; font-family: inherit">=</button>
+      <button type="button" aria-pressed="true" style="height: 48px; border-radius: 14px; border: 2px solid #EA580C; background: #FFF1E6; font-size: 22px; font-weight: 700; color: #9A3412; font-family: inherit">&gt;</button>
+    </div>
+  </section>
+
+  <section aria-live="polite" style="background: #FFF1E6; border-radius: 22px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px">
+    <div style="font-weight: 700; font-size: 16px; color: #9A3412">Chưa đúng rồi, mình xem lại nhé!</div>
+    <p style="margin: 0; font-size: 14px; line-height: 1.5">Do phần nguyên bằng nhau nên em so sánh hàng phần mười trước nhé: <b>2 phần mười</b> và <b>3 phần mười</b>, bên nào nhiều hơn?</p>
+    <div style="display: flex; gap: 10px">
+      <button type="button" style="flex: 1; height: 44px; border-radius: 14px; border: 0; background: #2463EB; color: #FFFFFF; font-weight: 700; font-size: 15px; font-family: inherit">Thử lại</button>
+      <button type="button" onClick="{{ showSteps }}" style="flex: 1; height: 44px; border-radius: 14px; border: 2px solid #2463EB; background: #FFFFFF; color: #1D4ED8; font-weight: 700; font-size: 15px; font-family: inherit">Xem cách khác</button>
+    </div>
+  </section>
+
+  <section aria-label="Bốn bước hỗ trợ" style="flex: 1; background: #FFFFFF; border-radius: 22px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; min-height: 0">
+    <div style="display: flex; gap: 6px">
+      <sc-for list="{{ steps }}" as="s" hint-placeholder-count="4">
+        <button type="button" onClick="{{ s.pick }}" aria-pressed="{{ s.on }}" style="{{ s.style }}">{{ s.label }}</button>
+      </sc-for>
+    </div>
+    <sc-if value="{{ isStep1 }}" hint-placeholder-val="{{ false }}">
+      <p style="margin: 0; font-size: 14px; line-height: 1.55">So sánh số thập phân: phần nguyên trước, rồi <b>hàng phần mười</b>, rồi hàng phần trăm — đi từ trái sang phải.</p>
+    </sc-if>
+    <sc-if value="{{ isStep2 }}" hint-placeholder-val="{{ true }}">
+      <p style="margin: 0; font-size: 14px; line-height: 1.45">Tô 0,25 và 0,3 trên hai lưới 100 ô. Phần nào được tô nhiều hơn?</p>
+      <div style="display: flex; justify-content: space-around; align-items: flex-start">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px">
+          <div style="display: grid; grid-template-columns: repeat(10, 9px); gap: 2px" role="img" aria-label="Lưới 100 ô tô 25 ô">
+            <sc-for list="{{ gridA }}" as="c" hint-placeholder-count="100"><div style="{{ c }}"></div></sc-for>
+          </div>
+          <span style="font-weight: 700; font-size: 15px">0,25 = 25 ô</span>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 6px">
+          <div style="display: grid; grid-template-columns: repeat(10, 9px); gap: 2px" role="img" aria-label="Lưới 100 ô tô 30 ô">
+            <sc-for list="{{ gridB }}" as="c" hint-placeholder-count="100"><div style="{{ c }}"></div></sc-for>
+          </div>
+          <span style="font-weight: 700; font-size: 15px">0,3 = 30 ô</span>
+        </div>
+      </div>
+    </sc-if>
+    <sc-if value="{{ isStep3 }}" hint-placeholder-val="{{ false }}">
+      <p style="margin: 0; font-size: 14px; line-height: 1.55">Viết 0,3 thành <b>0,30</b>. So sánh 0,25 và 0,30: 25 phần trăm &lt; 30 phần trăm. Vậy <b>0,25 &lt; 0,3</b>.</p>
+    </sc-if>
+    <sc-if value="{{ isStep4 }}" hint-placeholder-val="{{ false }}">
+      <p style="margin: 0; font-size: 14px; line-height: 1.55">Em tự làm: 0,4 … 0,38 · 1,7 … 1,65 · 0,09 … 0,1</p>
+    </sc-if>
+    <div style="margin-top: auto; font-size: 12px; color: #52627A">Hỗ trợ theo mã SO-SANH-STP-THEO-DO-DAI · do thầy/cô nạp và tổ chuyên môn duyệt</div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { step: 2 }; }
+  renderVals() {
+    const step = this.state.step;
+    const labels = ['1 Nhắc lại', '2 Đồ dùng', '3 Làm mẫu', '4 Tự làm'];
+    const steps = labels.map((label, i) => {
+      const on = step === i + 1;
+      return {
+        label, on,
+        pick: () => this.setState({ step: i + 1 }),
+        style: 'flex: 1; height: 44px; border-radius: 12px; font-family: inherit; font-size: 12px; font-weight: 700; padding: 0 2px; '
+          + (on ? 'border: 0; background: #17325C; color: #FFFFFF' : 'border: 2px solid #DDE5F0; background: #FFFFFF; color: #17325C'),
+      };
+    });
+    const cell = (filled) => 'width: 9px; height: 9px; border-radius: 2px; background: ' + (filled ? '#2463EB' : '#E3EAF4');
+    // tô theo cột: mỗi cột 10 ô = 1 phần mười, nên 0,25 = 2 cột + 5 ô, 0,3 = 3 cột
+    const theoCot = (n) => Array.from({ length: 100 }, (_, i) => cell((i % 10) * 10 + Math.floor(i / 10) < n));
+    const gridA = theoCot(25);
+    const gridB = theoCot(30);
+    return {
+      steps, gridA, gridB,
+      isStep1: step === 1, isStep2: step === 2, isStep3: step === 3, isStep4: step === 4,
+      showSteps: () => this.setState({ step: 1 }),
+    };
+  }
+}
+</script>
+</body>
+</html>

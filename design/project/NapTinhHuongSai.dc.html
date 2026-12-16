@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Nạp tình huống sai từ Excel</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#17325C}
+.t{border-collapse: separate; border-spacing: 0; overflow: clip}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom: 0}
+</style>
+</helmet>
+<div style="min-height: 100vh; box-sizing: border-box; background: #EEF4FB; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #13233A">
+  <header style="background: #17325C; color: #FFFFFF">
+    <div style="max-width: 1360px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px">
+      <div style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 22px">Hỗ trợ học toán <span style="font-weight: 600; font-size: 15px; color: #C9D7EE">· Giáo viên</span></div>
+      <nav aria-label="Mục giáo viên" style="display: flex; flex-wrap: wrap; gap: 4px; flex: 1">
+        <a href="BangDieuKhienGV.dc.html" style="color: #DCE6F5; text-decoration: none; font-weight: 600; padding: 10px 14px">Tổng quan</a>
+        <a href="BangDieuKhienGV.dc.html" style="color: #DCE6F5; text-decoration: none; font-weight: 600; padding: 10px 14px">Giao bài</a>
+        <a href="NapTinhHuongSai.dc.html" style="color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 10px 14px; border-radius: 10px; background: #2A4A7A">Ngân hàng</a>
+        <a href="BangDieuKhienGV.dc.html" style="color: #DCE6F5; text-decoration: none; font-weight: 600; padding: 10px 14px">Cài đặt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main style="max-width: 1360px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 20px">
+    <div>
+      <div style="font-size: 13px; color: #52627A">Ngân hàng tình huống › Nạp từ file Excel</div>
+      <h1 style="margin: 4px 0 0; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 32px; line-height: 1.15">Nạp lỗi sai thực tế và hướng dẫn hỗ trợ</h1>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px">
+      <div style="display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 99px; font-size: 14px; font-weight: 700; background: #17325C; color: #FFFFFF"><span style="width: 24px; height: 24px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; background: #FFFFFF; color: #17325C; font-size: 13px">1</span>Tải file mẫu</div><div style="display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 99px; font-size: 14px; font-weight: 700; background: #17325C; color: #FFFFFF"><span style="width: 24px; height: 24px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; background: #FFFFFF; color: #17325C; font-size: 13px">2</span>Điền và chọn file</div><div style="display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 99px; font-size: 14px; font-weight: 700; background: #2463EB; color: #FFFFFF"><span style="width: 24px; height: 24px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; background: #FFFFFF; color: #17325C; font-size: 13px">3</span>App kiểm tra</div><div style="display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 99px; font-size: 14px; font-weight: 700; background: #FFFFFF; color: #52627A; border: 2px solid #DDE5F0"><span style="width: 24px; height: 24px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; background: #FFFFFF; color: #17325C; font-size: 13px">4</span>Tổ chuyên môn duyệt</div>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <section style="background: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center">
+            <div>
+              <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 22px; font-weight: 800">Kết quả kiểm tra</h2>
+              <div style="font-size: 14px; color: #52627A">Mau-nap-tinh-huong-sai.xlsx · trang "Tình huống sai" · 14 dòng</div>
+            </div>
+            <button type="button" style="height: 44px; padding: 0 16px; border-radius: 12px; border: 2px solid #2463EB; background: #FFFFFF; color: #1D4ED8; font-family: inherit; font-weight: 700; font-size: 14px">Chọn lại file</button>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; font-weight: 600">
+            <span style="background: #E7EDF5; border-radius: 99px; padding: 6px 12px">10 dòng hợp lệ</span>
+            <span style="background: #FDE2E2; color: #991B1B; border-radius: 99px; padding: 6px 12px">2 lỗi</span>
+            <span style="background: #FFF1E6; color: #9A3412; border-radius: 99px; padding: 6px 12px">3 cảnh báo</span>
+            <span style="background: #F3F5F8; color: #52627A; border-radius: 99px; padding: 6px 12px">2 dòng "Ví dụ" bỏ qua</span>
+          </div>
+          <div style="overflow-x: auto">
+            <table class="t" style="width: 100%; min-width: 640px; font-size: 14px">
+              <thead><tr>
+                <th scope="col" style="width: 8%; text-align: left; padding: 8px 12px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Dòng Excel</th>
+                <th scope="col" style="width: 26%; text-align: left; padding: 8px 12px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Cột</th>
+                <th scope="col" style="width: 12%; text-align: left; padding: 8px 12px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Mức</th>
+                <th scope="col" style="width: 54%; text-align: left; padding: 8px 12px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Cần làm</th>
+              </tr></thead>
+              <tbody>
+<tr><th scope="row" style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 700">5</th><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4">Bước 3 – Làm mẫu cùng em</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 3px 9px; border-radius: 99px; font-size: 12px; font-weight: 700; background: #FDE2E2; color: #991B1B">Lỗi</span></td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; color: #34445C">Ô bắt buộc đang trống</td></tr>
+<tr><th scope="row" style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 700">9</th><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4">Gợi ý ngắn cho học sinh</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 3px 9px; border-radius: 99px; font-size: 12px; font-weight: 700; background: #FDE2E2; color: #991B1B">Lỗi</span></td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; color: #34445C">Gợi ý dài 163 kí tự, tối đa 150</td></tr>
+<tr><th scope="row" style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 700">3</th><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4">Mã sai lầm</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 3px 9px; border-radius: 99px; font-size: 12px; font-weight: 700; background: #FFF1E6; color: #9A3412">Cảnh báo</span></td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; color: #34445C">Mã mới THUONG-THIEU-SO-0 sẽ vào danh sách chờ tổ chuyên môn duyệt; chưa gửi sang OPEN-EDU</td></tr>
+<tr><th scope="row" style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 700">11</th><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4">Dấu hiệu nhận biết</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 3px 9px; border-radius: 99px; font-size: 12px; font-weight: 700; background: #FFF1E6; color: #9A3412">Cảnh báo</span></td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; color: #34445C">Có thể đang ghi tên người. Không ghi tên học sinh trong ngân hàng.</td></tr>
+<tr><th scope="row" style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 700">12</th><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4">Đồ dùng (học liệu ảo)</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 3px 9px; border-radius: 99px; font-size: 12px; font-weight: 700; background: #FFF1E6; color: #9A3412">Cảnh báo</span></td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; color: #34445C">Đồ dùng chưa có trong app — sẽ hiện như chữ, không mở được đồ dùng ảo</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; background: #F6F8FB; border-radius: 14px; padding: 12px 14px">
+            <button type="button" disabled style="height: 48px; padding: 0 20px; border-radius: 12px; border: 0; background: #B8C4D6; color: #FFFFFF; font-family: inherit; font-weight: 700; font-size: 15px">Nạp 10 dòng</button>
+            <div style="flex: 1 1 280px; font-size: 14px; line-height: 1.45">Còn <b>2 lỗi</b> nên <b>chưa dòng nào được ghi</b>. Sửa dòng 5 và 9 trong Excel rồi chọn lại file. Cảnh báo không chặn việc nạp.</div>
+          </div>
+        </section>
+
+        <section style="background: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+          <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 22px; font-weight: 800">File mẫu</h2>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px">
+          <div style="border: 2px solid #DDE5F0; border-radius: 14px; padding: 12px; display: flex; gap: 12px; align-items: center">
+            <div style="width: 40px; height: 40px; border-radius: 10px; background: #DCE8FD; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"></path><path d="M9 10h6M9 14h6M9 18h3"></path></svg></div>
+            <div style="flex: 1; min-width: 0"><div style="font-weight: 700; font-size: 14px">Mẫu tình huống sai &amp; hướng dẫn</div><div style="font-size: 12px; color: #52627A">Tình huống sai + 4 bước hỗ trợ, sổ lỗi sai thực tế</div></div>
+            <a href="#" style="font-weight: 700; font-size: 14px; padding: 10px 4px; flex: none">Tải về</a>
+          </div>
+          <div style="border: 2px solid #DDE5F0; border-radius: 14px; padding: 12px; display: flex; gap: 12px; align-items: center">
+            <div style="width: 40px; height: 40px; border-radius: 10px; background: #DCE8FD; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"></path><path d="M9 10h6M9 14h6M9 18h3"></path></svg></div>
+            <div style="flex: 1; min-width: 0"><div style="font-weight: 700; font-size: 14px">Mẫu câu hỏi</div><div style="font-size: 12px; color: #52627A">Có dạng bài máy: app tự đoán đáp án sai</div></div>
+            <a href="#" style="font-weight: 700; font-size: 14px; padding: 10px 4px; flex: none">Tải về</a>
+          </div>
+          <div style="border: 2px solid #DDE5F0; border-radius: 14px; padding: 12px; display: flex; gap: 12px; align-items: center">
+            <div style="width: 40px; height: 40px; border-radius: 10px; background: #DCE8FD; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"></path><path d="M9 10h6M9 14h6M9 18h3"></path></svg></div>
+            <div style="flex: 1; min-width: 0"><div style="font-weight: 700; font-size: 14px">72 câu sàng lọc lớp 5</div><div style="font-size: 12px; color: #52627A">Điền sẵn theo mẫu câu hỏi, chờ duyệt</div></div>
+            <a href="#" style="font-weight: 700; font-size: 14px; padding: 10px 4px; flex: none">Tải về</a>
+          </div>
+          </div>
+        </section>
+      </div>
+
+      <aside style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+        <section style="background: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+          <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 20px; font-weight: 800">App sẽ áp dụng thế nào</h2>
+          <div style="font-size: 13px; color: #52627A">Xem trước dòng 3 · mã THUONG-THIEU-SO-0</div>
+          <div style="background: #FFF1E6; border-radius: 14px; padding: 10px 12px; font-size: 14px; line-height: 1.45"><b style="color: #9A3412">Em trả lời 1,6 cho 4,24 : 4</b><br>Mỗi lần hạ một chữ số mà chưa chia được thì viết 0 vào thương rồi mới hạ tiếp nhé!</div>
+          <ol style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.5; display: flex; flex-direction: column; gap: 4px">
+            <li><b>Nhắc lại:</b> mỗi lần hạ một chữ số, thương có thêm một chữ số.</li>
+            <li><b>Đồ dùng:</b> chia tiền ảo 4 đồng 2 hào 4 xu cho 4 bạn.</li>
+            <li><b>Làm mẫu:</b> 4,24 : 4 = 1,06 từng bước.</li>
+            <li><b>Em tự làm:</b> 6,18 : 6 · 9,45 : 9 · 3,21 : 3</li>
+          </ol>
+          <div style="font-size: 13px; color: #34445C; background: #EEF4FB; border-radius: 12px; padding: 8px 10px">Dùng cho mọi câu có đáp án sai mang mã này, kể cả câu app tự đoán.</div>
+        </section>
+
+        <section style="background: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 8px">
+          <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 20px; font-weight: 800">Quy tắc nhanh</h2>
+          <ul style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.55">
+            <li>Cột có dấu * là bắt buộc.</li>
+            <li>Số thập phân viết dấu phẩy: 1,06.</li>
+            <li>Không ghi tên học sinh, chỉ ghi số em mắc.</li>
+            <li>Mã mới: CHỮ IN HOA không dấu, vd THUONG-THIEU-SO-0.</li>
+            <li>Trùng mã và ví dụ thì cập nhật, không nhân đôi.</li>
+          </ul>
+        </section>
+
+        <section style="background: #17325C; color: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 6px">
+          <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 20px; font-weight: 800">Sau khi nạp</h2>
+          <div style="font-size: 14px; line-height: 1.5; color: #DCE6F5">Các dòng vào hàng <b style="color: #FFFFFF">Chờ duyệt</b>. Tổ trưởng duyệt xong, học sinh mới thấy gợi ý và 4 bước. Mã mới chỉ ghi sang hồ sơ OPEN-EDU khi quản trị thêm mã vào OPEN-EDU.</div>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

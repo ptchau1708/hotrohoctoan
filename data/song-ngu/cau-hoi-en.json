@@ -1,0 +1,509 @@
+{
+ "quyUoc": "Dấu chấm thập phân; ÷ cho phép chia; tách nghìn bằng dấu cách.",
+ "cau": [
+  {
+   "ma": "PS-RG-1",
+   "vi": "Rút gọn phân số 12/18 thành phân số tối giản.",
+   "en": "Simplify the fraction 12/18 to simplest form.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-RG-2",
+   "vi": "Rút gọn phân số 24/36 thành phân số tối giản.",
+   "en": "Simplify the fraction 24/36 to simplest form.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-RG-3",
+   "vi": "Lớp 5A có 60 bạn, trong đó 45 bạn thích đá cầu. Viết phân số tối giản chỉ số bạn thích đá cầu so với cả lớp.",
+   "en": "Class 5A has 60 students. 45 of them like shuttlecock kicking. Write a fraction in simplest form for the students who like shuttlecock kicking out of the whole class.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-QD-1",
+   "vi": "Điền dấu >, <, = : 3/4 … 3/8",
+   "en": "Write >, < or = : 3/4 … 3/8",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-QD-2",
+   "vi": "Tìm số thích hợp: 2/3 = …/12",
+   "en": "Find the missing number: 2/3 = …/12",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-QD-3",
+   "vi": "An đã đọc 5/6 cuốn truyện, Bình đọc 7/12 cuốn truyện như thế. Điền dấu >, <, = : 5/6 … 7/12",
+   "en": "An has read 5/6 of a storybook. Binh has read 7/12 of the same storybook. Write >, < or = : 5/6 … 7/12",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-HS-1",
+   "vi": "Viết hỗn số 2 1/3 thành phân số.",
+   "en": "Write the mixed number 2 1/3 as a fraction.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-HS-2",
+   "vi": "Viết hỗn số 3 2/5 thành phân số.",
+   "en": "Write the mixed number 3 2/5 as a fraction.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-HS-3",
+   "vi": "Một sợi dây dài 4 3/10 m. Viết độ dài sợi dây dưới dạng phân số thập phân (đơn vị mét).",
+   "en": "A rope is 4 3/10 m long. Write the length of the rope as a decimal fraction (in meters).",
+   "donViEn": "m",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-4PT-1",
+   "vi": "Tính: 1/4 + 3/8",
+   "en": "Calculate: 1/4 + 3/8",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-4PT-2",
+   "vi": "Tính: 5/6 − 1/3",
+   "en": "Calculate: 5/6 − 1/3",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-4PT-3",
+   "vi": "Tính: 2/3 : 4/5",
+   "en": "Calculate: 2/3 ÷ 4/5",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-KM-1",
+   "vi": "Tính: 1/2 + 1/3",
+   "en": "Calculate: 1/2 + 1/3",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-KM-2",
+   "vi": "Tính: 2/3 + 1/4",
+   "en": "Calculate: 2/3 + 1/4",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-KM-3",
+   "vi": "Tính: 3/4 − 2/5",
+   "en": "Calculate: 3/4 − 2/5",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-GT-1",
+   "vi": "Mẹ mua 3/4 kg đường, đã dùng 1/2 kg. Hỏi còn lại bao nhiêu ki-lô-gam đường?",
+   "en": "Mom bought 3/4 kg of sugar and used 1/2 kg. How many kilograms of sugar are left?",
+   "donViEn": "kg",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-GT-2",
+   "vi": "Buổi sáng cửa hàng bán 2/5 số gạo, buổi chiều bán 1/3 số gạo. Cả hai buổi bán được mấy phần số gạo?",
+   "en": "In the morning, a shop sold 2/5 of its rice. In the afternoon, it sold 1/3 of its rice. What fraction of the rice did it sell in both parts of the day?",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-GT-3",
+   "vi": "Một tấm vải dài 2/3 m được cắt thành các mảnh, mỗi mảnh dài 2/9 m. Cắt được bao nhiêu mảnh?",
+   "en": "A piece of cloth is 2/3 m long. It is cut into pieces that are each 2/9 m long. How many pieces are there?",
+   "donViEn": "pieces",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-DV-1",
+   "vi": "Viết số thập phân gồm: 3 đơn vị, 7 phần trăm.",
+   "en": "Write the decimal that has 3 ones and 7 hundredths.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-DV-2",
+   "vi": "Viết số thập phân gồm: 25 đơn vị, 4 phần nghìn.",
+   "en": "Write the decimal that has 25 ones and 4 thousandths.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-DV-3",
+   "vi": "Viết số thập phân: \"không phẩy năm trăm linh tám\" (0 đơn vị, 5 phần mười, 8 phần nghìn).",
+   "en": "Write the decimal \"zero point five zero eight\" (0 ones, 5 tenths, 8 thousandths).",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-CT-1",
+   "vi": "Chữ số 9 trong số 52,9 có giá trị là bao nhiêu?",
+   "en": "What is the value of the digit 9 in 52.9?",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-CT-2",
+   "vi": "Chữ số 7 trong số 3,475 có giá trị là bao nhiêu?",
+   "en": "What is the value of the digit 7 in 3.475?",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-CT-3",
+   "vi": "Chữ số 6 trong số 108,36 có giá trị là bao nhiêu?",
+   "en": "What is the value of the digit 6 in 108.36?",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-SS-1",
+   "vi": "Điền dấu >, <, = : 0,25 … 0,3",
+   "en": "Write >, < or = : 0.25 … 0.3",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-SS-2",
+   "vi": "Điền dấu >, <, = : 2,5 … 2,45",
+   "en": "Write >, < or = : 2.5 … 2.45",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-SS-3",
+   "vi": "Bạn Nam nhảy xa được 0,7 m, bạn Hà nhảy được 0,65 m. Điền dấu >, <, = : 0,7 … 0,65",
+   "en": "Nam jumped 0.7 m. Ha jumped 0.65 m. Write >, < or = : 0.7 … 0.65",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-SX-1",
+   "vi": "Xếp các số theo thứ tự từ bé đến lớn: 0,5; 0,45; 0,6",
+   "en": "Order the numbers from least to greatest: 0.5; 0.45; 0.6",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-SX-2",
+   "vi": "Xếp các số theo thứ tự từ bé đến lớn: 3,2; 3,15; 3,09",
+   "en": "Order the numbers from least to greatest: 3.2; 3.15; 3.09",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-SX-3",
+   "vi": "Bốn bạn chạy 100 m hết: 1,08 phút; 1,8 phút; 1,75 phút; 1,5 phút. Xếp thời gian từ bé đến lớn.",
+   "en": "Four children ran 100 m. Their times were 1.08 minutes, 1.8 minutes, 1.75 minutes and 1.5 minutes. Order the times from least to greatest.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-SD-1",
+   "vi": "Viết số thập phân thích hợp: 3 m 5 cm = … m",
+   "en": "Write the missing decimal: 3 m 5 cm = … m",
+   "donViEn": "m",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-SD-2",
+   "vi": "Viết số thập phân thích hợp: 4 kg 25 g = … kg",
+   "en": "Write the missing decimal: 4 kg 25 g = … kg",
+   "donViEn": "kg",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-SD-3",
+   "vi": "Một gói bánh nặng 450 g. Viết khối lượng gói bánh dưới dạng số thập phân với đơn vị ki-lô-gam.",
+   "en": "A pack of cakes weighs 450 g. Write its mass as a decimal in kilograms.",
+   "donViEn": "kg",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-LT-1",
+   "vi": "Làm tròn số 3,46 đến hàng phần mười.",
+   "en": "Round 3.46 to the nearest tenth.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-LT-2",
+   "vi": "Làm tròn số 12,58 đến số tự nhiên gần nhất.",
+   "en": "Round 12.58 to the nearest whole number.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-LT-3",
+   "vi": "Quãng đường từ nhà Lan đến trường dài 5,678 km. Làm tròn số đó đến hàng phần trăm.",
+   "en": "The road from Lan's house to school is 5.678 km long. Round this number to the nearest hundredth.",
+   "donViEn": "km",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-CT-1",
+   "vi": "Đặt tính rồi tính: 3,5 + 1,25",
+   "en": "Write it in columns, then calculate: 3.5 + 1.25",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-CT-2",
+   "vi": "Đặt tính rồi tính: 15 + 2,7",
+   "en": "Write it in columns, then calculate: 15 + 2.7",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-CT-3",
+   "vi": "Đặt tính rồi tính: 7,25 − 2,5",
+   "en": "Write it in columns, then calculate: 7.25 − 2.5",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-N-1",
+   "vi": "Tính: 1,2 × 3",
+   "en": "Calculate: 1.2 × 3",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-N-2",
+   "vi": "Tính: 4,6 × 1,5",
+   "en": "Calculate: 4.6 × 1.5",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-N-3",
+   "vi": "Tính: 2,5 × 0,12",
+   "en": "Calculate: 2.5 × 0.12",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-C-1",
+   "vi": "Tính: 4,5 : 0,5",
+   "en": "Calculate: 4.5 ÷ 0.5",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-C-2",
+   "vi": "Tính: 7,2 : 2,4",
+   "en": "Calculate: 7.2 ÷ 2.4",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-C-3",
+   "vi": "Tính: 6 : 0,25",
+   "en": "Calculate: 6 ÷ 0.25",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-10-1",
+   "vi": "Tính nhẩm: 2,5 × 10",
+   "en": "Use mental math: 2.5 × 10",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-10-2",
+   "vi": "Tính nhẩm: 0,72 × 100",
+   "en": "Use mental math: 0.72 × 100",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-10-3",
+   "vi": "Tính nhẩm: 34,5 : 100",
+   "en": "Use mental math: 34.5 ÷ 100",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-TC-1",
+   "vi": "Tính bằng cách thuận tiện: 2,75 + 4,6 + 7,25",
+   "en": "Calculate in a convenient way: 2.75 + 4.6 + 7.25",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-TC-2",
+   "vi": "Tính bằng cách thuận tiện: 4,7 × 2,5 + 4,7 × 7,5",
+   "en": "Calculate in a convenient way: 4.7 × 2.5 + 4.7 × 7.5",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-TC-3",
+   "vi": "Tính bằng cách thuận tiện: 1,25 × 3,6 × 8",
+   "en": "Calculate in a convenient way: 1.25 × 3.6 × 8",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-GT-1",
+   "vi": "Can thứ nhất có 2,75 l dầu, can thứ hai có 1,5 l dầu. Cả hai can có bao nhiêu lít dầu?",
+   "en": "The first can has 2.75 l of oil. The second can has 1.5 l of oil. How many liters of oil are there in both cans?",
+   "donViEn": "l",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-GT-2",
+   "vi": "1 m thanh sắt nặng 2,4 kg. Hỏi 0,5 m thanh sắt đó nặng bao nhiêu ki-lô-gam?",
+   "en": "1 m of an iron bar weighs 2.4 kg. How many kilograms does 0.5 m of the same bar weigh?",
+   "donViEn": "kg",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STPPT-GT-3",
+   "vi": "Có 9 l nước mía rót đều vào các chai, mỗi chai 0,75 l. Rót được bao nhiêu chai?",
+   "en": "9 l of sugarcane juice is poured equally into bottles. Each bottle holds 0.75 l. How many bottles are filled?",
+   "donViEn": "bottles",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-NB-1",
+   "vi": "Viết tỉ số của 3 và 4.",
+   "en": "Write the ratio of 3 to 4.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-NB-2",
+   "vi": "Lớp 5B có 12 bạn nam và 15 bạn nữ. Viết tỉ số của số bạn nữ và số bạn nam.",
+   "en": "Class 5B has 12 boys and 15 girls. Write the ratio of the number of girls to the number of boys.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-NB-3",
+   "vi": "Trong hộp có 5 viên bi xanh và 3 viên bi đỏ. Viết tỉ số của số bi xanh và số bi trong hộp.",
+   "en": "A box has 5 blue marbles and 3 red marbles. Write the ratio of the number of blue marbles to the number of marbles in the box.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-BD-1",
+   "vi": "Bản đồ tỉ lệ 1 : 500. Đoạn thẳng 4 cm trên bản đồ ứng với độ dài thật bao nhiêu mét?",
+   "en": "A map has a scale of 1 : 500. A line 4 cm long on the map stands for how many meters in real life?",
+   "donViEn": "m",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-BD-2",
+   "vi": "Bản đồ tỉ lệ 1 : 1 000 000. Quãng đường dài 5 cm trên bản đồ. Độ dài thật là bao nhiêu ki-lô-mét?",
+   "en": "A map has a scale of 1 : 1 000 000. A road is 5 cm long on the map. How many kilometers long is it in real life?",
+   "donViEn": "km",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-BD-3",
+   "vi": "Bản đồ tỉ lệ 1 : 100 000. Đoạn đường trên bản đồ dài 2,5 cm. Độ dài thật là bao nhiêu ki-lô-mét?",
+   "en": "A map has a scale of 1 : 100 000. A road is 2.5 cm long on the map. How many kilometers long is it in real life?",
+   "donViEn": "km",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-THT-1",
+   "vi": "Tổng của hai số là 60. Tỉ số của số bé và số lớn là 2/3. Tìm số bé.",
+   "en": "The sum of two numbers is 60. The ratio of the smaller number to the greater number is 2/3. Find the smaller number.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-THT-2",
+   "vi": "Hiệu của hai số là 20. Tỉ số của số bé và số lớn là 2/3. Tìm số lớn.",
+   "en": "The difference of two numbers is 20. The ratio of the smaller number to the greater number is 2/3. Find the greater number.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-THT-3",
+   "vi": "Hai lớp thu được 120 kg giấy vụn. Số giấy lớp 5A bằng 3/5 số giấy lớp 5B. Hỏi lớp 5B thu được bao nhiêu ki-lô-gam?",
+   "en": "Two classes collected 120 kg of waste paper. Class 5A collected 3/5 as much paper as Class 5B. How many kilograms did Class 5B collect?",
+   "donViEn": "kg",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-PT-1",
+   "vi": "Tìm tỉ số phần trăm của 15 và 60.",
+   "en": "Find the percent ratio of 15 to 60.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-PT-2",
+   "vi": "Tìm tỉ số phần trăm của 18 và 24.",
+   "en": "Find the percent ratio of 18 to 24.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-PT-3",
+   "vi": "Lớp 5C có 40 bạn, 14 bạn được khen thưởng. Số bạn được khen thưởng chiếm bao nhiêu phần trăm số bạn cả lớp?",
+   "en": "Class 5C has 40 students. 14 students got an award. What percent of the class got an award?",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-GT-1",
+   "vi": "Tìm 20% của 150.",
+   "en": "Find 20% of 150.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-GT-2",
+   "vi": "Một vườn có 80 cây, trong đó 15% là cây cam. Vườn có bao nhiêu cây cam?",
+   "en": "A garden has 80 trees. 15% of them are orange trees. How many orange trees are there?",
+   "donViEn": "trees",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-GT-3",
+   "vi": "Một chiếc cặp giá 200 000 đồng. Cửa hàng giảm giá 10%, tuần sau lại tăng 10% so với giá đã giảm. Giá chiếc cặp lúc sau là bao nhiêu đồng?",
+   "en": "A school bag costs 200 000 dong. The shop lowers the price by 10%. The next week, it raises the new price by 10%. What is the final price of the bag in dong?",
+   "donViEn": "dong",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-MT-1",
+   "vi": "Dùng máy tính cầm tay, tìm tỉ số phần trăm của 45 và 120.",
+   "en": "Use a calculator to find the percent ratio of 45 to 120.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-MT-2",
+   "vi": "Dùng máy tính cầm tay, tìm 12% của 2 500.",
+   "en": "Use a calculator to find 12% of 2 500.",
+   "donViEn": null,
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TS-MT-3",
+   "vi": "Một trường có 1 250 học sinh. Năm nay số học sinh tăng 8%. Dùng máy tính cầm tay, tính số học sinh năm nay.",
+   "en": "A school has 1 250 students. This year the number of students increases by 8%. Use a calculator to find the number of students this year.",
+   "donViEn": "students",
+   "trangThai": "cho-duyet"
+  }
+ ]
+}

@@ -1,0 +1,1573 @@
+{
+ "nguon": "Thuật ngữ tiếng Anh đối chiếu với Bennett, A. B., Burton, L. J., & Nelson, L. T. (2012). Mathematics for Elementary Teachers: A Conceptual Approach (9th ed.). McGraw-Hill. ISBN 978-0-07-351957-9. Câu ví dụ do nhóm soạn.",
+ "chuDe": {
+  "chung": {
+   "vi": "Từ dùng chung",
+   "en": "General words",
+   "kiNang": []
+  },
+  "PS": {
+   "vi": "Phân số",
+   "en": "Fractions",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ]
+  },
+  "STP": {
+   "vi": "Số thập phân",
+   "en": "Decimals",
+   "kiNang": [
+    "T5.STP"
+   ]
+  },
+  "STPPT": {
+   "vi": "Phép tính với số thập phân",
+   "en": "Operations with decimals",
+   "kiNang": [
+    "T5.STPPT"
+   ]
+  },
+  "TSPT": {
+   "vi": "Tỉ số và tỉ số phần trăm",
+   "en": "Ratio and percent",
+   "kiNang": [
+    "T5.TSPT"
+   ]
+  },
+  "DL": {
+   "vi": "Đo lường",
+   "en": "Measurement",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ]
+  }
+ },
+ "quyUoc": [
+  {
+   "noiDung": "Dấu thập phân",
+   "vi": "0,25 (dấu phẩy)",
+   "en": "0.25 (decimal point)"
+  },
+  {
+   "noiDung": "Tách nhóm ba chữ số",
+   "vi": "1 250; 200 000 (dấu cách)",
+   "en": "1 250; 200 000 (app dùng dấu cách, không dùng dấu phẩy để tránh nhầm với dấu thập phân)"
+  },
+  {
+   "noiDung": "Phép chia",
+   "vi": "12 : 3",
+   "en": "12 ÷ 3"
+  },
+  {
+   "noiDung": "Tỉ số",
+   "vi": "3 : 4 hoặc 3/4",
+   "en": "3 : 4 or 3/4 (read: 3 to 4)"
+  },
+  {
+   "noiDung": "Hỗn số",
+   "vi": "2 1/3 (đọc: hai và một phần ba)",
+   "en": "2 1/3 (read: two and one third)"
+  },
+  {
+   "noiDung": "Lít",
+   "vi": "l",
+   "en": "L hoặc l (app giữ l như SGK)"
+  }
+ ],
+ "tu": [
+  {
+   "ma": "TV-001",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "tính",
+   "en": "calculate",
+   "viDuEn": "Calculate 3.5 + 1.25.",
+   "viDuVi": "Tính 3,5 + 1,25.",
+   "doiChieuSach": {
+    "cumTim": "calculate",
+    "soLanXuatHien": 40,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-002",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "tính nhẩm",
+   "en": "mental calculation (mental math)",
+   "viDuEn": "Use mental math: 2.5 × 10.",
+   "viDuVi": "Tính nhẩm: 2,5 × 10.",
+   "doiChieuSach": {
+    "cumTim": "mental calculation",
+    "soLanXuatHien": 80,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-003",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "đặt tính rồi tính",
+   "en": "write it in columns, then calculate",
+   "viDuEn": "Write it in columns, then calculate.",
+   "viDuVi": "Đặt tính rồi tính.",
+   "doiChieuSach": {
+    "cumTim": "line up the decimal",
+    "soLanXuatHien": 0,
+    "coTrongMucTraCuu": false,
+    "ghiChu": "Không có trong sách; là cách nói thông dụng trong sách giáo khoa tiếng Anh tiểu học, cần giáo viên tiếng Anh duyệt."
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-004",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "tổng",
+   "en": "sum",
+   "viDuEn": "The sum of 2 and 3 is 5.",
+   "viDuVi": "Tổng của 2 và 3 là 5.",
+   "doiChieuSach": {
+    "cumTim": "sum",
+    "soLanXuatHien": 675,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-005",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "hiệu",
+   "en": "difference",
+   "viDuEn": "The difference of 7 and 4 is 3.",
+   "viDuVi": "Hiệu của 7 và 4 là 3.",
+   "doiChieuSach": {
+    "cumTim": "difference",
+    "soLanXuatHien": 269,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-006",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "tích",
+   "en": "product",
+   "viDuEn": "The product of 4 and 5 is 20.",
+   "viDuVi": "Tích của 4 và 5 là 20.",
+   "doiChieuSach": {
+    "cumTim": "product",
+    "soLanXuatHien": 406,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-007",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "thương",
+   "en": "quotient",
+   "viDuEn": "The quotient of 12 and 3 is 4.",
+   "viDuVi": "Thương của 12 và 3 là 4.",
+   "doiChieuSach": {
+    "cumTim": "quotient",
+    "soLanXuatHien": 213,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-008",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "số hạng",
+   "en": "addend",
+   "viDuEn": "In 2 + 3, the addends are 2 and 3.",
+   "viDuVi": "Trong 2 + 3, các số hạng là 2 và 3.",
+   "doiChieuSach": {
+    "cumTim": "addend",
+    "soLanXuatHien": 22,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-009",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "thừa số",
+   "en": "factor",
+   "viDuEn": "In 4 × 5, the factors are 4 and 5.",
+   "viDuVi": "Trong 4 × 5, các thừa số là 4 và 5.",
+   "doiChieuSach": {
+    "cumTim": "factor",
+    "soLanXuatHien": 588,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-010",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "số bị chia",
+   "en": "dividend",
+   "viDuEn": "In 12 ÷ 3, the dividend is 12.",
+   "viDuVi": "Trong 12 : 3, số bị chia là 12.",
+   "doiChieuSach": {
+    "cumTim": "dividend",
+    "soLanXuatHien": 15,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-011",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "số chia",
+   "en": "divisor",
+   "viDuEn": "In 12 ÷ 3, the divisor is 3.",
+   "viDuVi": "Trong 12 : 3, số chia là 3.",
+   "doiChieuSach": {
+    "cumTim": "divisor",
+    "soLanXuatHien": 44,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-012",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "lớn hơn",
+   "en": "greater than",
+   "viDuEn": "5 is greater than 3.",
+   "viDuVi": "5 lớn hơn 3.",
+   "doiChieuSach": {
+    "cumTim": "greater than",
+    "soLanXuatHien": 155,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-013",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "bé hơn",
+   "en": "less than",
+   "viDuEn": "3 is less than 5.",
+   "viDuVi": "3 bé hơn 5.",
+   "doiChieuSach": {
+    "cumTim": "less than",
+    "soLanXuatHien": 239,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-014",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "bằng",
+   "en": "equal to",
+   "viDuEn": "4/8 is equal to 1/2.",
+   "viDuVi": "4/8 bằng 1/2.",
+   "doiChieuSach": {
+    "cumTim": "equal to",
+    "soLanXuatHien": 121,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-015",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "xếp theo thứ tự từ bé đến lớn",
+   "en": "order from least to greatest",
+   "viDuEn": "Order from least to greatest.",
+   "viDuVi": "Xếp theo thứ tự từ bé đến lớn.",
+   "doiChieuSach": {
+    "cumTim": "least to greatest",
+    "soLanXuatHien": 1,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-016",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "tính bằng cách thuận tiện",
+   "en": "calculate in a convenient way",
+   "viDuEn": "Calculate in a convenient way: 2.75 + 4.6 + 7.25.",
+   "viDuVi": "Tính bằng cách thuận tiện: 2,75 + 4,6 + 7,25.",
+   "doiChieuSach": {
+    "cumTim": "compatible numbers",
+    "soLanXuatHien": 75,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-017",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "tính chất giao hoán",
+   "en": "commutative property",
+   "viDuEn": "2.75 + 7.25 = 7.25 + 2.75 (commutative property).",
+   "viDuVi": "2,75 + 7,25 = 7,25 + 2,75 (tính chất giao hoán).",
+   "doiChieuSach": {
+    "cumTim": "commutative property",
+    "soLanXuatHien": 29,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-018",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "tính chất kết hợp",
+   "en": "associative property",
+   "viDuEn": "(2.75 + 7.25) + 4.6 uses the associative property.",
+   "viDuVi": "(2,75 + 7,25) + 4,6 dùng tính chất kết hợp.",
+   "doiChieuSach": {
+    "cumTim": "associative property",
+    "soLanXuatHien": 28,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-019",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "nhân một số với một tổng",
+   "en": "distributive property",
+   "viDuEn": "4.7 × 2.5 + 4.7 × 7.5 = 4.7 × (2.5 + 7.5).",
+   "viDuVi": "4,7 × 2,5 + 4,7 × 7,5 = 4,7 × (2,5 + 7,5).",
+   "doiChieuSach": {
+    "cumTim": "distributive property",
+    "soLanXuatHien": 43,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-020",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "ước lượng",
+   "en": "estimate",
+   "viDuEn": "Estimate first: 6 ÷ 0.25 is about 24.",
+   "viDuVi": "Ước lượng trước: 6 : 0,25 khoảng 24.",
+   "doiChieuSach": {
+    "cumTim": "estimate",
+    "soLanXuatHien": 139,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-021",
+   "chuDe": "chung",
+   "kiNang": [],
+   "vi": "bài toán có lời văn",
+   "en": "word problem",
+   "viDuEn": "Read the word problem twice.",
+   "viDuVi": "Đọc bài toán có lời văn hai lần.",
+   "doiChieuSach": {
+    "cumTim": "word problem",
+    "soLanXuatHien": 5,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-022",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "phân số",
+   "en": "fraction",
+   "viDuEn": "3/4 is a fraction.",
+   "viDuVi": "3/4 là một phân số.",
+   "doiChieuSach": {
+    "cumTim": "fraction",
+    "soLanXuatHien": 925,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-023",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "tử số",
+   "en": "numerator",
+   "viDuEn": "In 3/4, the numerator is 3.",
+   "viDuVi": "Trong 3/4, tử số là 3.",
+   "doiChieuSach": {
+    "cumTim": "numerator",
+    "soLanXuatHien": 68,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-024",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "mẫu số",
+   "en": "denominator",
+   "viDuEn": "In 3/4, the denominator is 4.",
+   "viDuVi": "Trong 3/4, mẫu số là 4.",
+   "doiChieuSach": {
+    "cumTim": "denominator",
+    "soLanXuatHien": 175,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-025",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "phân số bằng nhau",
+   "en": "equivalent fractions",
+   "viDuEn": "2/3 and 8/12 are equivalent fractions.",
+   "viDuVi": "2/3 và 8/12 là hai phân số bằng nhau.",
+   "doiChieuSach": {
+    "cumTim": "equivalent fraction",
+    "soLanXuatHien": 4,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-026",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "rút gọn phân số",
+   "en": "simplify a fraction",
+   "viDuEn": "Simplify 12/18.",
+   "viDuVi": "Rút gọn phân số 12/18.",
+   "doiChieuSach": {
+    "cumTim": "simplest form",
+    "soLanXuatHien": 12,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-027",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "phân số tối giản",
+   "en": "fraction in simplest form",
+   "viDuEn": "2/3 is in simplest form.",
+   "viDuVi": "2/3 là phân số tối giản.",
+   "doiChieuSach": {
+    "cumTim": "simplest form",
+    "soLanXuatHien": 12,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-028",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "quy đồng mẫu số",
+   "en": "find a common denominator",
+   "viDuEn": "Find a common denominator for 1/2 and 1/3.",
+   "viDuVi": "Quy đồng mẫu số 1/2 và 1/3.",
+   "doiChieuSach": {
+    "cumTim": "common denominator",
+    "soLanXuatHien": 36,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-029",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "mẫu số chung",
+   "en": "common denominator",
+   "viDuEn": "6 is a common denominator of 1/2 and 1/3.",
+   "viDuVi": "6 là mẫu số chung của 1/2 và 1/3.",
+   "doiChieuSach": {
+    "cumTim": "common denominator",
+    "soLanXuatHien": 36,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-030",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "hỗn số",
+   "en": "mixed number",
+   "viDuEn": "2 1/3 is a mixed number.",
+   "viDuVi": "2 1/3 là một hỗn số.",
+   "doiChieuSach": {
+    "cumTim": "mixed number",
+    "soLanXuatHien": 57,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-031",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "phần nguyên",
+   "en": "whole-number part",
+   "viDuEn": "In 2 1/3, the whole-number part is 2.",
+   "viDuVi": "Trong 2 1/3, phần nguyên là 2.",
+   "doiChieuSach": {
+    "cumTim": "whole number part",
+    "soLanXuatHien": 2,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-032",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "phân số thập phân",
+   "en": "decimal fraction",
+   "viDuEn": "43/10 is a decimal fraction.",
+   "viDuVi": "43/10 là một phân số thập phân.",
+   "doiChieuSach": {
+    "cumTim": "decimal fraction",
+    "soLanXuatHien": 1,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-033",
+   "chuDe": "PS",
+   "kiNang": [
+    "T5.PS",
+    "T4.PS",
+    "T4.PSPT"
+   ],
+   "vi": "phân số đảo ngược",
+   "en": "reciprocal",
+   "viDuEn": "The reciprocal of 4/5 is 5/4.",
+   "viDuVi": "Phân số đảo ngược của 4/5 là 5/4.",
+   "doiChieuSach": {
+    "cumTim": "reciprocal",
+    "soLanXuatHien": 22,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-034",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "số thập phân",
+   "en": "decimal",
+   "viDuEn": "0.25 is a decimal.",
+   "viDuVi": "0,25 là một số thập phân.",
+   "doiChieuSach": {
+    "cumTim": "decimal",
+    "soLanXuatHien": 836,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-035",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "dấu phẩy (thập phân)",
+   "en": "decimal point",
+   "viDuEn": "In English we write 0.25 with a decimal point.",
+   "viDuVi": "Tiếng Việt viết 0,25 với dấu phẩy.",
+   "doiChieuSach": {
+    "cumTim": "decimal point",
+    "soLanXuatHien": 54,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-036",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "hàng",
+   "en": "place",
+   "viDuEn": "Each digit has a place.",
+   "viDuVi": "Mỗi chữ số đứng ở một hàng.",
+   "doiChieuSach": {
+    "cumTim": "place value",
+    "soLanXuatHien": 87,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-037",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "giá trị theo vị trí (giá trị của chữ số)",
+   "en": "place value",
+   "viDuEn": "The place value of 9 in 52.9 is 0.9.",
+   "viDuVi": "Chữ số 9 trong 52,9 có giá trị 0,9.",
+   "doiChieuSach": {
+    "cumTim": "place value",
+    "soLanXuatHien": 87,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-038",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "chữ số",
+   "en": "digit",
+   "viDuEn": "52.9 has three digits.",
+   "viDuVi": "52,9 có ba chữ số.",
+   "doiChieuSach": {
+    "cumTim": "digit",
+    "soLanXuatHien": 479,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-039",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "hàng đơn vị",
+   "en": "units place (ones place)",
+   "viDuEn": "In 3.07, 3 is in the ones place.",
+   "viDuVi": "Trong 3,07, chữ số 3 ở hàng đơn vị.",
+   "doiChieuSach": {
+    "cumTim": "units place",
+    "soLanXuatHien": 3,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-040",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "hàng phần mười",
+   "en": "tenths place",
+   "viDuEn": "In 3.46, 4 is in the tenths place.",
+   "viDuVi": "Trong 3,46, chữ số 4 ở hàng phần mười.",
+   "doiChieuSach": {
+    "cumTim": "tenths",
+    "soLanXuatHien": 69,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-041",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "hàng phần trăm",
+   "en": "hundredths place",
+   "viDuEn": "In 3.46, 6 is in the hundredths place.",
+   "viDuVi": "Trong 3,46, chữ số 6 ở hàng phần trăm.",
+   "doiChieuSach": {
+    "cumTim": "hundredths",
+    "soLanXuatHien": 83,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-042",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "hàng phần nghìn",
+   "en": "thousandths place",
+   "viDuEn": "In 0.508, 8 is in the thousandths place.",
+   "viDuVi": "Trong 0,508, chữ số 8 ở hàng phần nghìn.",
+   "doiChieuSach": {
+    "cumTim": "thousandths",
+    "soLanXuatHien": 65,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-043",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "phần thập phân",
+   "en": "decimal part",
+   "viDuEn": "The decimal part of 3.46 is 0.46.",
+   "viDuVi": "Phần thập phân của 3,46 là 0,46.",
+   "doiChieuSach": {
+    "cumTim": "decimal part",
+    "soLanXuatHien": 3,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-044",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "làm tròn",
+   "en": "round",
+   "viDuEn": "Round 3.46 to the nearest tenth.",
+   "viDuVi": "Làm tròn 3,46 đến hàng phần mười.",
+   "doiChieuSach": {
+    "cumTim": "round",
+    "soLanXuatHien": 316,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-045",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "làm tròn đến hàng phần mười",
+   "en": "round to the nearest tenth",
+   "viDuEn": "3.46 rounded to the nearest tenth is 3.5.",
+   "viDuVi": "3,46 làm tròn đến hàng phần mười là 3,5.",
+   "doiChieuSach": {
+    "cumTim": "nearest tenth",
+    "soLanXuatHien": 39,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-046",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "làm tròn đến số tự nhiên gần nhất",
+   "en": "round to the nearest whole number",
+   "viDuEn": "12.58 rounded to the nearest whole number is 13.",
+   "viDuVi": "12,58 làm tròn đến số tự nhiên gần nhất là 13.",
+   "doiChieuSach": {
+    "cumTim": "nearest whole number",
+    "soLanXuatHien": 20,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-047",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "so sánh",
+   "en": "compare",
+   "viDuEn": "Compare 0.25 and 0.3.",
+   "viDuVi": "So sánh 0,25 và 0,3.",
+   "doiChieuSach": {
+    "cumTim": "compare",
+    "soLanXuatHien": 131,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-048",
+   "chuDe": "STP",
+   "kiNang": [
+    "T5.STP"
+   ],
+   "vi": "số tự nhiên",
+   "en": "whole number",
+   "viDuEn": "13 is a whole number.",
+   "viDuVi": "13 là một số tự nhiên.",
+   "doiChieuSach": {
+    "cumTim": "whole number",
+    "soLanXuatHien": 535,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-049",
+   "chuDe": "STPPT",
+   "kiNang": [
+    "T5.STPPT"
+   ],
+   "vi": "cộng",
+   "en": "add",
+   "viDuEn": "Add 3.5 and 1.25.",
+   "viDuVi": "Cộng 3,5 và 1,25.",
+   "doiChieuSach": {
+    "cumTim": "addend",
+    "soLanXuatHien": 22,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-050",
+   "chuDe": "STPPT",
+   "kiNang": [
+    "T5.STPPT"
+   ],
+   "vi": "trừ",
+   "en": "subtract",
+   "viDuEn": "Subtract 2.5 from 7.25.",
+   "viDuVi": "Lấy 7,25 trừ 2,5.",
+   "doiChieuSach": {
+    "cumTim": "subtract",
+    "soLanXuatHien": 306,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-051",
+   "chuDe": "STPPT",
+   "kiNang": [
+    "T5.STPPT"
+   ],
+   "vi": "nhân",
+   "en": "multiply",
+   "viDuEn": "Multiply 1.2 by 3.",
+   "viDuVi": "Nhân 1,2 với 3.",
+   "doiChieuSach": {
+    "cumTim": "multiply",
+    "soLanXuatHien": 145,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-052",
+   "chuDe": "STPPT",
+   "kiNang": [
+    "T5.STPPT"
+   ],
+   "vi": "chia",
+   "en": "divide",
+   "viDuEn": "Divide 4.5 by 0.5.",
+   "viDuVi": "Chia 4,5 cho 0,5.",
+   "doiChieuSach": {
+    "cumTim": "divide",
+    "soLanXuatHien": 390,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-053",
+   "chuDe": "STPPT",
+   "kiNang": [
+    "T5.STPPT"
+   ],
+   "vi": "thẳng cột dấu phẩy",
+   "en": "line up the decimal points",
+   "viDuEn": "Line up the decimal points before you add.",
+   "viDuVi": "Đặt các dấu phẩy thẳng cột rồi mới cộng.",
+   "doiChieuSach": {
+    "cumTim": "line up the decimal",
+    "soLanXuatHien": 0,
+    "coTrongMucTraCuu": false,
+    "ghiChu": "Không có trong sách; là cách nói thông dụng trong sách giáo khoa tiếng Anh tiểu học, cần giáo viên tiếng Anh duyệt."
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-054",
+   "chuDe": "STPPT",
+   "kiNang": [
+    "T5.STPPT"
+   ],
+   "vi": "dời dấu phẩy sang phải",
+   "en": "move the decimal point to the right",
+   "viDuEn": "To multiply by 10, move the decimal point one place to the right.",
+   "viDuVi": "Nhân với 10: dời dấu phẩy sang phải một chữ số.",
+   "doiChieuSach": {
+    "cumTim": "decimal point",
+    "soLanXuatHien": 54,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-055",
+   "chuDe": "STPPT",
+   "kiNang": [
+    "T5.STPPT"
+   ],
+   "vi": "dời dấu phẩy sang trái",
+   "en": "move the decimal point to the left",
+   "viDuEn": "To divide by 100, move the decimal point two places to the left.",
+   "viDuVi": "Chia cho 100: dời dấu phẩy sang trái hai chữ số.",
+   "doiChieuSach": {
+    "cumTim": "decimal point",
+    "soLanXuatHien": 54,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-056",
+   "chuDe": "STPPT",
+   "kiNang": [
+    "T5.STPPT"
+   ],
+   "vi": "nhớ (sang hàng bên trái)",
+   "en": "regroup (carry)",
+   "viDuEn": "100 hundredths make 1 one, so regroup.",
+   "viDuVi": "100 phần trăm là 1 đơn vị, nhớ sang hàng đơn vị.",
+   "doiChieuSach": {
+    "cumTim": "regroup",
+    "soLanXuatHien": 98,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-057",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "tỉ số",
+   "en": "ratio",
+   "viDuEn": "The ratio of 3 to 4 is 3 : 4 or 3/4.",
+   "viDuVi": "Tỉ số của 3 và 4 là 3 : 4 hay 3/4.",
+   "doiChieuSach": {
+    "cumTim": "ratio",
+    "soLanXuatHien": 1002,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-058",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "tỉ số phần trăm",
+   "en": "percent",
+   "viDuEn": "The percent of 15 out of 60 is 25%.",
+   "viDuVi": "Tỉ số phần trăm của 15 và 60 là 25%.",
+   "doiChieuSach": {
+    "cumTim": "percent",
+    "soLanXuatHien": 755,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-059",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "phần trăm (%)",
+   "en": "percent (%)",
+   "viDuEn": "20% means 20 out of 100.",
+   "viDuVi": "20% nghĩa là 20 phần trong 100 phần.",
+   "doiChieuSach": {
+    "cumTim": "percent",
+    "soLanXuatHien": 755,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-060",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "tìm 20% của 150",
+   "en": "find 20% of 150",
+   "viDuEn": "Find 20% of 150.",
+   "viDuVi": "Tìm 20% của 150.",
+   "doiChieuSach": {
+    "cumTim": "percent of",
+    "soLanXuatHien": 230,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-061",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "tăng … %",
+   "en": "increase by … %",
+   "viDuEn": "The price increases by 10%.",
+   "viDuVi": "Giá tăng 10%.",
+   "doiChieuSach": {
+    "cumTim": "percent increase",
+    "soLanXuatHien": 0,
+    "coTrongMucTraCuu": false,
+    "ghiChu": "Không có trong sách; là cách nói thông dụng trong sách giáo khoa tiếng Anh tiểu học, cần giáo viên tiếng Anh duyệt."
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-062",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "giảm … %",
+   "en": "decrease by … %",
+   "viDuEn": "The price decreases by 10%.",
+   "viDuVi": "Giá giảm 10%.",
+   "doiChieuSach": {
+    "cumTim": "percent decrease",
+    "soLanXuatHien": 0,
+    "coTrongMucTraCuu": false,
+    "ghiChu": "Không có trong sách; là cách nói thông dụng trong sách giáo khoa tiếng Anh tiểu học, cần giáo viên tiếng Anh duyệt."
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-063",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "giảm giá",
+   "en": "discount",
+   "viDuEn": "The shop gives a 10% discount.",
+   "viDuVi": "Cửa hàng giảm giá 10%.",
+   "doiChieuSach": {
+    "cumTim": "discount",
+    "soLanXuatHien": 23,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-064",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "tỉ lệ bản đồ",
+   "en": "scale (map scale)",
+   "viDuEn": "The map scale is 1 : 500.",
+   "viDuVi": "Bản đồ tỉ lệ 1 : 500.",
+   "doiChieuSach": {
+    "cumTim": "scale drawing",
+    "soLanXuatHien": 2,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-065",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "độ dài thật",
+   "en": "actual length",
+   "viDuEn": "4 cm on the map is 20 m in actual length.",
+   "viDuVi": "4 cm trên bản đồ ứng với 20 m độ dài thật.",
+   "doiChieuSach": {
+    "cumTim": "actual",
+    "soLanXuatHien": 47,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-066",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "số bé / số lớn",
+   "en": "smaller number / greater number",
+   "viDuEn": "Find the smaller number.",
+   "viDuVi": "Tìm số bé.",
+   "doiChieuSach": {
+    "cumTim": "greater number",
+    "soLanXuatHien": 5,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-067",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "sơ đồ đoạn thẳng",
+   "en": "bar model (tape diagram)",
+   "viDuEn": "Draw a bar model with 2 parts and 3 parts.",
+   "viDuVi": "Vẽ sơ đồ đoạn thẳng gồm 2 phần và 3 phần.",
+   "doiChieuSach": {
+    "cumTim": "bar model",
+    "soLanXuatHien": 1,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-068",
+   "chuDe": "TSPT",
+   "kiNang": [
+    "T5.TSPT"
+   ],
+   "vi": "máy tính cầm tay",
+   "en": "calculator",
+   "viDuEn": "Use a calculator to find 12% of 2 500.",
+   "viDuVi": "Dùng máy tính cầm tay, tìm 12% của 2 500.",
+   "doiChieuSach": {
+    "cumTim": "calculator",
+    "soLanXuatHien": 271,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-069",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "đơn vị đo",
+   "en": "unit of measurement",
+   "viDuEn": "Kilogram is a unit of measurement.",
+   "viDuVi": "Ki-lô-gam là một đơn vị đo.",
+   "doiChieuSach": {
+    "cumTim": "unit of measure",
+    "soLanXuatHien": 9,
+    "coTrongMucTraCuu": false,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-070",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "bảng đơn vị đo",
+   "en": "metric conversion table",
+   "viDuEn": "Use the metric table: 1 m = 100 cm.",
+   "viDuVi": "Dùng bảng đơn vị đo: 1 m = 100 cm.",
+   "doiChieuSach": {
+    "cumTim": "metric",
+    "soLanXuatHien": 281,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-071",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "đổi đơn vị",
+   "en": "convert units",
+   "viDuEn": "Convert 450 g to kilograms.",
+   "viDuVi": "Đổi 450 g ra ki-lô-gam.",
+   "doiChieuSach": {
+    "cumTim": "convert",
+    "soLanXuatHien": 21,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-072",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "mét, xăng-ti-mét, ki-lô-mét",
+   "en": "meter, centimeter, kilometer",
+   "viDuEn": "3 m 5 cm = 3.05 m.",
+   "viDuVi": "3 m 5 cm = 3,05 m.",
+   "doiChieuSach": {
+    "cumTim": "centimeter",
+    "soLanXuatHien": 451,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-073",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "ki-lô-gam, gam",
+   "en": "kilogram, gram",
+   "viDuEn": "4 kg 25 g = 4.025 kg.",
+   "viDuVi": "4 kg 25 g = 4,025 kg.",
+   "doiChieuSach": {
+    "cumTim": "kilogram",
+    "soLanXuatHien": 61,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-074",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "lít, mi-li-lít",
+   "en": "liter, milliliter",
+   "viDuEn": "The can holds 2.75 l of oil.",
+   "viDuVi": "Can chứa 2,75 l dầu.",
+   "doiChieuSach": {
+    "cumTim": "liter",
+    "soLanXuatHien": 125,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-075",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "khối lượng",
+   "en": "mass (weight)",
+   "viDuEn": "The mass of the pack is 0.45 kg.",
+   "viDuVi": "Khối lượng gói bánh là 0,45 kg.",
+   "doiChieuSach": {
+    "cumTim": "mass",
+    "soLanXuatHien": 68,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-076",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "thể tích",
+   "en": "volume",
+   "viDuEn": "The volume of the stone is 250 cm³.",
+   "viDuVi": "Thể tích viên đá là 250 cm³.",
+   "doiChieuSach": {
+    "cumTim": "volume",
+    "soLanXuatHien": 1261,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-077",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "xăng-ti-mét khối",
+   "en": "cubic centimeter",
+   "viDuEn": "1 ml is 1 cubic centimeter.",
+   "viDuVi": "1 ml bằng 1 xăng-ti-mét khối.",
+   "doiChieuSach": {
+    "cumTim": "cubic centimeter",
+    "soLanXuatHien": 84,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-078",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "hình hộp chữ nhật",
+   "en": "rectangular prism",
+   "viDuEn": "A box is a rectangular prism.",
+   "viDuVi": "Cái hộp có dạng hình hộp chữ nhật.",
+   "doiChieuSach": {
+    "cumTim": "rectangular prism",
+    "soLanXuatHien": 16,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-079",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "hình lập phương",
+   "en": "cube",
+   "viDuEn": "A dice is a cube.",
+   "viDuVi": "Con xúc xắc có dạng hình lập phương.",
+   "doiChieuSach": {
+    "cumTim": "cube",
+    "soLanXuatHien": 326,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-080",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "diện tích",
+   "en": "area",
+   "viDuEn": "The area of the rectangle is 32 cm².",
+   "viDuVi": "Diện tích hình chữ nhật là 32 cm².",
+   "doiChieuSach": {
+    "cumTim": "area",
+    "soLanXuatHien": 802,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-081",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "chu vi",
+   "en": "perimeter",
+   "viDuEn": "The perimeter of the rectangle is 24 cm.",
+   "viDuVi": "Chu vi hình chữ nhật là 24 cm.",
+   "doiChieuSach": {
+    "cumTim": "perimeter",
+    "soLanXuatHien": 101,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-082",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "hình tròn, chu vi hình tròn",
+   "en": "circle, circumference",
+   "viDuEn": "The circumference of a circle is about 3.14 × diameter.",
+   "viDuVi": "Chu vi hình tròn bằng khoảng 3,14 × đường kính.",
+   "doiChieuSach": {
+    "cumTim": "circumference",
+    "soLanXuatHien": 44,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TV-083",
+   "chuDe": "DL",
+   "kiNang": [
+    "T5.DL",
+    "T4.DL"
+   ],
+   "vi": "bán kính, đường kính",
+   "en": "radius, diameter",
+   "viDuEn": "The diameter is twice the radius.",
+   "viDuVi": "Đường kính gấp đôi bán kính.",
+   "doiChieuSach": {
+    "cumTim": "radius",
+    "soLanXuatHien": 53,
+    "coTrongMucTraCuu": true,
+    "ghiChu": null
+   },
+   "trangThai": "cho-duyet"
+  }
+ ]
+}

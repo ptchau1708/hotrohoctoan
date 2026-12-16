@@ -1,0 +1,962 @@
+[
+{
+"code": "T3.BT.CO-NGOAC",
+"grade": 3,
+"topic": "Biểu thức số",
+"short": "Biểu thức có dấu ngoặc"
+},
+{
+"code": "T3.BT.KHONG-NGOAC",
+"grade": 3,
+"topic": "Biểu thức số",
+"short": "Biểu thức không có ngoặc"
+},
+{
+"code": "T3.BT.LAM-QUEN",
+"grade": 3,
+"topic": "Biểu thức số",
+"short": "Biểu thức số"
+},
+{
+"code": "T3.BT.TIM-THANH-PHAN",
+"grade": 3,
+"topic": "Biểu thức số",
+"short": "Tìm thành phần chưa biết"
+},
+{
+"code": "T3.DL.CHU-VI",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Chu vi các hình"
+},
+{
+"code": "T3.DL.CHUYEN-DOI",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Đổi và tính số đo"
+},
+{
+"code": "T3.DL.CM2",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Xăng-ti-mét vuông"
+},
+{
+"code": "T3.DL.DIEN-TICH",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Làm quen diện tích"
+},
+{
+"code": "T3.DL.DIEN-TICH-HCN",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Diện tích chữ nhật, vuông"
+},
+{
+"code": "T3.DL.DOC-GIO-PHUT",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Đọc giờ đến từng phút"
+},
+{
+"code": "T3.DL.DUNG-CU",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Dùng cân, thước, nhiệt kế"
+},
+{
+"code": "T3.DL.GAM",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Gam và ki-lô-gam"
+},
+{
+"code": "T3.DL.ML",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Mi-li-lít"
+},
+{
+"code": "T3.DL.MM",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Mi-li-mét"
+},
+{
+"code": "T3.DL.NHIET-DO",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Độ C"
+},
+{
+"code": "T3.DL.THANG-NAM",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Tháng trong năm"
+},
+{
+"code": "T3.DL.THUC-TIEN",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Đo lường trong đời sống"
+},
+{
+"code": "T3.DL.TIEN",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Mệnh giá tiền Việt Nam"
+},
+{
+"code": "T3.DL.UOC-LUONG",
+"grade": 3,
+"topic": "Đo lường",
+"short": "Ước lượng kết quả đo"
+},
+{
+"code": "T3.GQ.HAI-BUOC",
+"grade": 3,
+"topic": "Giải quyết vấn đề với các phép tính",
+"short": "Toán có lời văn hai bước"
+},
+{
+"code": "T3.HH.EKE-COMPA",
+"grade": 3,
+"topic": "Hình học trực quan",
+"short": "Dùng êke, compa"
+},
+{
+"code": "T3.HH.GOC-VUONG",
+"grade": 3,
+"topic": "Hình học trực quan",
+"short": "Góc vuông, góc không vuông"
+},
+{
+"code": "T3.HH.TAM-GIAC-TU-GIAC",
+"grade": 3,
+"topic": "Hình học trực quan",
+"short": "Tam giác, tứ giác"
+},
+{
+"code": "T3.HH.TRANG-TRI",
+"grade": 3,
+"topic": "Hình học trực quan",
+"short": "Gấp, cắt, vẽ trang trí"
+},
+{
+"code": "T3.HH.TRUNG-DIEM",
+"grade": 3,
+"topic": "Hình học trực quan",
+"short": "Trung điểm đoạn thẳng"
+},
+{
+"code": "T3.HH.VE-GOC-TRON",
+"grade": 3,
+"topic": "Hình học trực quan",
+"short": "Vẽ góc vuông, đường tròn"
+},
+{
+"code": "T3.HH.VE-LUOI",
+"grade": 3,
+"topic": "Hình học trực quan",
+"short": "Vẽ hình trên lưới ô vuông"
+},
+{
+"code": "T3.HH.YEU-TO-HINH",
+"grade": 3,
+"topic": "Hình học trực quan",
+"short": "Đỉnh, cạnh, góc; bán kính"
+},
+{
+"code": "T3.HH.YEU-TO-KHOI",
+"grade": 3,
+"topic": "Hình học trực quan",
+"short": "Đỉnh, cạnh, mặt của khối"
+},
+{
+"code": "T3.PS.CUA-NHOM",
+"grade": 3,
+"topic": "Phân số",
+"short": "Một phần mấy của nhóm"
+},
+{
+"code": "T3.PS.NHAN-BIET",
+"grade": 3,
+"topic": "Phân số",
+"short": "Làm quen 1/2, 1/3, …, 1/9"
+},
+{
+"code": "T3.PT.BANG-NHAN-CHIA",
+"grade": 3,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Bảng nhân, bảng chia 2–9"
+},
+{
+"code": "T3.PT.CHIA-1-CS",
+"grade": 3,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Chia cho số 1 chữ số"
+},
+{
+"code": "T3.PT.CHIA-CO-DU",
+"grade": 3,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Chia hết, chia có dư"
+},
+{
+"code": "T3.PT.CONG-TRU-5-CS",
+"grade": 3,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Cộng, trừ số 5 chữ số"
+},
+{
+"code": "T3.PT.NHAN-1-CS",
+"grade": 3,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Nhân với số 1 chữ số"
+},
+{
+"code": "T3.PT.TINH-CHAT-CONG",
+"grade": 3,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Tính chất phép cộng"
+},
+{
+"code": "T3.PT.TINH-CHAT-NHAN",
+"grade": 3,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Tính chất phép nhân"
+},
+{
+"code": "T3.STN.CAU-TAO",
+"grade": 3,
+"topic": "Số tự nhiên",
+"short": "Cấu tạo thập phân"
+},
+{
+"code": "T3.STN.DOC-VIET-100000",
+"grade": 3,
+"topic": "Số tự nhiên",
+"short": "Đọc, viết số đến 100 000"
+},
+{
+"code": "T3.STN.LA-MA",
+"grade": 3,
+"topic": "Số tự nhiên",
+"short": "Chữ số La Mã"
+},
+{
+"code": "T3.STN.LAM-TRON",
+"grade": 3,
+"topic": "Số tự nhiên",
+"short": "Làm quen làm tròn số"
+},
+{
+"code": "T3.STN.LON-NHAT",
+"grade": 3,
+"topic": "Số tự nhiên",
+"short": "Số lớn nhất, bé nhất"
+},
+{
+"code": "T3.STN.SAP-XEP",
+"grade": 3,
+"topic": "Số tự nhiên",
+"short": "Sắp xếp số đến 100 000"
+},
+{
+"code": "T3.STN.SO-SANH",
+"grade": 3,
+"topic": "Số tự nhiên",
+"short": "So sánh số đến 100 000"
+},
+{
+"code": "T3.STN.TRON-NGHIN",
+"grade": 3,
+"topic": "Số tự nhiên",
+"short": "Số tròn nghìn, tròn mười nghìn"
+},
+{
+"code": "T3.TK.BANG",
+"grade": 3,
+"topic": "Một số yếu tố thống kê",
+"short": "Đọc bảng số liệu"
+},
+{
+"code": "T3.TK.NHAN-XET",
+"grade": 3,
+"topic": "Một số yếu tố thống kê",
+"short": "Nhận xét bảng số liệu"
+},
+{
+"code": "T3.TK.THU-THAP",
+"grade": 3,
+"topic": "Một số yếu tố thống kê",
+"short": "Thu thập, ghi chép số liệu"
+},
+{
+"code": "T3.TN.NHAM",
+"grade": 3,
+"topic": "Tính nhẩm",
+"short": "Cộng, trừ, nhân, chia nhẩm"
+},
+{
+"code": "T3.XS.KHA-NANG",
+"grade": 3,
+"topic": "Một số yếu tố xác suất",
+"short": "Khả năng xảy ra"
+},
+{
+"code": "T4.BT.BIEU-THUC-CHU",
+"grade": 4,
+"topic": "Biểu thức số",
+"short": "Biểu thức chứa chữ"
+},
+{
+"code": "T4.BT.PHAN-PHOI",
+"grade": 4,
+"topic": "Biểu thức số",
+"short": "Nhân một số với một tổng"
+},
+{
+"code": "T4.DL.CHUYEN-DOI",
+"grade": 4,
+"topic": "Đo lường",
+"short": "Đổi và tính số đo"
+},
+{
+"code": "T4.DL.DIEN-TICH",
+"grade": 4,
+"topic": "Đo lường",
+"short": "Đơn vị dm², m², mm²"
+},
+{
+"code": "T4.DL.DO",
+"grade": 4,
+"topic": "Đo lường",
+"short": "Đơn vị đo góc: độ"
+},
+{
+"code": "T4.DL.DO-GOC",
+"grade": 4,
+"topic": "Đo lường",
+"short": "Dùng thước đo góc"
+},
+{
+"code": "T4.DL.DUNG-CU",
+"grade": 4,
+"topic": "Đo lường",
+"short": "Dùng dụng cụ đo"
+},
+{
+"code": "T4.DL.GIAY-THE-KI",
+"grade": 4,
+"topic": "Đo lường",
+"short": "Giây, thế kỉ"
+},
+{
+"code": "T4.DL.THUC-TIEN",
+"grade": 4,
+"topic": "Đo lường",
+"short": "Đo lường trong đời sống"
+},
+{
+"code": "T4.DL.UOC-LUONG",
+"grade": 4,
+"topic": "Đo lường",
+"short": "Ước lượng số đo"
+},
+{
+"code": "T4.DL.YEN-TA-TAN",
+"grade": 4,
+"topic": "Đo lường",
+"short": "Yến, tạ, tấn"
+},
+{
+"code": "T4.GQ.BA-BUOC",
+"grade": 4,
+"topic": "Giải quyết vấn đề với các phép tính",
+"short": "Toán có lời văn 2–3 bước"
+},
+{
+"code": "T4.HH.BINH-HANH-THOI",
+"grade": 4,
+"topic": "Hình học trực quan",
+"short": "Hình bình hành, hình thoi"
+},
+{
+"code": "T4.HH.DO-VE-LAP-GHEP",
+"grade": 4,
+"topic": "Hình học trực quan",
+"short": "Đo, vẽ, lắp ghép hình"
+},
+{
+"code": "T4.HH.GIAI-QUYET",
+"grade": 4,
+"topic": "Hình học trực quan",
+"short": "Hình học trong đời sống"
+},
+{
+"code": "T4.HH.GOC",
+"grade": 4,
+"topic": "Hình học trực quan",
+"short": "Góc nhọn, góc tù, góc bẹt"
+},
+{
+"code": "T4.HH.VE-VUONG-GOC",
+"grade": 4,
+"topic": "Hình học trực quan",
+"short": "Vẽ đường vuông góc, song song"
+},
+{
+"code": "T4.HH.VUONG-GOC-SONG-SONG",
+"grade": 4,
+"topic": "Hình học trực quan",
+"short": "Vuông góc, song song"
+},
+{
+"code": "T4.PS.DOC-VIET",
+"grade": 4,
+"topic": "Phân số",
+"short": "Đọc, viết phân số"
+},
+{
+"code": "T4.PS.KHAI-NIEM",
+"grade": 4,
+"topic": "Phân số",
+"short": "Phân số, tử số, mẫu số"
+},
+{
+"code": "T4.PS.LON-NHAT",
+"grade": 4,
+"topic": "Phân số",
+"short": "Phân số lớn nhất, bé nhất"
+},
+{
+"code": "T4.PS.QUY-DONG",
+"grade": 4,
+"topic": "Phân số",
+"short": "Quy đồng mẫu số"
+},
+{
+"code": "T4.PS.RUT-GON",
+"grade": 4,
+"topic": "Phân số",
+"short": "Rút gọn phân số"
+},
+{
+"code": "T4.PS.SO-SANH",
+"grade": 4,
+"topic": "Phân số",
+"short": "So sánh phân số"
+},
+{
+"code": "T4.PS.TINH-CHAT",
+"grade": 4,
+"topic": "Phân số",
+"short": "Tính chất cơ bản phân số"
+},
+{
+"code": "T4.PSPT.CONG-TRU",
+"grade": 4,
+"topic": "Các phép tính với phân số",
+"short": "Cộng, trừ phân số"
+},
+{
+"code": "T4.PSPT.GIAI-TOAN",
+"grade": 4,
+"topic": "Các phép tính với phân số",
+"short": "Giải toán về phân số"
+},
+{
+"code": "T4.PSPT.NHAN-CHIA",
+"grade": 4,
+"topic": "Các phép tính với phân số",
+"short": "Nhân, chia phân số"
+},
+{
+"code": "T4.PT.CHIA-2-CS",
+"grade": 4,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Chia cho số 2 chữ số"
+},
+{
+"code": "T4.PT.CONG-TRU",
+"grade": 4,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Cộng, trừ số nhiều chữ số"
+},
+{
+"code": "T4.PT.NHAN-2-CS",
+"grade": 4,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Nhân với số 2 chữ số"
+},
+{
+"code": "T4.PT.NHAN-CHIA-10",
+"grade": 4,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Nhân, chia với 10, 100, 1000"
+},
+{
+"code": "T4.PT.TINH-CHAT-CONG",
+"grade": 4,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Tính chất phép cộng"
+},
+{
+"code": "T4.PT.TINH-CHAT-NHAN",
+"grade": 4,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Tính chất phép nhân"
+},
+{
+"code": "T4.PT.TRUNG-BINH-CONG",
+"grade": 4,
+"topic": "Các phép tính với số tự nhiên",
+"short": "Số trung bình cộng"
+},
+{
+"code": "T4.STN.CHAN-LE",
+"grade": 4,
+"topic": "Số tự nhiên",
+"short": "Số chẵn, số lẻ"
+},
+{
+"code": "T4.STN.DAY-SO",
+"grade": 4,
+"topic": "Số tự nhiên",
+"short": "Dãy số tự nhiên"
+},
+{
+"code": "T4.STN.DOC-VIET",
+"grade": 4,
+"topic": "Số tự nhiên",
+"short": "Đọc, viết số lớp triệu"
+},
+{
+"code": "T4.STN.GIA-TRI-CHU-SO",
+"grade": 4,
+"topic": "Số tự nhiên",
+"short": "Giá trị của chữ số"
+},
+{
+"code": "T4.STN.LAM-TRON",
+"grade": 4,
+"topic": "Số tự nhiên",
+"short": "Làm tròn số"
+},
+{
+"code": "T4.STN.SAP-XEP",
+"grade": 4,
+"topic": "Số tự nhiên",
+"short": "Sắp xếp số lớp triệu"
+},
+{
+"code": "T4.STN.SO-SANH",
+"grade": 4,
+"topic": "Số tự nhiên",
+"short": "So sánh số lớp triệu"
+},
+{
+"code": "T4.TK.DAY-SO-LIEU",
+"grade": 4,
+"topic": "Một số yếu tố thống kê",
+"short": "Dãy số liệu thống kê"
+},
+{
+"code": "T4.TK.DOC-BIEU-DO-COT",
+"grade": 4,
+"topic": "Một số yếu tố thống kê",
+"short": "Đọc biểu đồ cột"
+},
+{
+"code": "T4.TK.GIAI-QUYET",
+"grade": 4,
+"topic": "Một số yếu tố thống kê",
+"short": "Giải toán với biểu đồ cột"
+},
+{
+"code": "T4.TK.NHAN-XET",
+"grade": 4,
+"topic": "Một số yếu tố thống kê",
+"short": "Nhận xét biểu đồ cột"
+},
+{
+"code": "T4.TK.QUY-LUAT",
+"grade": 4,
+"topic": "Một số yếu tố thống kê",
+"short": "Tìm quy luật từ biểu đồ"
+},
+{
+"code": "T4.TK.SAP-XEP",
+"grade": 4,
+"topic": "Một số yếu tố thống kê",
+"short": "Sắp xếp dãy số liệu"
+},
+{
+"code": "T4.TK.TRUNG-BINH",
+"grade": 4,
+"topic": "Một số yếu tố thống kê",
+"short": "Trung bình các số liệu"
+},
+{
+"code": "T4.TK.XEP-BIEU-DO-COT",
+"grade": 4,
+"topic": "Một số yếu tố thống kê",
+"short": "Biểu diễn bằng biểu đồ cột"
+},
+{
+"code": "T4.TN.THUAN-TIEN",
+"grade": 4,
+"topic": "Tính nhẩm",
+"short": "Tính bằng cách thuận tiện"
+},
+{
+"code": "T4.TN.UOC-LUONG",
+"grade": 4,
+"topic": "Tính nhẩm",
+"short": "Ước lượng kết quả tính"
+},
+{
+"code": "T4.XS.KIEM-DEM",
+"grade": 4,
+"topic": "Một số yếu tố xác suất",
+"short": "Kiểm đếm số lần xảy ra"
+},
+{
+"code": "T5.DL.CHUYEN-DOI",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Đổi số đo thể tích"
+},
+{
+"code": "T5.DL.CHUYEN-DONG",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Toán chuyển động đều"
+},
+{
+"code": "T5.DL.DON-VI-THE-TICH",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Đơn vị cm³, dm³, m³"
+},
+{
+"code": "T5.DL.DT-TAM-GIAC-THANG",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Diện tích tam giác, hình thang"
+},
+{
+"code": "T5.DL.DUNG-CU",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Dùng dụng cụ đo, mua bán"
+},
+{
+"code": "T5.DL.HINH-TRON",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Chu vi, diện tích hình tròn"
+},
+{
+"code": "T5.DL.HOP-CHU-NHAT",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Hình hộp chữ nhật, lập phương"
+},
+{
+"code": "T5.DL.KM2-HA",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Ki-lô-mét vuông, héc-ta"
+},
+{
+"code": "T5.DL.THE-TICH",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Làm quen thể tích"
+},
+{
+"code": "T5.DL.THUC-TIEN",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Thể tích, thời gian quanh em"
+},
+{
+"code": "T5.DL.UOC-LUONG-THE-TICH",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Ước lượng thể tích"
+},
+{
+"code": "T5.DL.VAN-TOC",
+"grade": 5,
+"topic": "Đo lường",
+"short": "Vận tốc"
+},
+{
+"code": "T5.HH.DUONG-CAO",
+"grade": 5,
+"topic": "Hình học trực quan",
+"short": "Vẽ đường cao tam giác"
+},
+{
+"code": "T5.HH.GIAI-QUYET",
+"grade": 5,
+"topic": "Hình học trực quan",
+"short": "Hình học trong đời sống"
+},
+{
+"code": "T5.HH.HINH-THANG-TAM-GIAC",
+"grade": 5,
+"topic": "Hình học trực quan",
+"short": "Hình thang, các loại tam giác"
+},
+{
+"code": "T5.HH.KHAI-TRIEN",
+"grade": 5,
+"topic": "Hình học trực quan",
+"short": "Hình khai triển"
+},
+{
+"code": "T5.HH.VE-DUONG-TRON",
+"grade": 5,
+"topic": "Hình học trực quan",
+"short": "Vẽ đường tròn"
+},
+{
+"code": "T5.HH.VE-HINH",
+"grade": 5,
+"topic": "Hình học trực quan",
+"short": "Vẽ hình thang, bình hành, thoi"
+},
+{
+"code": "T5.PS.BON-PHEP-TINH",
+"grade": 5,
+"topic": "Phân số",
+"short": "Cộng, trừ, nhân, chia phân số"
+},
+{
+"code": "T5.PS.CONG-KHAC-MAU",
+"grade": 5,
+"topic": "Phân số",
+"short": "Cộng, trừ phân số khác mẫu"
+},
+{
+"code": "T5.PS.GIAI-TOAN",
+"grade": 5,
+"topic": "Phân số",
+"short": "Giải toán về phân số"
+},
+{
+"code": "T5.PS.QUY-DONG-SO-SANH",
+"grade": 5,
+"topic": "Phân số",
+"short": "Quy đồng, so sánh phân số"
+},
+{
+"code": "T5.PS.RUT-GON",
+"grade": 5,
+"topic": "Phân số",
+"short": "Rút gọn phân số"
+},
+{
+"code": "T5.PS.THAP-PHAN-HON-SO",
+"grade": 5,
+"topic": "Phân số",
+"short": "Phân số thập phân, hỗn số"
+},
+{
+"code": "T5.STN.BON-BUOC",
+"grade": 5,
+"topic": "Số tự nhiên",
+"short": "Toán có lời văn 4 bước"
+},
+{
+"code": "T5.STN.BON-PHEP-TINH",
+"grade": 5,
+"topic": "Số tự nhiên",
+"short": "Bốn phép tính số tự nhiên"
+},
+{
+"code": "T5.STN.DOC-VIET-SO-SANH",
+"grade": 5,
+"topic": "Số tự nhiên",
+"short": "Đọc, viết, so sánh số"
+},
+{
+"code": "T5.STN.TINH-HOP-LI",
+"grade": 5,
+"topic": "Số tự nhiên",
+"short": "Tính nhẩm, tính hợp lí"
+},
+{
+"code": "T5.STN.UOC-LUONG-LAM-TRON",
+"grade": 5,
+"topic": "Số tự nhiên",
+"short": "Ước lượng, làm tròn số"
+},
+{
+"code": "T5.STP.CAU-TAO",
+"grade": 5,
+"topic": "Số thập phân",
+"short": "Hàng của số thập phân"
+},
+{
+"code": "T5.STP.DOC-VIET",
+"grade": 5,
+"topic": "Số thập phân",
+"short": "Đọc, viết số thập phân"
+},
+{
+"code": "T5.STP.LAM-TRON",
+"grade": 5,
+"topic": "Số thập phân",
+"short": "Làm tròn số thập phân"
+},
+{
+"code": "T5.STP.SAP-XEP",
+"grade": 5,
+"topic": "Số thập phân",
+"short": "Sắp xếp số thập phân"
+},
+{
+"code": "T5.STP.SO-DO",
+"grade": 5,
+"topic": "Số thập phân",
+"short": "Số đo dạng số thập phân"
+},
+{
+"code": "T5.STP.SO-SANH",
+"grade": 5,
+"topic": "Số thập phân",
+"short": "So sánh số thập phân"
+},
+{
+"code": "T5.STPPT.CHIA",
+"grade": 5,
+"topic": "Các phép tính với số thập phân",
+"short": "Chia cho số thập phân"
+},
+{
+"code": "T5.STPPT.CONG-TRU",
+"grade": 5,
+"topic": "Các phép tính với số thập phân",
+"short": "Cộng, trừ số thập phân"
+},
+{
+"code": "T5.STPPT.GIAI-TOAN",
+"grade": 5,
+"topic": "Các phép tính với số thập phân",
+"short": "Giải toán với số thập phân"
+},
+{
+"code": "T5.STPPT.NHAM-10",
+"grade": 5,
+"topic": "Các phép tính với số thập phân",
+"short": "Nhân, chia nhẩm với 10; 0,1"
+},
+{
+"code": "T5.STPPT.NHAN",
+"grade": 5,
+"topic": "Các phép tính với số thập phân",
+"short": "Nhân với số thập phân"
+},
+{
+"code": "T5.STPPT.TINH-CHAT",
+"grade": 5,
+"topic": "Các phép tính với số thập phân",
+"short": "Tính chất phép tính thập phân"
+},
+{
+"code": "T5.TK.CHON-BIEU-DIEN",
+"grade": 5,
+"topic": "Một số yếu tố thống kê",
+"short": "Chọn cách biểu diễn số liệu"
+},
+{
+"code": "T5.TK.DOC-QUAT-TRON",
+"grade": 5,
+"topic": "Một số yếu tố thống kê",
+"short": "Đọc biểu đồ quạt tròn"
+},
+{
+"code": "T5.TK.GIAI-QUYET",
+"grade": 5,
+"topic": "Một số yếu tố thống kê",
+"short": "Giải toán với quạt tròn"
+},
+{
+"code": "T5.TK.LIEN-HE",
+"grade": 5,
+"topic": "Một số yếu tố thống kê",
+"short": "Thống kê và đời sống"
+},
+{
+"code": "T5.TK.NHAN-XET",
+"grade": 5,
+"topic": "Một số yếu tố thống kê",
+"short": "Nhận xét biểu đồ quạt tròn"
+},
+{
+"code": "T5.TK.QUY-LUAT",
+"grade": 5,
+"topic": "Một số yếu tố thống kê",
+"short": "Tìm quy luật từ quạt tròn"
+},
+{
+"code": "T5.TK.THU-THAP",
+"grade": 5,
+"topic": "Một số yếu tố thống kê",
+"short": "Thu thập, sắp xếp số liệu"
+},
+{
+"code": "T5.TK.XEP-QUAT-TRON",
+"grade": 5,
+"topic": "Một số yếu tố thống kê",
+"short": "Đưa số liệu vào quạt tròn"
+},
+{
+"code": "T5.TSPT.GIA-TRI-PT",
+"grade": 5,
+"topic": "Tỉ số. Tỉ số phần trăm",
+"short": "Tìm phần trăm của một số"
+},
+{
+"code": "T5.TSPT.MAY-TINH",
+"grade": 5,
+"topic": "Tỉ số. Tỉ số phần trăm",
+"short": "Dùng máy tính cầm tay"
+},
+{
+"code": "T5.TSPT.NHAN-BIET",
+"grade": 5,
+"topic": "Tỉ số. Tỉ số phần trăm",
+"short": "Tỉ số, tỉ số phần trăm"
+},
+{
+"code": "T5.TSPT.TI-LE-BAN-DO",
+"grade": 5,
+"topic": "Tỉ số. Tỉ số phần trăm",
+"short": "Tỉ lệ bản đồ"
+},
+{
+"code": "T5.TSPT.TINH-TI-SO-PT",
+"grade": 5,
+"topic": "Tỉ số. Tỉ số phần trăm",
+"short": "Tính tỉ số phần trăm"
+},
+{
+"code": "T5.TSPT.TONG-HIEU-TI",
+"grade": 5,
+"topic": "Tỉ số. Tỉ số phần trăm",
+"short": "Tìm hai số biết tỉ số"
+},
+{
+"code": "T5.XS.TI-SO",
+"grade": 5,
+"topic": "Một số yếu tố xác suất",
+"short": "Tỉ số mô tả khả năng"
+}
+]

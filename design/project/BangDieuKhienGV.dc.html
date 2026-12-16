@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bảng điều khiển giáo viên</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1D4ED8}a:hover{color:#17325C}
+.t{border-collapse: separate; border-spacing: 0; overflow: clip}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom: 0}
+</style>
+</helmet>
+<div style="min-height: 100vh; box-sizing: border-box; background: #EEF4FB; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #13233A">
+  <header style="background: #17325C; color: #FFFFFF">
+    <div style="max-width: 1360px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px">
+      <div style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 22px">Hỗ trợ học toán <span style="font-weight: 600; font-size: 15px; color: #C9D7EE">· Giáo viên</span></div>
+      <nav aria-label="Mục giáo viên" style="display: flex; flex-wrap: wrap; gap: 4px; flex: 1">
+        <a href="BangDieuKhienGV.dc.html" style="color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 10px 14px; border-radius: 10px; background: #2A4A7A">Tổng quan</a>
+        <a href="BangDieuKhienGV.dc.html" style="color: #DCE6F5; text-decoration: none; font-weight: 600; padding: 10px 14px">Giao bài</a>
+        <a href="NapTinhHuongSai.dc.html" style="color: #DCE6F5; text-decoration: none; font-weight: 600; padding: 10px 14px">Ngân hàng</a>
+        <a href="BangDieuKhienGV.dc.html" style="color: #DCE6F5; text-decoration: none; font-weight: 600; padding: 10px 14px">Cài đặt</a>
+      </nav>
+      <button type="button" style="height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #5C77A3; background: transparent; color: #FFFFFF; font-family: inherit; font-weight: 600; font-size: 14px">Lớp 5A2 · 32 học sinh ▾</button>
+    </div>
+  </header>
+
+  <main style="max-width: 1360px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 20px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px">
+      <div>
+        <h1 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 32px; line-height: 1.1">Lớp 5A2 · Tuần 14</h1>
+        <div style="font-size: 14px; color: #52627A; margin-top: 4px">Chủ đề lớp đang học: Số thập phân và các phép tính · dữ liệu mẫu</div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px">
+        <button type="button" style="height: 44px; padding: 0 16px; border-radius: 12px; border: 2px solid #2463EB; background: #FFFFFF; color: #1D4ED8; font-family: inherit; font-weight: 700; font-size: 14px">Chiếu chế độ phụ đạo</button>
+        <button type="button" style="height: 44px; padding: 0 16px; border-radius: 12px; border: 0; background: #2463EB; color: #FFFFFF; font-family: inherit; font-weight: 700; font-size: 14px">Giao bài sàng lọc</button>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
+      <div style="background: #FFFFFF; border-radius: 18px; padding: 16px">
+        <div style="font-size: 13px; color: #52627A; font-weight: 600">Đã làm bài sàng lọc</div>
+        <div style="font-family: 'Baloo 2', sans-serif; font-size: 34px; font-weight: 800; line-height: 1.1; margin-top: 4px">28<span style="font-size: 20px; color: #52627A">/32</span></div>
+        <div style="font-size: 13px; color: #52627A">4 em chưa làm — nhắc trên lớp</div>
+      </div>
+      <div style="background: #FFFFFF; border-radius: 18px; padding: 16px">
+        <div style="font-size: 13px; color: #52627A; font-weight: 600">Sai lầm nổi bật tuần này</div>
+        <div style="font-family: 'Baloo 2', sans-serif; font-size: 34px; font-weight: 800; line-height: 1.1; margin-top: 4px">11 <span style="font-size: 20px; color: #52627A">em</span></div>
+        <div style="font-size: 13px; color: #52627A">So sánh số thập phân theo độ dài</div>
+      </div>
+      <div style="background: #FFFFFF; border-radius: 18px; padding: 16px">
+        <div style="font-size: 13px; color: #52627A; font-weight: 600">Cần thầy/cô hỗ trợ riêng</div>
+        <div style="font-family: 'Baloo 2', sans-serif; font-size: 34px; font-weight: 800; line-height: 1.1; margin-top: 4px; color: #9A3412">3 <span style="font-size: 20px">em</span></div>
+        <div style="font-size: 13px; color: #52627A">Chưa tiến bộ sau 2 tuần</div>
+      </div>
+      <div style="background: #FFFFFF; border-radius: 18px; padding: 16px">
+        <div style="font-size: 13px; color: #52627A; font-weight: 600">Ghi vào hồ sơ OPEN-EDU</div>
+        <div style="font-family: 'Baloo 2', sans-serif; font-size: 24px; font-weight: 800; line-height: 1.3; margin-top: 4px">{{ ghiTomTat }}</div>
+        <div style="font-size: 13px; color: #52627A">Theo công tắc của trường và của lớp</div>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <section style="background: #FFFFFF; border-radius: 20px; padding: 18px">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 10px">
+            <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 22px; font-weight: 800">Sai lầm nổi bật của lớp</h2>
+            <span style="font-size: 13px; color: #52627A">14 ngày qua · bộ quy tắc sai tự nhận ra</span>
+          </div>
+          <div style="overflow-x: auto">
+            <table class="t" style="width: 100%; min-width: 640px; font-size: 14px">
+              <thead><tr>
+                <th scope="col" style="width: 36%; text-align: left; padding: 8px 12px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Mã sai lầm</th>
+                <th scope="col" style="width: 26%; text-align: left; padding: 8px 12px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Kĩ năng</th>
+                <th scope="col" style="width: 8%; text-align: right; padding: 8px 12px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Số em</th>
+                <th scope="col" style="width: 15%; text-align: left; padding: 8px 12px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Hỗ trợ đã có</th>
+                <th scope="col" style="width: 15%; text-align: right; padding: 8px 12px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0"><br></th>
+              </tr></thead>
+              <tbody>
+<tr><th scope="row" style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600; font-size: 13px; font-family: ui-monospace, monospace">SO-SANH-STP-THEO-DO-DAI</th><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4">So sánh số thập phân</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: right; font-weight: 700">11</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; color: #52627A">2 tình huống</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: right"><button type="button" style="height: 36px; padding: 0 12px; border-radius: 10px; border: 2px solid #2463EB; background: #FFFFFF; color: #1D4ED8; font-weight: 700; font-family: inherit; font-size: 13px">Tạo nhóm</button></td></tr>
+<tr><th scope="row" style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600; font-size: 13px; font-family: ui-monospace, monospace">STP-NHAN-SAI-DAU-PHAY</th><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4">Nhân với số thập phân</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: right; font-weight: 700">7</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; color: #52627A">1 tình huống</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: right"><button type="button" style="height: 36px; padding: 0 12px; border-radius: 10px; border: 2px solid #2463EB; background: #FFFFFF; color: #1D4ED8; font-weight: 700; font-family: inherit; font-size: 13px">Tạo nhóm</button></td></tr>
+<tr><th scope="row" style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600; font-size: 13px; font-family: ui-monospace, monospace">STP-CHIA-QUEN-DOI-PHAY <span style="font-size: 11px; font-weight: 600; color: #9A3412; background: #FFF1E6; border-radius: 99px; padding: 2px 7px; font-family: inherit">Mã đề xuất</span></th><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4">Chia cho số thập phân</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: right; font-weight: 700">6</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; color: #52627A">1 tình huống</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: right"><button type="button" style="height: 36px; padding: 0 12px; border-radius: 10px; border: 2px solid #2463EB; background: #FFFFFF; color: #1D4ED8; font-weight: 700; font-family: inherit; font-size: 13px">Tạo nhóm</button></td></tr>
+<tr><th scope="row" style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600; font-size: 13px; font-family: ui-monospace, monospace">CONG-TU-CONG-MAU</th><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4">Cộng, trừ phân số khác mẫu</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: right; font-weight: 700">4</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; color: #52627A">3 tình huống</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: right"><button type="button" style="height: 36px; padding: 0 12px; border-radius: 10px; border: 2px solid #2463EB; background: #FFFFFF; color: #1D4ED8; font-weight: 700; font-family: inherit; font-size: 13px">Tạo nhóm</button></td></tr>
+<tr><th scope="row" style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600; font-size: 13px; font-family: ui-monospace, monospace">PHAN-TRAM-CONG-THANG</th><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4">Tìm phần trăm của một số</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: right; font-weight: 700">2</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; color: #52627A">1 tình huống</td><td style="padding: 10px 12px; border-bottom: 1px solid #E6ECF4; text-align: right"><button type="button" style="height: 36px; padding: 0 12px; border-radius: 10px; border: 2px solid #2463EB; background: #FFFFFF; color: #1D4ED8; font-weight: 700; font-family: inherit; font-size: 13px">Tạo nhóm</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section style="background: #FFFFFF; border-radius: 20px; padding: 18px">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 10px">
+            <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 22px; font-weight: 800">Bản đồ kĩ năng · Số thập phân</h2>
+            <span style="font-size: 13px; color: #52627A">Mức thạo theo mã kĩ năng OPEN-EDU · 8/32 em</span>
+          </div>
+          <div style="overflow-x: auto">
+            <table class="t" style="width: 100%; min-width: 820px; font-size: 14px">
+              <thead><tr>
+                <th scope="col" style="width: 14%; text-align: left; padding: 8px 10px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Học sinh</th>
+                <th scope="col" style="width: 10%; text-align: left; padding: 8px 10px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Đọc, viết</th>
+                <th scope="col" style="width: 10%; text-align: left; padding: 8px 10px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Hàng</th>
+                <th scope="col" style="width: 10%; text-align: left; padding: 8px 10px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">So sánh</th>
+                <th scope="col" style="width: 10%; text-align: left; padding: 8px 10px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Sắp xếp</th>
+                <th scope="col" style="width: 10%; text-align: left; padding: 8px 10px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Số đo</th>
+                <th scope="col" style="width: 10%; text-align: left; padding: 8px 10px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Làm tròn</th>
+                <th scope="col" style="width: 26%; text-align: left; padding: 8px 10px; font-size: 12px; color: #52627A; border-bottom: 2px solid #DDE5F0">Sai lầm gần nhất</th>
+              </tr></thead>
+              <tbody>
+<tr><th scope="row" style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600">Minh An</th><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #FFE8D6; color: #9A3412">Cần ôn</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #DCE8FD; color: #1D4ED8">Đang học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #EEF1F5; color: #52627A">Chưa học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; font-size: 12px; color: #52627A; font-family: ui-monospace, monospace">SO-SANH-STP-THEO-DO-DAI</td></tr>
+<tr><th scope="row" style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600">Gia Bảo</th><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #FFE8D6; color: #9A3412">Cần ôn</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #DCE8FD; color: #1D4ED8">Đang học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; font-size: 12px; color: #52627A; font-family: ui-monospace, monospace">DOI-DON-VI-SAI-HE-SO</td></tr>
+<tr><th scope="row" style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600">Bảo Chi</th><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; font-size: 12px; color: #52627A; font-family: ui-monospace, monospace">—</td></tr>
+<tr><th scope="row" style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600">Tiến Dũng</th><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #FFE8D6; color: #9A3412">Cần ôn</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #DCE8FD; color: #1D4ED8">Đang học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #FFE8D6; color: #9A3412">Cần ôn</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #DCE8FD; color: #1D4ED8">Đang học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #DCE8FD; color: #1D4ED8">Đang học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #EEF1F5; color: #52627A">Chưa học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; font-size: 12px; color: #52627A; font-family: ui-monospace, monospace">GIA-TRI-CHU-SO-NHAM-HANG</td></tr>
+<tr><th scope="row" style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600">Thu Hà</th><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #FFE8D6; color: #9A3412">Cần ôn</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #FFE8D6; color: #9A3412">Cần ôn</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #DCE8FD; color: #1D4ED8">Đang học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; font-size: 12px; color: #52627A; font-family: ui-monospace, monospace">SO-SANH-STP-THEO-DO-DAI</td></tr>
+<tr><th scope="row" style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600">Đăng Khôi</th><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #DCE8FD; color: #1D4ED8">Đang học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #FFE8D6; color: #9A3412">Cần ôn</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; font-size: 12px; color: #52627A; font-family: ui-monospace, monospace">LAM-TRON-CAT-BO</td></tr>
+<tr><th scope="row" style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600">Ngọc Lan</th><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #17325C; color: #FFFFFF">Vững</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #DCE8FD; color: #1D4ED8">Đang học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; font-size: 12px; color: #52627A; font-family: ui-monospace, monospace">—</td></tr>
+<tr><th scope="row" style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; text-align: left; font-weight: 600">Quang Minh</th><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #DCE8FD; color: #1D4ED8">Đang học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #FFE8D6; color: #9A3412">Cần ôn</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #FFE8D6; color: #9A3412">Cần ôn</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #EEF1F5; color: #52627A">Chưa học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #DCE8FD; color: #1D4ED8">Đang học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4"><span style="display: inline-block; padding: 4px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 16px; white-space: nowrap; text-align: center; background: #EEF1F5; color: #52627A">Chưa học</span></td><td style="padding: 8px 10px; border-bottom: 1px solid #E6ECF4; font-size: 12px; color: #52627A; font-family: ui-monospace, monospace">SO-SANH-STP-THEO-DO-DAI</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <aside style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+        <section style="background: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+          <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 20px; font-weight: 800">Gợi ý nhóm</h2>
+          <div style="border: 2px solid #DDE5F0; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+            <div style="display: flex; justify-content: space-between; gap: 8px"><b>Nhóm Stevin · 6 em</b><span style="font-size: 12px; font-weight: 600; color: #9A3412; background: #FFF1E6; border-radius: 99px; padding: 2px 8px">Bù nền</span></div>
+            <div style="font-size: 13px; color: #52627A">Cùng mắc SO-SANH-STP-THEO-DO-DAI · gốc: hàng của số thập phân</div>
+            <button type="button" style="align-self: flex-start; height: 36px; padding: 0 12px; border-radius: 10px; border: 0; background: #2463EB; color: #FFFFFF; font-weight: 700; font-family: inherit; font-size: 13px">Giao bài bù 4 bước</button>
+          </div>
+          <div style="border: 2px solid #DDE5F0; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+            <div style="display: flex; justify-content: space-between; gap: 8px"><b>Nhóm Al-Khwarizmi · 4 em</b><span style="font-size: 12px; font-weight: 600; color: #9A3412; background: #FFF1E6; border-radius: 99px; padding: 2px 8px">Bù nền</span></div>
+            <div style="font-size: 13px; color: #52627A">Cùng mắc STP-NHAN-SAI-DAU-PHAY</div>
+          </div>
+          <div style="border: 2px solid #DDE5F0; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+            <div style="display: flex; justify-content: space-between; gap: 8px"><b>Nhóm Hypatia · 5 em</b><span style="font-size: 12px; font-weight: 600; color: #1D4ED8; background: #DCE8FD; border-radius: 99px; padding: 2px 8px">Mở rộng</span></div>
+            <div style="font-size: 13px; color: #52627A">Vững cả 6 kĩ năng — giao thử thách nâng cao</div>
+          </div>
+        </section>
+
+        <section style="background: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 8px">
+          <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 20px; font-weight: 800">Ngân hàng tình huống</h2>
+          <div style="display: flex; justify-content: space-between; font-size: 14px"><span>Chờ tổ chuyên môn duyệt</span><b>2 tình huống · 1 mã mới</b></div>
+          <div style="display: flex; justify-content: space-between; font-size: 14px"><span>Đáp án sai chưa có mã</span><b>3</b></div>
+          <div style="font-size: 13px; color: #52627A; background: #EEF4FB; border-radius: 12px; padding: 8px 10px">Vd: "3,4" cho câu "Viết 3/4 dưới dạng số thập phân" — 2 em</div>
+          <a href="NapTinhHuongSai.dc.html" style="font-weight: 700; font-size: 14px">Nạp lỗi sai và hướng dẫn từ Excel →</a>
+        </section>
+
+        <section style="background: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+          <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 20px; font-weight: 800">Hồ sơ học tập OPEN-EDU</h2>
+          <sc-for list="{{ toggles }}" as="t" hint-placeholder-count="3">
+            <button type="button" role="switch" aria-checked="{{ t.on }}" onClick="{{ t.flip }}" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 6px 0; border: 0; background: transparent; font-family: inherit; color: #13233A; text-align: left; cursor: pointer">
+              <span style="display: flex; flex-direction: column"><b style="font-size: 14px">{{ t.label }}</b><span style="font-size: 12px; color: #52627A">{{ t.note }}</span></span>
+              <span style="{{ t.track }}"><span style="{{ t.knob }}"></span></span>
+            </button>
+          </sc-for>
+          <button type="button" style="height: 40px; border-radius: 10px; border: 2px solid #DDE5F0; background: #FFFFFF; color: #17325C; font-family: inherit; font-weight: 700; font-size: 13px">Gỡ kết quả đã gửi của một em…</button>
+          <div style="font-size: 12px; color: #52627A">Tắt công tắc thì kết quả cũ vẫn giữ trên OPEN-EDU; muốn xóa thì bấm gỡ.</div>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1320}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { l1: true, l2: true, ph: true }; }
+  renderVals() {
+    const s = this.state;
+    const mk = (key, label, note) => {
+      const on = s[key];
+      return {
+        label, note, on,
+        flip: () => this.setState({ [key]: !on }),
+        track: 'width: 48px; height: 28px; border-radius: 99px; flex: none; position: relative; background: ' + (on ? '#2463EB' : '#B8C4D6'),
+        knob: 'position: absolute; top: 3px; width: 22px; height: 22px; border-radius: 99px; background: #FFFFFF; left: ' + (on ? '23px' : '3px'),
+      };
+    };
+    return {
+      toggles: [
+        mk('l1', 'Mức 1 · Hoạt động', 'Số câu đúng, kĩ năng đã luyện mỗi phiên'),
+        mk('l2', 'Mức 2 · Bằng chứng mức thạo', 'Từng câu đúng/sai, mã sai lầm — OPEN-EDU tự tính mức thạo'),
+        mk('ph', 'Phụ huynh xem kết quả', 'Phụ huynh vẫn tự tắt được cho con mình'),
+      ],
+      ghiTomTat: (s.l1 ? 'Mức 1 bật' : 'Mức 1 tắt') + ' · ' + (s.l2 ? 'Mức 2 bật' : 'Mức 2 tắt'),
+    };
+  }
+}
+</script>
+</body>
+</html>

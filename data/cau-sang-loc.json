@@ -1,0 +1,3461 @@
+[
+  {
+    "id": "PS-RG-1",
+    "kiNang": "T5.PS.RUT-GON",
+    "baiKNTT": "Bài 3",
+    "muc": 1,
+    "deBai": "Rút gọn phân số 12/18 thành phân số tối giản.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_rut_gon",
+    "thamSo": {
+      "a": 12,
+      "b": 18
+    },
+    "dapAnDung": "2/3",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "6/9",
+        "ma": "RUT-GON-CHUA-TOI-GIAN",
+        "maKhac": [],
+        "ghiChu": "Mới chia cả tử và mẫu cho 2",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "4/6",
+        "ma": "RUT-GON-CHUA-TOI-GIAN",
+        "maKhac": [],
+        "ghiChu": "Mới chia cả tử và mẫu cho 3",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "2/3"
+        ],
+        "misconceptions": {
+          "6/9": "RUT-GON-CHUA-TOI-GIAN",
+          "4/6": "RUT-GON-CHUA-TOI-GIAN"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-RG-2",
+    "kiNang": "T5.PS.RUT-GON",
+    "baiKNTT": "Bài 3",
+    "muc": 2,
+    "deBai": "Rút gọn phân số 24/36 thành phân số tối giản.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_rut_gon",
+    "thamSo": {
+      "a": 24,
+      "b": 36
+    },
+    "dapAnDung": "2/3",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "12/18",
+        "ma": "RUT-GON-CHUA-TOI-GIAN",
+        "maKhac": [],
+        "ghiChu": "Mới chia cả tử và mẫu cho 2",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "4/6",
+        "ma": "RUT-GON-CHUA-TOI-GIAN",
+        "maKhac": [],
+        "ghiChu": "Mới chia cả tử và mẫu cho 6",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "2/3"
+        ],
+        "misconceptions": {
+          "12/18": "RUT-GON-CHUA-TOI-GIAN",
+          "4/6": "RUT-GON-CHUA-TOI-GIAN"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-RG-3",
+    "kiNang": "T5.PS.RUT-GON",
+    "baiKNTT": "Bài 3",
+    "muc": 3,
+    "deBai": "Lớp 5A có 60 bạn, trong đó 45 bạn thích đá cầu. Viết phân số tối giản chỉ số bạn thích đá cầu so với cả lớp.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_rut_gon",
+    "thamSo": {
+      "a": 45,
+      "b": 60
+    },
+    "dapAnDung": "3/4",
+    "cachVietDungKhac": [
+      "0,75"
+    ],
+    "saiDuDoan": [
+      {
+        "dapAn": "15/20",
+        "ma": "RUT-GON-CHUA-TOI-GIAN",
+        "maKhac": [],
+        "ghiChu": "Mới chia cả tử và mẫu cho 3",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "9/12",
+        "ma": "RUT-GON-CHUA-TOI-GIAN",
+        "maKhac": [],
+        "ghiChu": "Mới chia cả tử và mẫu cho 5",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "3/4"
+        ],
+        "misconceptions": {
+          "15/20": "RUT-GON-CHUA-TOI-GIAN",
+          "0.75": "RUT-GON-CHUA-TOI-GIAN",
+          "9/12": "RUT-GON-CHUA-TOI-GIAN"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-QD-1",
+    "kiNang": "T5.PS.QUY-DONG-SO-SANH",
+    "baiKNTT": "Bài 3",
+    "muc": 1,
+    "deBai": "Điền dấu >, <, = : 3/4 … 3/8",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_so_sanh",
+    "thamSo": {
+      "a": 3,
+      "b": 4,
+      "c": 3,
+      "d": 8
+    },
+    "dapAnDung": ">",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "=",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [],
+        "ghiChu": "Chỉ so sánh tử số, không quy đồng",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "<",
+        "ma": "PS-MAU-LON-HON-LON-HON",
+        "maKhac": [],
+        "ghiChu": "Nghĩ mẫu số lớn hơn thì phân số lớn hơn",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "MCQ",
+      "payload": {
+        "options": [
+          {
+            "id": "lt",
+            "text": "<"
+          },
+          {
+            "id": "gt",
+            "text": ">"
+          },
+          {
+            "id": "eq",
+            "text": "="
+          }
+        ]
+      },
+      "key": {
+        "correct": "gt",
+        "misconceptions": {
+          "eq": "KHONG-QUY-DONG",
+          "lt": "PS-MAU-LON-HON-LON-HON"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-QD-2",
+    "kiNang": "T5.PS.QUY-DONG-SO-SANH",
+    "baiKNTT": "Bài 3",
+    "muc": 2,
+    "deBai": "Tìm số thích hợp: 2/3 = …/12",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_bang_nhau",
+    "thamSo": {
+      "a": 2,
+      "b": 3,
+      "m": 12
+    },
+    "dapAnDung": "8",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "2",
+        "ma": "QUY-DONG-CHI-NHAN-MAU",
+        "maKhac": [],
+        "ghiChu": "Nhân (chia) mẫu số nhưng giữ nguyên tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "11",
+        "ma": "CONG-CUNG-SO-TU-MAU",
+        "maKhac": [],
+        "ghiChu": "Cộng 9 vào cả tử và mẫu",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "8"
+        ],
+        "misconceptions": {
+          "2": "QUY-DONG-CHI-NHAN-MAU",
+          "11": "CONG-CUNG-SO-TU-MAU"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-QD-3",
+    "kiNang": "T5.PS.QUY-DONG-SO-SANH",
+    "baiKNTT": "Bài 3",
+    "muc": 3,
+    "deBai": "An đã đọc 5/6 cuốn truyện, Bình đọc 7/12 cuốn truyện như thế. Điền dấu >, <, = : 5/6 … 7/12",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_so_sanh",
+    "thamSo": {
+      "a": 5,
+      "b": 6,
+      "c": 7,
+      "d": 12
+    },
+    "dapAnDung": ">",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "<",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [
+          "PS-MAU-LON-HON-LON-HON"
+        ],
+        "ghiChu": "Chỉ so sánh tử số, không quy đồng",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "MCQ",
+      "payload": {
+        "options": [
+          {
+            "id": "lt",
+            "text": "<"
+          },
+          {
+            "id": "gt",
+            "text": ">"
+          },
+          {
+            "id": "eq",
+            "text": "="
+          }
+        ]
+      },
+      "key": {
+        "correct": "gt",
+        "misconceptions": {
+          "lt": "KHONG-QUY-DONG"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-HS-1",
+    "kiNang": "T5.PS.THAP-PHAN-HON-SO",
+    "baiKNTT": "Bài 4",
+    "muc": 1,
+    "deBai": "Viết hỗn số 2 1/3 thành phân số.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "hon_so_ra_ps",
+    "thamSo": {
+      "w": 2,
+      "a": 1,
+      "b": 3
+    },
+    "dapAnDung": "7/3",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "3/3",
+        "ma": "HON-SO-DOI-SAI",
+        "maKhac": [],
+        "ghiChu": "Cộng phần nguyên vào tử số",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "5/3",
+        "ma": "HON-SO-DOI-SAI",
+        "maKhac": [],
+        "ghiChu": "Nhân phần nguyên với tử số rồi cộng mẫu số",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "7/3"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "PS-HS-2",
+    "kiNang": "T5.PS.THAP-PHAN-HON-SO",
+    "baiKNTT": "Bài 4",
+    "muc": 2,
+    "deBai": "Viết hỗn số 3 2/5 thành phân số.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "hon_so_ra_ps",
+    "thamSo": {
+      "w": 3,
+      "a": 2,
+      "b": 5
+    },
+    "dapAnDung": "17/5",
+    "cachVietDungKhac": [
+      "3,4"
+    ],
+    "saiDuDoan": [
+      {
+        "dapAn": "5/5",
+        "ma": "HON-SO-DOI-SAI",
+        "maKhac": [],
+        "ghiChu": "Cộng phần nguyên vào tử số",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "11/5",
+        "ma": "HON-SO-DOI-SAI",
+        "maKhac": [],
+        "ghiChu": "Nhân phần nguyên với tử số rồi cộng mẫu số",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "17/5",
+          "3,4"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "PS-HS-3",
+    "kiNang": "T5.PS.THAP-PHAN-HON-SO",
+    "baiKNTT": "Bài 7",
+    "muc": 3,
+    "deBai": "Một sợi dây dài 4 3/10 m. Viết độ dài sợi dây dưới dạng phân số thập phân (đơn vị mét).",
+    "donVi": "m",
+    "ghiChu": "",
+    "dang": "hon_so_ra_ps",
+    "thamSo": {
+      "w": 4,
+      "a": 3,
+      "b": 10
+    },
+    "dapAnDung": "43/10",
+    "cachVietDungKhac": [
+      "4,3"
+    ],
+    "saiDuDoan": [
+      {
+        "dapAn": "7/10",
+        "ma": "HON-SO-DOI-SAI",
+        "maKhac": [],
+        "ghiChu": "Cộng phần nguyên vào tử số",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "22/10",
+        "ma": "HON-SO-DOI-SAI",
+        "maKhac": [],
+        "ghiChu": "Nhân phần nguyên với tử số rồi cộng mẫu số",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "43/10",
+          "4,3"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "PS-4PT-1",
+    "kiNang": "T5.PS.BON-PHEP-TINH",
+    "baiKNTT": "Bài 5",
+    "muc": 1,
+    "deBai": "Tính: 1/4 + 3/8",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_cong_tru",
+    "thamSo": {
+      "a": 1,
+      "b": 4,
+      "c": 3,
+      "d": 8,
+      "phep": "+"
+    },
+    "dapAnDung": "5/8",
+    "cachVietDungKhac": [
+      "0,625"
+    ],
+    "saiDuDoan": [
+      {
+        "dapAn": "4/12",
+        "ma": "CONG-TU-CONG-MAU",
+        "maKhac": [],
+        "ghiChu": "Cộng tử với tử, mẫu với mẫu",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "4/8",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [
+          "QUY-DONG-CHI-NHAN-MAU"
+        ],
+        "ghiChu": "Giữ mẫu số lớn hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "4/4",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [],
+        "ghiChu": "Giữ mẫu số bé hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "4/32",
+        "ma": "QUY-DONG-CHI-NHAN-MAU",
+        "maKhac": [],
+        "ghiChu": "Lấy tích hai mẫu làm mẫu chung, giữ nguyên tử số",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "5/8",
+          "0,625"
+        ],
+        "misconceptions": {
+          "1": "KHONG-QUY-DONG",
+          "4/12": "CONG-TU-CONG-MAU",
+          "1/3": "CONG-TU-CONG-MAU",
+          "4/8": "KHONG-QUY-DONG",
+          "1/2": "KHONG-QUY-DONG",
+          "0.5": "KHONG-QUY-DONG",
+          "4/4": "KHONG-QUY-DONG",
+          "4/32": "QUY-DONG-CHI-NHAN-MAU",
+          "1/8": "QUY-DONG-CHI-NHAN-MAU",
+          "0.125": "QUY-DONG-CHI-NHAN-MAU"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-4PT-2",
+    "kiNang": "T5.PS.BON-PHEP-TINH",
+    "baiKNTT": "Bài 5",
+    "muc": 2,
+    "deBai": "Tính: 5/6 − 1/3",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_cong_tru",
+    "thamSo": {
+      "a": 5,
+      "b": 6,
+      "c": 1,
+      "d": 3,
+      "phep": "-"
+    },
+    "dapAnDung": "1/2",
+    "cachVietDungKhac": [
+      "0,5"
+    ],
+    "saiDuDoan": [
+      {
+        "dapAn": "4/3",
+        "ma": "CONG-TU-CONG-MAU",
+        "maKhac": [
+          "KHONG-QUY-DONG"
+        ],
+        "ghiChu": "Trừ tử cho tử, mẫu cho mẫu",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "4/6",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [
+          "QUY-DONG-CHI-NHAN-MAU"
+        ],
+        "ghiChu": "Giữ mẫu số lớn hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "4/18",
+        "ma": "QUY-DONG-CHI-NHAN-MAU",
+        "maKhac": [],
+        "ghiChu": "Lấy tích hai mẫu làm mẫu chung, giữ nguyên tử số",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "1/2",
+          "0,5"
+        ],
+        "misconceptions": {
+          "4/3": "CONG-TU-CONG-MAU",
+          "4/6": "KHONG-QUY-DONG",
+          "2/3": "KHONG-QUY-DONG",
+          "4/18": "QUY-DONG-CHI-NHAN-MAU",
+          "2/9": "QUY-DONG-CHI-NHAN-MAU"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-4PT-3",
+    "kiNang": "T5.PS.BON-PHEP-TINH",
+    "baiKNTT": "Bài 5",
+    "muc": 3,
+    "deBai": "Tính: 2/3 : 4/5",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_chia",
+    "thamSo": {
+      "a": 2,
+      "b": 3,
+      "c": 4,
+      "d": 5
+    },
+    "dapAnDung": "5/6",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "8/15",
+        "ma": "CHIA-PS-KHONG-DAO",
+        "maKhac": [],
+        "ghiChu": "Nhân thẳng với phân số thứ hai, không đảo ngược",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "12/10",
+        "ma": "CHIA-PS-KHONG-DAO",
+        "maKhac": [],
+        "ghiChu": "Đảo ngược nhầm phân số thứ nhất",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "5/6"
+        ],
+        "misconceptions": {
+          "8/15": "CHIA-PS-KHONG-DAO",
+          "12/10": "CHIA-PS-KHONG-DAO",
+          "6/5": "CHIA-PS-KHONG-DAO",
+          "1.2": "CHIA-PS-KHONG-DAO"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-KM-1",
+    "kiNang": "T5.PS.CONG-KHAC-MAU",
+    "baiKNTT": "Bài 6",
+    "muc": 1,
+    "deBai": "Tính: 1/2 + 1/3",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_cong_tru",
+    "thamSo": {
+      "a": 1,
+      "b": 2,
+      "c": 1,
+      "d": 3,
+      "phep": "+"
+    },
+    "dapAnDung": "5/6",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "2/5",
+        "ma": "CONG-TU-CONG-MAU",
+        "maKhac": [],
+        "ghiChu": "Cộng tử với tử, mẫu với mẫu",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "2/3",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [],
+        "ghiChu": "Giữ mẫu số lớn hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "2/2",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [],
+        "ghiChu": "Giữ mẫu số bé hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "2/6",
+        "ma": "QUY-DONG-CHI-NHAN-MAU",
+        "maKhac": [],
+        "ghiChu": "Quy đồng mẫu số nhưng giữ nguyên tử số",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "5/6"
+        ],
+        "misconceptions": {
+          "1": "KHONG-QUY-DONG",
+          "2/5": "CONG-TU-CONG-MAU",
+          "0.4": "CONG-TU-CONG-MAU",
+          "2/3": "KHONG-QUY-DONG",
+          "2/2": "KHONG-QUY-DONG",
+          "2/6": "QUY-DONG-CHI-NHAN-MAU",
+          "1/3": "QUY-DONG-CHI-NHAN-MAU"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-KM-2",
+    "kiNang": "T5.PS.CONG-KHAC-MAU",
+    "baiKNTT": "Bài 6",
+    "muc": 2,
+    "deBai": "Tính: 2/3 + 1/4",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_cong_tru",
+    "thamSo": {
+      "a": 2,
+      "b": 3,
+      "c": 1,
+      "d": 4,
+      "phep": "+"
+    },
+    "dapAnDung": "11/12",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "3/7",
+        "ma": "CONG-TU-CONG-MAU",
+        "maKhac": [],
+        "ghiChu": "Cộng tử với tử, mẫu với mẫu",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "3/4",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [],
+        "ghiChu": "Giữ mẫu số lớn hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "3/3",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [],
+        "ghiChu": "Giữ mẫu số bé hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "3/12",
+        "ma": "QUY-DONG-CHI-NHAN-MAU",
+        "maKhac": [],
+        "ghiChu": "Quy đồng mẫu số nhưng giữ nguyên tử số",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "11/12"
+        ],
+        "misconceptions": {
+          "1": "KHONG-QUY-DONG",
+          "3/7": "CONG-TU-CONG-MAU",
+          "3/4": "KHONG-QUY-DONG",
+          "0.75": "KHONG-QUY-DONG",
+          "3/3": "KHONG-QUY-DONG",
+          "3/12": "QUY-DONG-CHI-NHAN-MAU",
+          "1/4": "QUY-DONG-CHI-NHAN-MAU",
+          "0.25": "QUY-DONG-CHI-NHAN-MAU"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-KM-3",
+    "kiNang": "T5.PS.CONG-KHAC-MAU",
+    "baiKNTT": "Bài 6",
+    "muc": 3,
+    "deBai": "Tính: 3/4 − 2/5",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_cong_tru",
+    "thamSo": {
+      "a": 3,
+      "b": 4,
+      "c": 2,
+      "d": 5,
+      "phep": "-"
+    },
+    "dapAnDung": "7/20",
+    "cachVietDungKhac": [
+      "0,35"
+    ],
+    "saiDuDoan": [
+      {
+        "dapAn": "1/5",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [],
+        "ghiChu": "Giữ mẫu số lớn hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "1/4",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [],
+        "ghiChu": "Giữ mẫu số bé hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "1/20",
+        "ma": "QUY-DONG-CHI-NHAN-MAU",
+        "maKhac": [],
+        "ghiChu": "Quy đồng mẫu số nhưng giữ nguyên tử số",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "7/20",
+          "0,35"
+        ],
+        "misconceptions": {
+          "1/5": "KHONG-QUY-DONG",
+          "0.2": "KHONG-QUY-DONG",
+          "1/4": "KHONG-QUY-DONG",
+          "0.25": "KHONG-QUY-DONG",
+          "1/20": "QUY-DONG-CHI-NHAN-MAU",
+          "0.05": "QUY-DONG-CHI-NHAN-MAU"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-GT-1",
+    "kiNang": "T5.PS.GIAI-TOAN",
+    "baiKNTT": "Bài 5",
+    "muc": 1,
+    "deBai": "Mẹ mua 3/4 kg đường, đã dùng 1/2 kg. Hỏi còn lại bao nhiêu ki-lô-gam đường?",
+    "donVi": "kg",
+    "ghiChu": "",
+    "dang": "ps_cong_tru",
+    "thamSo": {
+      "a": 3,
+      "b": 4,
+      "c": 1,
+      "d": 2,
+      "phep": "-"
+    },
+    "dapAnDung": "1/4",
+    "cachVietDungKhac": [
+      "0,25"
+    ],
+    "saiDuDoan": [
+      {
+        "dapAn": "2/2",
+        "ma": "CONG-TU-CONG-MAU",
+        "maKhac": [
+          "KHONG-QUY-DONG"
+        ],
+        "ghiChu": "Trừ tử cho tử, mẫu cho mẫu",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "2/4",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [
+          "QUY-DONG-CHI-NHAN-MAU"
+        ],
+        "ghiChu": "Giữ mẫu số lớn hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "1/4",
+          "0,25"
+        ],
+        "misconceptions": {
+          "1": "CONG-TU-CONG-MAU",
+          "2/2": "CONG-TU-CONG-MAU",
+          "2/4": "KHONG-QUY-DONG",
+          "1/2": "KHONG-QUY-DONG",
+          "0.5": "KHONG-QUY-DONG"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-GT-2",
+    "kiNang": "T5.PS.GIAI-TOAN",
+    "baiKNTT": "Bài 9",
+    "muc": 2,
+    "deBai": "Buổi sáng cửa hàng bán 2/5 số gạo, buổi chiều bán 1/3 số gạo. Cả hai buổi bán được mấy phần số gạo?",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ps_cong_tru",
+    "thamSo": {
+      "a": 2,
+      "b": 5,
+      "c": 1,
+      "d": 3,
+      "phep": "+"
+    },
+    "dapAnDung": "11/15",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "3/8",
+        "ma": "CONG-TU-CONG-MAU",
+        "maKhac": [],
+        "ghiChu": "Cộng tử với tử, mẫu với mẫu",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "3/5",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [],
+        "ghiChu": "Giữ mẫu số lớn hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "3/3",
+        "ma": "KHONG-QUY-DONG",
+        "maKhac": [],
+        "ghiChu": "Giữ mẫu số bé hơn, cộng/trừ luôn tử số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "3/15",
+        "ma": "QUY-DONG-CHI-NHAN-MAU",
+        "maKhac": [],
+        "ghiChu": "Quy đồng mẫu số nhưng giữ nguyên tử số",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "11/15"
+        ],
+        "misconceptions": {
+          "1": "KHONG-QUY-DONG",
+          "3/8": "CONG-TU-CONG-MAU",
+          "0.375": "CONG-TU-CONG-MAU",
+          "3/5": "KHONG-QUY-DONG",
+          "0.6": "KHONG-QUY-DONG",
+          "3/3": "KHONG-QUY-DONG",
+          "3/15": "QUY-DONG-CHI-NHAN-MAU",
+          "1/5": "QUY-DONG-CHI-NHAN-MAU",
+          "0.2": "QUY-DONG-CHI-NHAN-MAU"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS-GT-3",
+    "kiNang": "T5.PS.GIAI-TOAN",
+    "baiKNTT": "Bài 9",
+    "muc": 3,
+    "deBai": "Một tấm vải dài 2/3 m được cắt thành các mảnh, mỗi mảnh dài 2/9 m. Cắt được bao nhiêu mảnh?",
+    "donVi": "mảnh",
+    "ghiChu": "",
+    "dang": "ps_chia",
+    "thamSo": {
+      "a": 2,
+      "b": 3,
+      "c": 2,
+      "d": 9
+    },
+    "dapAnDung": "3",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "4/27",
+        "ma": "CHIA-PS-KHONG-DAO",
+        "maKhac": [],
+        "ghiChu": "Nhân thẳng với phân số thứ hai, không đảo ngược",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "6/18",
+        "ma": "CHIA-PS-KHONG-DAO",
+        "maKhac": [],
+        "ghiChu": "Đảo ngược nhầm phân số thứ nhất",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "3"
+        ],
+        "misconceptions": {
+          "4/27": "CHIA-PS-KHONG-DAO",
+          "6/18": "CHIA-PS-KHONG-DAO",
+          "1/3": "CHIA-PS-KHONG-DAO"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-DV-1",
+    "kiNang": "T5.STP.DOC-VIET",
+    "baiKNTT": "Bài 10",
+    "muc": 1,
+    "deBai": "Viết số thập phân gồm: 3 đơn vị, 7 phần trăm.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "viet_stp_tu_hang",
+    "thamSo": {
+      "hang": {
+        "0": 3,
+        "-2": 7
+      }
+    },
+    "dapAnDung": "3,07",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "3,7",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Viết liền các chữ số, bỏ quên hàng trống (không viết chữ số 0)",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "3,07"
+        ],
+        "misconceptions": {
+          "3.7": "GIA-TRI-CHU-SO-NHAM-HANG"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-DV-2",
+    "kiNang": "T5.STP.DOC-VIET",
+    "baiKNTT": "Bài 10",
+    "muc": 2,
+    "deBai": "Viết số thập phân gồm: 25 đơn vị, 4 phần nghìn.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "viet_stp_tu_hang",
+    "thamSo": {
+      "hang": {
+        "0": 5,
+        "1": 2,
+        "-3": 4
+      }
+    },
+    "dapAnDung": "25,004",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "25,4",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Viết liền các chữ số, bỏ quên hàng trống (không viết chữ số 0)",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "25,004"
+        ],
+        "misconceptions": {
+          "25.4": "GIA-TRI-CHU-SO-NHAM-HANG"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-DV-3",
+    "kiNang": "T5.STP.DOC-VIET",
+    "baiKNTT": "Bài 10",
+    "muc": 3,
+    "deBai": "Viết số thập phân: \"không phẩy năm trăm linh tám\" (0 đơn vị, 5 phần mười, 8 phần nghìn).",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "viet_stp_tu_hang",
+    "thamSo": {
+      "hang": {
+        "-1": 5,
+        "-3": 8
+      }
+    },
+    "dapAnDung": "0,508",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,58",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Viết liền các chữ số, bỏ quên hàng trống (không viết chữ số 0)",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "0,508"
+        ],
+        "misconceptions": {
+          "0.58": "GIA-TRI-CHU-SO-NHAM-HANG"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-CT-1",
+    "kiNang": "T5.STP.CAU-TAO",
+    "baiKNTT": "Bài 10",
+    "muc": 1,
+    "deBai": "Chữ số 9 trong số 52,9 có giá trị là bao nhiêu?",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "gia_tri_chu_so",
+    "thamSo": {
+      "x": "52,9",
+      "chuSo": "9"
+    },
+    "dapAnDung": "0,9",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "9",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Lấy chính chữ số làm giá trị",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "0,09",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Đếm nhầm sang hàng thấp hơn một bậc",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "0,9"
+        ],
+        "misconceptions": {
+          "9": "GIA-TRI-CHU-SO-NHAM-HANG",
+          "0.09": "GIA-TRI-CHU-SO-NHAM-HANG"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-CT-2",
+    "kiNang": "T5.STP.CAU-TAO",
+    "baiKNTT": "Bài 10",
+    "muc": 2,
+    "deBai": "Chữ số 7 trong số 3,475 có giá trị là bao nhiêu?",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "gia_tri_chu_so",
+    "thamSo": {
+      "x": "3,475",
+      "chuSo": "7"
+    },
+    "dapAnDung": "0,07",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "7",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Lấy chính chữ số làm giá trị",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "0,7",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Đếm nhầm sang hàng cao hơn một bậc",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "0,007",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Đếm nhầm sang hàng thấp hơn một bậc",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "0,07"
+        ],
+        "misconceptions": {
+          "7": "GIA-TRI-CHU-SO-NHAM-HANG",
+          "0.7": "GIA-TRI-CHU-SO-NHAM-HANG",
+          "0.007": "GIA-TRI-CHU-SO-NHAM-HANG"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-CT-3",
+    "kiNang": "T5.STP.CAU-TAO",
+    "baiKNTT": "Bài 10",
+    "muc": 3,
+    "deBai": "Chữ số 6 trong số 108,36 có giá trị là bao nhiêu?",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "gia_tri_chu_so",
+    "thamSo": {
+      "x": "108,36",
+      "chuSo": "6"
+    },
+    "dapAnDung": "0,06",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "6",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Lấy chính chữ số làm giá trị",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "0,6",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Đếm nhầm sang hàng cao hơn một bậc",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "0,006",
+        "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+        "maKhac": [],
+        "ghiChu": "Đếm nhầm sang hàng thấp hơn một bậc",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "0,06"
+        ],
+        "misconceptions": {
+          "6": "GIA-TRI-CHU-SO-NHAM-HANG",
+          "0.6": "GIA-TRI-CHU-SO-NHAM-HANG",
+          "0.006": "GIA-TRI-CHU-SO-NHAM-HANG"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-SS-1",
+    "kiNang": "T5.STP.SO-SANH",
+    "baiKNTT": "Bài 11",
+    "muc": 1,
+    "deBai": "Điền dấu >, <, = : 0,25 … 0,3",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_so_sanh",
+    "thamSo": {
+      "x": "0,25",
+      "y": "0,3"
+    },
+    "dapAnDung": "<",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": ">",
+        "ma": "SO-SANH-STP-THEO-DO-DAI",
+        "maKhac": [],
+        "ghiChu": "So sánh phần thập phân như số tự nhiên (số nào nhiều chữ số hơn thì lớn hơn)",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "MCQ",
+      "payload": {
+        "options": [
+          {
+            "id": "lt",
+            "text": "<"
+          },
+          {
+            "id": "gt",
+            "text": ">"
+          },
+          {
+            "id": "eq",
+            "text": "="
+          }
+        ]
+      },
+      "key": {
+        "correct": "lt",
+        "misconceptions": {
+          "gt": "SO-SANH-STP-THEO-DO-DAI"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-SS-2",
+    "kiNang": "T5.STP.SO-SANH",
+    "baiKNTT": "Bài 11",
+    "muc": 2,
+    "deBai": "Điền dấu >, <, = : 2,5 … 2,45",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_so_sanh",
+    "thamSo": {
+      "x": "2,5",
+      "y": "2,45"
+    },
+    "dapAnDung": ">",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "<",
+        "ma": "SO-SANH-STP-THEO-DO-DAI",
+        "maKhac": [],
+        "ghiChu": "So sánh phần thập phân như số tự nhiên (số nào nhiều chữ số hơn thì lớn hơn)",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "MCQ",
+      "payload": {
+        "options": [
+          {
+            "id": "lt",
+            "text": "<"
+          },
+          {
+            "id": "gt",
+            "text": ">"
+          },
+          {
+            "id": "eq",
+            "text": "="
+          }
+        ]
+      },
+      "key": {
+        "correct": "gt",
+        "misconceptions": {
+          "lt": "SO-SANH-STP-THEO-DO-DAI"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-SS-3",
+    "kiNang": "T5.STP.SO-SANH",
+    "baiKNTT": "Bài 11",
+    "muc": 3,
+    "deBai": "Bạn Nam nhảy xa được 0,7 m, bạn Hà nhảy được 0,65 m. Điền dấu >, <, = : 0,7 … 0,65",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_so_sanh",
+    "thamSo": {
+      "x": "0,7",
+      "y": "0,65"
+    },
+    "dapAnDung": ">",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "<",
+        "ma": "SO-SANH-STP-THEO-DO-DAI",
+        "maKhac": [],
+        "ghiChu": "So sánh phần thập phân như số tự nhiên (số nào nhiều chữ số hơn thì lớn hơn)",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "MCQ",
+      "payload": {
+        "options": [
+          {
+            "id": "lt",
+            "text": "<"
+          },
+          {
+            "id": "gt",
+            "text": ">"
+          },
+          {
+            "id": "eq",
+            "text": "="
+          }
+        ]
+      },
+      "key": {
+        "correct": "gt",
+        "misconceptions": {
+          "lt": "SO-SANH-STP-THEO-DO-DAI"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-SX-1",
+    "kiNang": "T5.STP.SAP-XEP",
+    "baiKNTT": "Bài 11",
+    "muc": 1,
+    "deBai": "Xếp các số theo thứ tự từ bé đến lớn: 0,5; 0,45; 0,6",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_sap_xep",
+    "thamSo": {
+      "cacSo": [
+        "0,5",
+        "0,45",
+        "0,6"
+      ]
+    },
+    "dapAnDung": "0,45; 0,5; 0,6",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,5; 0,6; 0,45",
+        "ma": "SO-SANH-STP-THEO-DO-DAI",
+        "maKhac": [],
+        "ghiChu": "Xếp theo phần thập phân đọc như số tự nhiên",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "ORDERING",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "0,5"
+          },
+          {
+            "id": "b",
+            "text": "0,45"
+          },
+          {
+            "id": "c",
+            "text": "0,6"
+          }
+        ]
+      },
+      "key": {
+        "order": [
+          "b",
+          "a",
+          "c"
+        ],
+        "misconceptions": {
+          "a,c,b": "SO-SANH-STP-THEO-DO-DAI"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-SX-2",
+    "kiNang": "T5.STP.SAP-XEP",
+    "baiKNTT": "Bài 11",
+    "muc": 2,
+    "deBai": "Xếp các số theo thứ tự từ bé đến lớn: 3,2; 3,15; 3,09",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_sap_xep",
+    "thamSo": {
+      "cacSo": [
+        "3,2",
+        "3,15",
+        "3,09"
+      ]
+    },
+    "dapAnDung": "3,09; 3,15; 3,2",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "3,2; 3,09; 3,15",
+        "ma": "SO-SANH-STP-THEO-DO-DAI",
+        "maKhac": [],
+        "ghiChu": "Xếp theo phần thập phân đọc như số tự nhiên",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "ORDERING",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "3,2"
+          },
+          {
+            "id": "b",
+            "text": "3,15"
+          },
+          {
+            "id": "c",
+            "text": "3,09"
+          }
+        ]
+      },
+      "key": {
+        "order": [
+          "c",
+          "b",
+          "a"
+        ],
+        "misconceptions": {
+          "a,c,b": "SO-SANH-STP-THEO-DO-DAI"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-SX-3",
+    "kiNang": "T5.STP.SAP-XEP",
+    "baiKNTT": "Bài 11",
+    "muc": 3,
+    "deBai": "Bốn bạn chạy 100 m hết: 1,08 phút; 1,8 phút; 1,75 phút; 1,5 phút. Xếp thời gian từ bé đến lớn.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_sap_xep",
+    "thamSo": {
+      "cacSo": [
+        "1,08",
+        "1,8",
+        "1,75",
+        "1,5"
+      ]
+    },
+    "dapAnDung": "1,08; 1,5; 1,75; 1,8",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "1,5; 1,08; 1,8; 1,75",
+        "ma": "SO-SANH-STP-THEO-DO-DAI",
+        "maKhac": [],
+        "ghiChu": "Xếp theo phần thập phân đọc như số tự nhiên",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "ORDERING",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "text": "1,08"
+          },
+          {
+            "id": "b",
+            "text": "1,8"
+          },
+          {
+            "id": "c",
+            "text": "1,75"
+          },
+          {
+            "id": "d",
+            "text": "1,5"
+          }
+        ]
+      },
+      "key": {
+        "order": [
+          "a",
+          "d",
+          "c",
+          "b"
+        ],
+        "misconceptions": {
+          "d,a,b,c": "SO-SANH-STP-THEO-DO-DAI"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-SD-1",
+    "kiNang": "T5.STP.SO-DO",
+    "baiKNTT": "Bài 12",
+    "muc": 1,
+    "deBai": "Viết số thập phân thích hợp: 3 m 5 cm = … m",
+    "donVi": "m",
+    "ghiChu": "",
+    "dang": "so_do_ra_stp",
+    "thamSo": {
+      "lon": 3,
+      "donViLon": "m",
+      "nho": 5,
+      "donViNho": "cm"
+    },
+    "dapAnDung": "3,05",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "3,5",
+        "ma": "DOI-DON-VI-SAI-HE-SO",
+        "maKhac": [],
+        "ghiChu": "Viết liền \"3,5\" mà không xét cm là phần mấy của m",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "3,05"
+        ],
+        "misconceptions": {
+          "3.5": "DOI-DON-VI-SAI-HE-SO"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-SD-2",
+    "kiNang": "T5.STP.SO-DO",
+    "baiKNTT": "Bài 12",
+    "muc": 2,
+    "deBai": "Viết số thập phân thích hợp: 4 kg 25 g = … kg",
+    "donVi": "kg",
+    "ghiChu": "",
+    "dang": "so_do_ra_stp",
+    "thamSo": {
+      "lon": 4,
+      "donViLon": "kg",
+      "nho": 25,
+      "donViNho": "g"
+    },
+    "dapAnDung": "4,025",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "4,25",
+        "ma": "DOI-DON-VI-SAI-HE-SO",
+        "maKhac": [],
+        "ghiChu": "Viết liền \"4,25\" mà không xét g là phần mấy của kg",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "4,025"
+        ],
+        "misconceptions": {
+          "4.25": "DOI-DON-VI-SAI-HE-SO"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-SD-3",
+    "kiNang": "T5.STP.SO-DO",
+    "baiKNTT": "Bài 12",
+    "muc": 3,
+    "deBai": "Một gói bánh nặng 450 g. Viết khối lượng gói bánh dưới dạng số thập phân với đơn vị ki-lô-gam.",
+    "donVi": "kg",
+    "ghiChu": "",
+    "dang": "doi_don_vi",
+    "thamSo": {
+      "giaTri": "450",
+      "tu": "g",
+      "sang": "kg"
+    },
+    "dapAnDung": "0,45",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "4,5",
+        "ma": "DOI-DON-VI-SAI-HE-SO",
+        "maKhac": [],
+        "ghiChu": "Đếm thiếu một bậc trong bảng đơn vị",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "0,045",
+        "ma": "DOI-DON-VI-SAI-HE-SO",
+        "maKhac": [],
+        "ghiChu": "Đếm thừa một bậc trong bảng đơn vị",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "0,45"
+        ],
+        "misconceptions": {
+          "4.5": "DOI-DON-VI-SAI-HE-SO",
+          "0.045": "DOI-DON-VI-SAI-HE-SO"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-LT-1",
+    "kiNang": "T5.STP.LAM-TRON",
+    "baiKNTT": "Bài 13",
+    "muc": 1,
+    "deBai": "Làm tròn số 3,46 đến hàng phần mười.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_lam_tron",
+    "thamSo": {
+      "x": "3,46",
+      "chuSo": 1
+    },
+    "dapAnDung": "3,5",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "3,4",
+        "ma": "LAM-TRON-CAT-BO",
+        "maKhac": [],
+        "ghiChu": "Bỏ bớt chữ số phía sau, không xét chữ số liền sau",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "3",
+        "ma": "STP-LAM-TRON-SAI-HANG",
+        "maKhac": [],
+        "ghiChu": "Làm tròn tới hàng cao hơn hàng đề yêu cầu",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "3,5"
+        ],
+        "misconceptions": {
+          "3.4": "LAM-TRON-CAT-BO"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-LT-2",
+    "kiNang": "T5.STP.LAM-TRON",
+    "baiKNTT": "Bài 13",
+    "muc": 2,
+    "deBai": "Làm tròn số 12,58 đến số tự nhiên gần nhất.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_lam_tron",
+    "thamSo": {
+      "x": "12,58",
+      "chuSo": 0
+    },
+    "dapAnDung": "13",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "12",
+        "ma": "LAM-TRON-CAT-BO",
+        "maKhac": [],
+        "ghiChu": "Bỏ bớt chữ số phía sau, không xét chữ số liền sau",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "12,6",
+        "ma": "STP-LAM-TRON-SAI-HANG",
+        "maKhac": [],
+        "ghiChu": "Làm tròn tới hàng thấp hơn hàng đề yêu cầu",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "13"
+        ],
+        "misconceptions": {
+          "12": "LAM-TRON-CAT-BO"
+        }
+      }
+    }
+  },
+  {
+    "id": "STP-LT-3",
+    "kiNang": "T5.STP.LAM-TRON",
+    "baiKNTT": "Bài 13",
+    "muc": 3,
+    "deBai": "Quãng đường từ nhà Lan đến trường dài 5,678 km. Làm tròn số đó đến hàng phần trăm.",
+    "donVi": "km",
+    "ghiChu": "",
+    "dang": "stp_lam_tron",
+    "thamSo": {
+      "x": "5,678",
+      "chuSo": 2
+    },
+    "dapAnDung": "5,68",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "5,67",
+        "ma": "LAM-TRON-CAT-BO",
+        "maKhac": [],
+        "ghiChu": "Bỏ bớt chữ số phía sau, không xét chữ số liền sau",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "5,7",
+        "ma": "STP-LAM-TRON-SAI-HANG",
+        "maKhac": [],
+        "ghiChu": "Làm tròn tới hàng cao hơn hàng đề yêu cầu",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "5,68"
+        ],
+        "misconceptions": {
+          "5.67": "LAM-TRON-CAT-BO"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-CT-1",
+    "kiNang": "T5.STPPT.CONG-TRU",
+    "baiKNTT": "Bài 19",
+    "muc": 1,
+    "deBai": "Đặt tính rồi tính: 3,5 + 1,25",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_cong_tru",
+    "thamSo": {
+      "x": "3,5",
+      "y": "1,25",
+      "phep": "+"
+    },
+    "dapAnDung": "4,75",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "1,6",
+        "ma": "STP-KHONG-THANG-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Đặt thẳng chữ số cuối (không thẳng dấu phẩy) rồi tính",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "4,75"
+        ],
+        "misconceptions": {
+          "1.6": "STP-KHONG-THANG-DAU-PHAY"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-CT-2",
+    "kiNang": "T5.STPPT.CONG-TRU",
+    "baiKNTT": "Bài 19",
+    "muc": 2,
+    "deBai": "Đặt tính rồi tính: 15 + 2,7",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_cong_tru",
+    "thamSo": {
+      "x": "15",
+      "y": "2,7",
+      "phep": "+"
+    },
+    "dapAnDung": "17,7",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "4,2",
+        "ma": "STP-KHONG-THANG-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Đặt thẳng chữ số cuối (không thẳng dấu phẩy) rồi tính",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "17,7"
+        ],
+        "misconceptions": {
+          "4.2": "STP-KHONG-THANG-DAU-PHAY"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-CT-3",
+    "kiNang": "T5.STPPT.CONG-TRU",
+    "baiKNTT": "Bài 20",
+    "muc": 3,
+    "deBai": "Đặt tính rồi tính: 7,25 − 2,5",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_cong_tru",
+    "thamSo": {
+      "x": "7,25",
+      "y": "2,5",
+      "phep": "-"
+    },
+    "dapAnDung": "4,75",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "7",
+        "ma": "STP-KHONG-THANG-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Đặt thẳng chữ số cuối (không thẳng dấu phẩy) rồi tính",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "4,75"
+        ],
+        "misconceptions": {
+          "7": "STP-KHONG-THANG-DAU-PHAY"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-N-1",
+    "kiNang": "T5.STPPT.NHAN",
+    "baiKNTT": "Bài 21",
+    "muc": 1,
+    "deBai": "Tính: 1,2 × 3",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_nhan",
+    "thamSo": {
+      "x": "1,2",
+      "y": "3"
+    },
+    "dapAnDung": "3,6",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "36",
+        "ma": "STP-NHAN-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Chỉ tách số chữ số thập phân của một thừa số (ít hơn)",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "3,6"
+        ],
+        "misconceptions": {
+          "36": "STP-NHAN-SAI-DAU-PHAY"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-N-2",
+    "kiNang": "T5.STPPT.NHAN",
+    "baiKNTT": "Bài 21",
+    "muc": 2,
+    "deBai": "Tính: 4,6 × 1,5",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_nhan",
+    "thamSo": {
+      "x": "4,6",
+      "y": "1,5"
+    },
+    "dapAnDung": "6,9",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "69",
+        "ma": "STP-NHAN-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Chỉ tách số chữ số thập phân của một thừa số (nhiều hơn)",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "6,9"
+        ],
+        "misconceptions": {
+          "69": "STP-NHAN-SAI-DAU-PHAY"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-N-3",
+    "kiNang": "T5.STPPT.NHAN",
+    "baiKNTT": "Bài 21",
+    "muc": 3,
+    "deBai": "Tính: 2,5 × 0,12",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_nhan",
+    "thamSo": {
+      "x": "2,5",
+      "y": "0,12"
+    },
+    "dapAnDung": "0,3",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "3",
+        "ma": "STP-NHAN-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Chỉ tách số chữ số thập phân của một thừa số (nhiều hơn)",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "30",
+        "ma": "STP-NHAN-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Chỉ tách số chữ số thập phân của một thừa số (ít hơn)",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "0,3"
+        ],
+        "misconceptions": {
+          "3": "STP-NHAN-SAI-DAU-PHAY",
+          "30": "STP-NHAN-SAI-DAU-PHAY"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-C-1",
+    "kiNang": "T5.STPPT.CHIA",
+    "baiKNTT": "Bài 22",
+    "muc": 1,
+    "deBai": "Tính: 4,5 : 0,5",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_chia",
+    "thamSo": {
+      "x": "4,5",
+      "y": "0,5"
+    },
+    "dapAnDung": "9",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,9",
+        "ma": "STP-CHIA-QUEN-DOI-PHAY",
+        "maKhac": [
+          "STP-THUONG-SAI-DAU-PHAY"
+        ],
+        "ghiChu": "Bỏ dấu phẩy ở số chia nhưng không dời dấu phẩy ở số bị chia",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "90",
+        "ma": "STP-THUONG-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Thương đúng chữ số nhưng dấu phẩy lệch (gấp 10 lần)",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "9"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "STPPT-C-2",
+    "kiNang": "T5.STPPT.CHIA",
+    "baiKNTT": "Bài 22",
+    "muc": 2,
+    "deBai": "Tính: 7,2 : 2,4",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_chia",
+    "thamSo": {
+      "x": "7,2",
+      "y": "2,4"
+    },
+    "dapAnDung": "3",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,3",
+        "ma": "STP-CHIA-QUEN-DOI-PHAY",
+        "maKhac": [
+          "STP-THUONG-SAI-DAU-PHAY"
+        ],
+        "ghiChu": "Bỏ dấu phẩy ở số chia nhưng không dời dấu phẩy ở số bị chia",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "30",
+        "ma": "STP-THUONG-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Thương đúng chữ số nhưng dấu phẩy lệch (gấp 10 lần)",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "3"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "STPPT-C-3",
+    "kiNang": "T5.STPPT.CHIA",
+    "baiKNTT": "Bài 22",
+    "muc": 3,
+    "deBai": "Tính: 6 : 0,25",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_chia",
+    "thamSo": {
+      "x": "6",
+      "y": "0,25"
+    },
+    "dapAnDung": "24",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,24",
+        "ma": "STP-CHIA-QUEN-DOI-PHAY",
+        "maKhac": [],
+        "ghiChu": "Bỏ dấu phẩy ở số chia nhưng không dời dấu phẩy ở số bị chia",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "240",
+        "ma": "STP-THUONG-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Thương đúng chữ số nhưng dấu phẩy lệch (gấp 10 lần)",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "2,4",
+        "ma": "STP-THUONG-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Thương đúng chữ số nhưng dấu phẩy lệch (kém 10 lần)",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "24"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "STPPT-10-1",
+    "kiNang": "T5.STPPT.NHAM-10",
+    "baiKNTT": "Bài 23",
+    "muc": 1,
+    "deBai": "Tính nhẩm: 2,5 × 10",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_nhan_chia_10",
+    "thamSo": {
+      "x": "2,5",
+      "k": 1,
+      "phep": "x"
+    },
+    "dapAnDung": "25",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "2,50",
+        "ma": "NHAN-10-THEM-0-STP",
+        "maKhac": [],
+        "ghiChu": "Viết thêm 1 chữ số 0 vào cuối thay vì dời dấu phẩy",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "25"
+        ],
+        "misconceptions": {
+          "2.5": "NHAN-10-THEM-0-STP"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-10-2",
+    "kiNang": "T5.STPPT.NHAM-10",
+    "baiKNTT": "Bài 23",
+    "muc": 2,
+    "deBai": "Tính nhẩm: 0,72 × 100",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_nhan_chia_10",
+    "thamSo": {
+      "x": "0,72",
+      "k": 2,
+      "phep": "x"
+    },
+    "dapAnDung": "72",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,7200",
+        "ma": "NHAN-10-THEM-0-STP",
+        "maKhac": [],
+        "ghiChu": "Viết thêm 2 chữ số 0 vào cuối thay vì dời dấu phẩy",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "72"
+        ],
+        "misconceptions": {
+          "0.72": "NHAN-10-THEM-0-STP"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-10-3",
+    "kiNang": "T5.STPPT.NHAM-10",
+    "baiKNTT": "Bài 23",
+    "muc": 3,
+    "deBai": "Tính nhẩm: 34,5 : 100",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "stp_nhan_chia_10",
+    "thamSo": {
+      "x": "34,5",
+      "k": 2,
+      "phep": ":"
+    },
+    "dapAnDung": "0,345",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "3450",
+        "ma": "STP-THUONG-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Dời dấu phẩy sang phải (sai chiều)",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "0,0345",
+        "ma": "STP-THUONG-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Dời dấu phẩy sang trái thừa một chữ số",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "3,45",
+        "ma": "STP-THUONG-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Dời dấu phẩy sang trái thiếu một chữ số",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "0,345"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "STPPT-TC-1",
+    "kiNang": "T5.STPPT.TINH-CHAT",
+    "baiKNTT": "Bài 19",
+    "muc": 1,
+    "deBai": "Tính bằng cách thuận tiện: 2,75 + 4,6 + 7,25",
+    "donVi": "",
+    "ghiChu": "App đoán sai ở từng bước, kể cả bước đầu, theo cả cách tính lần lượt và cách nhóm thuận tiện",
+    "dang": "bieu_thuc",
+    "thamSo": {
+      "bieuThuc": "2,75 + 4,6 + 7,25",
+      "thuanTien": "(2,75 + 7,25) + 4,6"
+    },
+    "dapAnDung": "14,6",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "10,46",
+        "ma": "STP-KHONG-THANG-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Bước 1 (tính lần lượt): đặt 2,75 + 4,6 thẳng chữ số cuối",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "13,7",
+        "ma": "STP-TACH-PHAN-NGUYEN",
+        "maKhac": [],
+        "ghiChu": "Bước 1 (nhóm thuận tiện): 2,75 + 7,25: tính riêng phần nguyên và phần thập phân, ra 9,100",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "5,6",
+        "ma": "STP-KHONG-THANG-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Bước 2 (nhóm thuận tiện): đặt 10 + 4,6 thẳng chữ số cuối",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "14,6"
+        ],
+        "misconceptions": {
+          "10.46": "STP-KHONG-THANG-DAU-PHAY",
+          "5.6": "STP-KHONG-THANG-DAU-PHAY"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-TC-2",
+    "kiNang": "T5.STPPT.TINH-CHAT",
+    "baiKNTT": "Bài 21",
+    "muc": 2,
+    "deBai": "Tính bằng cách thuận tiện: 4,7 × 2,5 + 4,7 × 7,5",
+    "donVi": "",
+    "ghiChu": "App đoán sai ở từng bước, kể cả bước đầu, theo cả cách tính lần lượt và cách nhóm thuận tiện",
+    "dang": "bieu_thuc",
+    "thamSo": {
+      "bieuThuc": "4,7 × 2,5 + 4,7 × 7,5",
+      "thuanTien": "4,7 × (2,5 + 7,5)"
+    },
+    "dapAnDung": "47",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "42,77",
+        "ma": "STP-TACH-PHAN-NGUYEN",
+        "maKhac": [],
+        "ghiChu": "Bước 1 (nhóm thuận tiện): 2,5 + 7,5: tính riêng phần nguyên và phần thập phân, ra 9,10",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "152,75",
+        "ma": "STP-NHAN-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Bước 1 (tính lần lượt): 4,7 × 2,5: chỉ tách chữ số thập phân của một thừa số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "40,7",
+        "ma": "STP-TACH-PHAN-NGUYEN",
+        "maKhac": [],
+        "ghiChu": "Bước 2 (nhóm thuận tiện): 4,7 × 10: tính riêng phần nguyên và phần thập phân, ra 40,70",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "364,25",
+        "ma": "STP-NHAN-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Bước 2 (tính lần lượt): 4,7 × 7,5: chỉ tách chữ số thập phân của một thừa số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "4,7",
+        "ma": "NHAN-10-THEM-0-STP",
+        "maKhac": [],
+        "ghiChu": "Bước 2 (nhóm thuận tiện): 4,7 × 10: viết thêm chữ số 0 thay vì dời dấu phẩy",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "46,1",
+        "ma": "STP-TACH-PHAN-NGUYEN",
+        "maKhac": [],
+        "ghiChu": "Bước 3 (tính lần lượt): 11,75 + 35,25: tính riêng phần nguyên và phần thập phân, ra 46,100",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "47"
+        ],
+        "misconceptions": {
+          "152.75": "STP-NHAN-SAI-DAU-PHAY",
+          "364.25": "STP-NHAN-SAI-DAU-PHAY",
+          "4.7": "NHAN-10-THEM-0-STP"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-TC-3",
+    "kiNang": "T5.STPPT.TINH-CHAT",
+    "baiKNTT": "Bài 21",
+    "muc": 3,
+    "deBai": "Tính bằng cách thuận tiện: 1,25 × 3,6 × 8",
+    "donVi": "",
+    "ghiChu": "App đoán sai ở từng bước, kể cả bước đầu, theo cả cách tính lần lượt và cách nhóm thuận tiện",
+    "dang": "bieu_thuc",
+    "thamSo": {
+      "bieuThuc": "1,25 × 3,6 × 8",
+      "thuanTien": "(1,25 × 8) × 3,6"
+    },
+    "dapAnDung": "36",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "29,52",
+        "ma": "STP-TACH-PHAN-NGUYEN",
+        "maKhac": [],
+        "ghiChu": "Bước 1 (nhóm thuận tiện): 1,25 × 8: tính riêng phần nguyên và phần thập phân, ra 8,200",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "360",
+        "ma": "STP-NHAN-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Bước 1 (tính lần lượt): 1,25 × 3,6: chỉ tách chữ số thập phân của một thừa số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "3600",
+        "ma": "STP-NHAN-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Bước 1 (tính lần lượt): 1,25 × 3,6: chỉ tách chữ số thập phân của một thừa số",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "32,4",
+        "ma": "STP-TACH-PHAN-NGUYEN",
+        "maKhac": [],
+        "ghiChu": "Bước 2 (tính lần lượt): 4,5 × 8: tính riêng phần nguyên và phần thập phân, ra 32,40",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "30,6",
+        "ma": "STP-TACH-PHAN-NGUYEN",
+        "maKhac": [],
+        "ghiChu": "Bước 2 (nhóm thuận tiện): 10 × 3,6: tính riêng phần nguyên và phần thập phân, ra 30,60",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "3,6",
+        "ma": "NHAN-10-THEM-0-STP",
+        "maKhac": [],
+        "ghiChu": "Bước 2 (nhóm thuận tiện): 3,6 × 10: viết thêm chữ số 0 thay vì dời dấu phẩy",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "36"
+        ],
+        "misconceptions": {
+          "360": "STP-NHAN-SAI-DAU-PHAY",
+          "3600": "STP-NHAN-SAI-DAU-PHAY",
+          "3.6": "NHAN-10-THEM-0-STP"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-GT-1",
+    "kiNang": "T5.STPPT.GIAI-TOAN",
+    "baiKNTT": "Bài 24",
+    "muc": 1,
+    "deBai": "Can thứ nhất có 2,75 l dầu, can thứ hai có 1,5 l dầu. Cả hai can có bao nhiêu lít dầu?",
+    "donVi": "l",
+    "ghiChu": "",
+    "dang": "stp_cong_tru",
+    "thamSo": {
+      "x": "2,75",
+      "y": "1,5",
+      "phep": "+"
+    },
+    "dapAnDung": "4,25",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "2,9",
+        "ma": "STP-KHONG-THANG-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Đặt thẳng chữ số cuối (không thẳng dấu phẩy) rồi tính",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "4,25"
+        ],
+        "misconceptions": {
+          "2.9": "STP-KHONG-THANG-DAU-PHAY"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-GT-2",
+    "kiNang": "T5.STPPT.GIAI-TOAN",
+    "baiKNTT": "Bài 24",
+    "muc": 2,
+    "deBai": "1 m thanh sắt nặng 2,4 kg. Hỏi 0,5 m thanh sắt đó nặng bao nhiêu ki-lô-gam?",
+    "donVi": "kg",
+    "ghiChu": "",
+    "dang": "stp_nhan",
+    "thamSo": {
+      "x": "2,4",
+      "y": "0,5"
+    },
+    "dapAnDung": "1,2",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "12",
+        "ma": "STP-NHAN-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Chỉ tách số chữ số thập phân của một thừa số (nhiều hơn)",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "1,2"
+        ],
+        "misconceptions": {
+          "12": "STP-NHAN-SAI-DAU-PHAY"
+        }
+      }
+    }
+  },
+  {
+    "id": "STPPT-GT-3",
+    "kiNang": "T5.STPPT.GIAI-TOAN",
+    "baiKNTT": "Bài 24",
+    "muc": 3,
+    "deBai": "Có 9 l nước mía rót đều vào các chai, mỗi chai 0,75 l. Rót được bao nhiêu chai?",
+    "donVi": "chai",
+    "ghiChu": "",
+    "dang": "stp_chia",
+    "thamSo": {
+      "x": "9",
+      "y": "0,75"
+    },
+    "dapAnDung": "12",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,12",
+        "ma": "STP-CHIA-QUEN-DOI-PHAY",
+        "maKhac": [],
+        "ghiChu": "Bỏ dấu phẩy ở số chia nhưng không dời dấu phẩy ở số bị chia",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "120",
+        "ma": "STP-THUONG-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Thương đúng chữ số nhưng dấu phẩy lệch (gấp 10 lần)",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "1,2",
+        "ma": "STP-THUONG-SAI-DAU-PHAY",
+        "maKhac": [],
+        "ghiChu": "Thương đúng chữ số nhưng dấu phẩy lệch (kém 10 lần)",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "12"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-NB-1",
+    "kiNang": "T5.TSPT.NHAN-BIET",
+    "baiKNTT": "Bài 36",
+    "muc": 1,
+    "deBai": "Viết tỉ số của 3 và 4.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ti_so",
+    "thamSo": {
+      "a": 3,
+      "b": 4
+    },
+    "dapAnDung": "3/4",
+    "cachVietDungKhac": [
+      "0,75"
+    ],
+    "saiDuDoan": [
+      {
+        "dapAn": "4/3",
+        "ma": "TI-SO-DAO-THU-TU",
+        "maKhac": [],
+        "ghiChu": "Viết tỉ số ngược thứ tự",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "3/4",
+          "0,75"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-NB-2",
+    "kiNang": "T5.TSPT.NHAN-BIET",
+    "baiKNTT": "Bài 36",
+    "muc": 2,
+    "deBai": "Lớp 5B có 12 bạn nam và 15 bạn nữ. Viết tỉ số của số bạn nữ và số bạn nam.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ti_so",
+    "thamSo": {
+      "a": 15,
+      "b": 12
+    },
+    "dapAnDung": "15/12",
+    "cachVietDungKhac": [
+      "5/4",
+      "1,25"
+    ],
+    "saiDuDoan": [
+      {
+        "dapAn": "12/15",
+        "ma": "TI-SO-DAO-THU-TU",
+        "maKhac": [],
+        "ghiChu": "Viết tỉ số ngược thứ tự",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "15/12",
+          "5/4",
+          "1,25"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-NB-3",
+    "kiNang": "T5.TSPT.NHAN-BIET",
+    "baiKNTT": "Bài 36",
+    "muc": 3,
+    "deBai": "Trong hộp có 5 viên bi xanh và 3 viên bi đỏ. Viết tỉ số của số bi xanh và số bi trong hộp.",
+    "donVi": "",
+    "ghiChu": "Phải tính tổng số bi (8) trước",
+    "dang": "ti_so",
+    "thamSo": {
+      "a": 5,
+      "b": 8
+    },
+    "dapAnDung": "5/8",
+    "cachVietDungKhac": [
+      "0,625"
+    ],
+    "saiDuDoan": [
+      {
+        "dapAn": "8/5",
+        "ma": "TI-SO-DAO-THU-TU",
+        "maKhac": [],
+        "ghiChu": "Viết tỉ số ngược thứ tự",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "5/8",
+          "0,625"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-BD-1",
+    "kiNang": "T5.TSPT.TI-LE-BAN-DO",
+    "baiKNTT": "Bài 37",
+    "muc": 1,
+    "deBai": "Bản đồ tỉ lệ 1 : 500. Đoạn thẳng 4 cm trên bản đồ ứng với độ dài thật bao nhiêu mét?",
+    "donVi": "m",
+    "ghiChu": "",
+    "dang": "ti_le_ban_do",
+    "thamSo": {
+      "tiLe": 500,
+      "doDaiCm": "4",
+      "sang": "m"
+    },
+    "dapAnDung": "20",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "2000",
+        "ma": "TI-LE-BD-QUEN-DOI-DV",
+        "maKhac": [],
+        "ghiChu": "Nhân với tỉ lệ nhưng quên đổi từ xăng-ti-mét",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "200",
+        "ma": "TI-LE-BD-QUEN-DOI-DV",
+        "maKhac": [],
+        "ghiChu": "Đổi đơn vị thiếu một bậc",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "2",
+        "ma": "TI-LE-BD-QUEN-DOI-DV",
+        "maKhac": [],
+        "ghiChu": "Đổi đơn vị thừa một bậc",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "20"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-BD-2",
+    "kiNang": "T5.TSPT.TI-LE-BAN-DO",
+    "baiKNTT": "Bài 37",
+    "muc": 2,
+    "deBai": "Bản đồ tỉ lệ 1 : 1 000 000. Quãng đường dài 5 cm trên bản đồ. Độ dài thật là bao nhiêu ki-lô-mét?",
+    "donVi": "km",
+    "ghiChu": "",
+    "dang": "ti_le_ban_do",
+    "thamSo": {
+      "tiLe": 1000000,
+      "doDaiCm": "5",
+      "sang": "km"
+    },
+    "dapAnDung": "50",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "5000000",
+        "ma": "TI-LE-BD-QUEN-DOI-DV",
+        "maKhac": [],
+        "ghiChu": "Nhân với tỉ lệ nhưng quên đổi từ xăng-ti-mét",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "500",
+        "ma": "TI-LE-BD-QUEN-DOI-DV",
+        "maKhac": [],
+        "ghiChu": "Đổi đơn vị thiếu một bậc",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "5",
+        "ma": "TI-LE-BD-QUEN-DOI-DV",
+        "maKhac": [],
+        "ghiChu": "Đổi đơn vị thừa một bậc",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "50"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-BD-3",
+    "kiNang": "T5.TSPT.TI-LE-BAN-DO",
+    "baiKNTT": "Bài 37",
+    "muc": 3,
+    "deBai": "Bản đồ tỉ lệ 1 : 100 000. Đoạn đường trên bản đồ dài 2,5 cm. Độ dài thật là bao nhiêu ki-lô-mét?",
+    "donVi": "km",
+    "ghiChu": "",
+    "dang": "ti_le_ban_do",
+    "thamSo": {
+      "tiLe": 100000,
+      "doDaiCm": "2,5",
+      "sang": "km"
+    },
+    "dapAnDung": "2,5",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "250000",
+        "ma": "TI-LE-BD-QUEN-DOI-DV",
+        "maKhac": [],
+        "ghiChu": "Nhân với tỉ lệ nhưng quên đổi từ xăng-ti-mét",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "25",
+        "ma": "TI-LE-BD-QUEN-DOI-DV",
+        "maKhac": [],
+        "ghiChu": "Đổi đơn vị thiếu một bậc",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "0,25",
+        "ma": "TI-LE-BD-QUEN-DOI-DV",
+        "maKhac": [],
+        "ghiChu": "Đổi đơn vị thừa một bậc",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "2,5"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-THT-1",
+    "kiNang": "T5.TSPT.TONG-HIEU-TI",
+    "baiKNTT": "Bài 38",
+    "muc": 1,
+    "deBai": "Tổng của hai số là 60. Tỉ số của số bé và số lớn là 2/3. Tìm số bé.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "tong_ti",
+    "thamSo": {
+      "tong": 60,
+      "m": 2,
+      "n": 3,
+      "hoi": "be"
+    },
+    "dapAnDung": "24",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "36",
+        "ma": "TI-SO-DAO-THU-TU",
+        "maKhac": [],
+        "ghiChu": "Gán nhầm kết quả cho số kia",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "40",
+        "ma": "TONG-TI-QUEN-TONG-PHAN",
+        "maKhac": [],
+        "ghiChu": "Chia tổng cho số phần của số kia, không cộng số phần",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "120",
+        "ma": "TONG-TI-QUEN-TONG-PHAN",
+        "maKhac": [],
+        "ghiChu": "Dùng hiệu số phần thay cho tổng số phần",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "24"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-THT-2",
+    "kiNang": "T5.TSPT.TONG-HIEU-TI",
+    "baiKNTT": "Bài 39",
+    "muc": 2,
+    "deBai": "Hiệu của hai số là 20. Tỉ số của số bé và số lớn là 2/3. Tìm số lớn.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "hieu_ti",
+    "thamSo": {
+      "hieu": 20,
+      "m": 2,
+      "n": 3,
+      "hoi": "lon"
+    },
+    "dapAnDung": "60",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "40",
+        "ma": "TI-SO-DAO-THU-TU",
+        "maKhac": [],
+        "ghiChu": "Gán nhầm kết quả cho số kia",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "12",
+        "ma": "TONG-TI-QUEN-TONG-PHAN",
+        "maKhac": [],
+        "ghiChu": "Dùng tổng số phần thay cho hiệu số phần",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "60"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-THT-3",
+    "kiNang": "T5.TSPT.TONG-HIEU-TI",
+    "baiKNTT": "Bài 38",
+    "muc": 3,
+    "deBai": "Hai lớp thu được 120 kg giấy vụn. Số giấy lớp 5A bằng 3/5 số giấy lớp 5B. Hỏi lớp 5B thu được bao nhiêu ki-lô-gam?",
+    "donVi": "kg",
+    "ghiChu": "",
+    "dang": "tong_ti",
+    "thamSo": {
+      "tong": 120,
+      "m": 3,
+      "n": 5,
+      "hoi": "lon"
+    },
+    "dapAnDung": "75",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "45",
+        "ma": "TI-SO-DAO-THU-TU",
+        "maKhac": [],
+        "ghiChu": "Gán nhầm kết quả cho số kia",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "200",
+        "ma": "TONG-TI-QUEN-TONG-PHAN",
+        "maKhac": [],
+        "ghiChu": "Chia tổng cho số phần của số kia, không cộng số phần",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "300",
+        "ma": "TONG-TI-QUEN-TONG-PHAN",
+        "maKhac": [],
+        "ghiChu": "Dùng hiệu số phần thay cho tổng số phần",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "75"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-PT-1",
+    "kiNang": "T5.TSPT.TINH-TI-SO-PT",
+    "baiKNTT": "Bài 40",
+    "muc": 1,
+    "deBai": "Tìm tỉ số phần trăm của 15 và 60.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ti_so_pt",
+    "thamSo": {
+      "a": "15",
+      "b": "60"
+    },
+    "dapAnDung": "25%",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,25",
+        "ma": "PHAN-TRAM-QUEN-NHAN-100",
+        "maKhac": [],
+        "ghiChu": "Tìm thương nhưng quên nhân với 100",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "400%",
+        "ma": "PT-KHAC-CO-SO",
+        "maKhac": [],
+        "ghiChu": "Lấy ngược thương (nhầm số được coi là 100%)",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "25%"
+        ],
+        "misconceptions": {
+          "0.25": "PHAN-TRAM-QUEN-NHAN-100"
+        }
+      }
+    }
+  },
+  {
+    "id": "TS-PT-2",
+    "kiNang": "T5.TSPT.TINH-TI-SO-PT",
+    "baiKNTT": "Bài 40",
+    "muc": 2,
+    "deBai": "Tìm tỉ số phần trăm của 18 và 24.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ti_so_pt",
+    "thamSo": {
+      "a": "18",
+      "b": "24"
+    },
+    "dapAnDung": "75%",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,75",
+        "ma": "PHAN-TRAM-QUEN-NHAN-100",
+        "maKhac": [],
+        "ghiChu": "Tìm thương nhưng quên nhân với 100",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "75%"
+        ],
+        "misconceptions": {
+          "0.75": "PHAN-TRAM-QUEN-NHAN-100"
+        }
+      }
+    }
+  },
+  {
+    "id": "TS-PT-3",
+    "kiNang": "T5.TSPT.TINH-TI-SO-PT",
+    "baiKNTT": "Bài 40",
+    "muc": 3,
+    "deBai": "Lớp 5C có 40 bạn, 14 bạn được khen thưởng. Số bạn được khen thưởng chiếm bao nhiêu phần trăm số bạn cả lớp?",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ti_so_pt",
+    "thamSo": {
+      "a": "14",
+      "b": "40"
+    },
+    "dapAnDung": "35%",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,35",
+        "ma": "PHAN-TRAM-QUEN-NHAN-100",
+        "maKhac": [],
+        "ghiChu": "Tìm thương nhưng quên nhân với 100",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "35%"
+        ],
+        "misconceptions": {
+          "0.35": "PHAN-TRAM-QUEN-NHAN-100"
+        }
+      }
+    }
+  },
+  {
+    "id": "TS-GT-1",
+    "kiNang": "T5.TSPT.GIA-TRI-PT",
+    "baiKNTT": "Bài 41",
+    "muc": 1,
+    "deBai": "Tìm 20% của 150.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "pt_cua_mot_so",
+    "thamSo": {
+      "n": "150",
+      "p": "20",
+      "kieu": "cua"
+    },
+    "dapAnDung": "30",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "170",
+        "ma": "PHAN-TRAM-CONG-THANG",
+        "maKhac": [],
+        "ghiChu": "Cộng thẳng 20 vào 150",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "130",
+        "ma": "PHAN-TRAM-CONG-THANG",
+        "maKhac": [],
+        "ghiChu": "Trừ thẳng 20 khỏi 150",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "30"
+        ],
+        "misconceptions": {
+          "130": "PHAN-TRAM-CONG-THANG",
+          "170": "PHAN-TRAM-CONG-THANG"
+        }
+      }
+    }
+  },
+  {
+    "id": "TS-GT-2",
+    "kiNang": "T5.TSPT.GIA-TRI-PT",
+    "baiKNTT": "Bài 41",
+    "muc": 2,
+    "deBai": "Một vườn có 80 cây, trong đó 15% là cây cam. Vườn có bao nhiêu cây cam?",
+    "donVi": "cây",
+    "ghiChu": "",
+    "dang": "pt_cua_mot_so",
+    "thamSo": {
+      "n": "80",
+      "p": "15",
+      "kieu": "cua"
+    },
+    "dapAnDung": "12",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "95",
+        "ma": "PHAN-TRAM-CONG-THANG",
+        "maKhac": [],
+        "ghiChu": "Cộng thẳng 15 vào 80",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "65",
+        "ma": "PHAN-TRAM-CONG-THANG",
+        "maKhac": [],
+        "ghiChu": "Trừ thẳng 15 khỏi 80",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "12"
+        ],
+        "misconceptions": {
+          "65": "PHAN-TRAM-CONG-THANG",
+          "95": "PHAN-TRAM-CONG-THANG"
+        }
+      }
+    }
+  },
+  {
+    "id": "TS-GT-3",
+    "kiNang": "T5.TSPT.GIA-TRI-PT",
+    "baiKNTT": "Bài 41",
+    "muc": 3,
+    "deBai": "Một chiếc cặp giá 200 000 đồng. Cửa hàng giảm giá 10%, tuần sau lại tăng 10% so với giá đã giảm. Giá chiếc cặp lúc sau là bao nhiêu đồng?",
+    "donVi": "đồng",
+    "ghiChu": "",
+    "dang": "pt_hai_lan",
+    "thamSo": {
+      "n": "200000",
+      "p": "10",
+      "thuTu": "giam-tang"
+    },
+    "dapAnDung": "198000",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "200000",
+        "ma": "PT-KHAC-CO-SO",
+        "maKhac": [],
+        "ghiChu": "Nghĩ giảm rồi tăng cùng một số phần trăm thì về số cũ",
+        "trangThai": "de-xuat"
+      },
+      {
+        "dapAn": "18000",
+        "ma": "PT-CHI-TIM-PHAN-TANG-GIAM",
+        "maKhac": [],
+        "ghiChu": "Lần thứ hai chỉ tìm phần tăng/giảm, quên tính ra số mới",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "198000"
+        ],
+        "misconceptions": {}
+      }
+    }
+  },
+  {
+    "id": "TS-MT-1",
+    "kiNang": "T5.TSPT.MAY-TINH",
+    "baiKNTT": "Bài 42",
+    "muc": 1,
+    "deBai": "Dùng máy tính cầm tay, tìm tỉ số phần trăm của 45 và 120.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "ti_so_pt",
+    "thamSo": {
+      "a": "45",
+      "b": "120"
+    },
+    "dapAnDung": "37,5%",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "0,375",
+        "ma": "PHAN-TRAM-QUEN-NHAN-100",
+        "maKhac": [],
+        "ghiChu": "Tìm thương nhưng quên nhân với 100",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "37,5%"
+        ],
+        "misconceptions": {
+          "0.375": "PHAN-TRAM-QUEN-NHAN-100"
+        }
+      }
+    }
+  },
+  {
+    "id": "TS-MT-2",
+    "kiNang": "T5.TSPT.MAY-TINH",
+    "baiKNTT": "Bài 43",
+    "muc": 2,
+    "deBai": "Dùng máy tính cầm tay, tìm 12% của 2 500.",
+    "donVi": "",
+    "ghiChu": "",
+    "dang": "pt_cua_mot_so",
+    "thamSo": {
+      "n": "2500",
+      "p": "12",
+      "kieu": "cua"
+    },
+    "dapAnDung": "300",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "2512",
+        "ma": "PHAN-TRAM-CONG-THANG",
+        "maKhac": [],
+        "ghiChu": "Cộng thẳng 12 vào 2500",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "2488",
+        "ma": "PHAN-TRAM-CONG-THANG",
+        "maKhac": [],
+        "ghiChu": "Trừ thẳng 12 khỏi 2500",
+        "trangThai": "co-san"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "300"
+        ],
+        "misconceptions": {
+          "2488": "PHAN-TRAM-CONG-THANG",
+          "2512": "PHAN-TRAM-CONG-THANG"
+        }
+      }
+    }
+  },
+  {
+    "id": "TS-MT-3",
+    "kiNang": "T5.TSPT.MAY-TINH",
+    "baiKNTT": "Bài 43",
+    "muc": 3,
+    "deBai": "Một trường có 1 250 học sinh. Năm nay số học sinh tăng 8%. Dùng máy tính cầm tay, tính số học sinh năm nay.",
+    "donVi": "học sinh",
+    "ghiChu": "",
+    "dang": "pt_cua_mot_so",
+    "thamSo": {
+      "n": "1250",
+      "p": "8",
+      "kieu": "tang"
+    },
+    "dapAnDung": "1350",
+    "cachVietDungKhac": [],
+    "saiDuDoan": [
+      {
+        "dapAn": "1258",
+        "ma": "PHAN-TRAM-CONG-THANG",
+        "maKhac": [],
+        "ghiChu": "Cộng thẳng 8 vào 1250",
+        "trangThai": "co-san"
+      },
+      {
+        "dapAn": "100",
+        "ma": "PT-CHI-TIM-PHAN-TANG-GIAM",
+        "maKhac": [],
+        "ghiChu": "Chỉ tìm phần tăng/giảm, quên tính số sau khi tăng/giảm",
+        "trangThai": "de-xuat"
+      }
+    ],
+    "openEdu": {
+      "type": "SHORT_ANSWER",
+      "payload": {},
+      "key": {
+        "accepted": [
+          "1350"
+        ],
+        "misconceptions": {
+          "1258": "PHAN-TRAM-CONG-THANG"
+        }
+      }
+    }
+  }
+]

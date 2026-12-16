@@ -1,0 +1,139 @@
+{
+ "goiY": [
+  {
+   "ma": "CONG-TU-CONG-MAU",
+   "en": "To add fractions, make the denominators the same. Then add only the numerators and keep the denominator!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "KHONG-QUY-DONG",
+   "en": "If the denominators are different, find a common denominator first. Then compare, add or subtract!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "QUY-DONG-CHI-NHAN-MAU",
+   "en": "If you multiply the denominator by a number, multiply the numerator by the same number!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "CONG-CUNG-SO-TU-MAU",
+   "en": "A fraction stays the same only when you MULTIPLY or DIVIDE the numerator and denominator by the same number!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PS-MAU-LON-HON-LON-HON",
+   "en": "When you cut a cake into more pieces, each piece is smaller!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "RUT-GON-CHUA-TOI-GIAN",
+   "en": "After you simplify, check: can the numerator and denominator still be divided by the same number?",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "CHIA-PS-KHONG-DAO",
+   "en": "To divide by a fraction, multiply by the reciprocal of the SECOND fraction!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "SO-SANH-STP-THEO-DO-DAI",
+   "en": "Compare place by place from left to right: tenths first, then hundredths!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-KHONG-THANG-DAU-PHAY",
+   "en": "Line up the decimal points before you calculate!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-NHAN-SAI-DAU-PHAY",
+   "en": "Count all the decimal places in both factors. The product has that many decimal places!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "NHAN-10-THEM-0-STP",
+   "en": "To multiply by 10 or 100, move the decimal point 1 or 2 places to the right!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "DOI-DON-VI-SAI-HE-SO",
+   "en": "Write the unit table again and remember how many times bigger each unit is than the next one!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PHAN-TRAM-CONG-THANG",
+   "en": "To find 20% of 150, divide 150 by 100, then multiply by 20!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PHAN-TRAM-QUEN-NHAN-100",
+   "en": "Find the quotient, then multiply by 100 and write the % sign!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TONG-HIEU-NHAM-SO",
+   "en": "(Sum + difference) ÷ 2 is the GREATER number. (Sum − difference) ÷ 2 is the SMALLER number. Check that they add up to the sum!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "GIA-TRI-CHU-SO-NHAM-HANG",
+   "en": "A digit's value depends on its place. Count the places carefully!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "LAM-TRON-CAT-BO",
+   "en": "Look at the digit just to the right: 5 or more, round up!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "HON-SO-DOI-SAI",
+   "en": "Multiply the whole number by the denominator, then add the numerator. Keep the denominator!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-CHIA-QUEN-DOI-PHAY",
+   "en": "If you move the decimal point in the divisor, move it the same number of places in the dividend!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-THUONG-SAI-DAU-PHAY",
+   "en": "Estimate the quotient first. To divide by 10, move the decimal point to the LEFT!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-LAM-TRON-SAI-HANG",
+   "en": "Underline the place you are rounding to first. Then look at the digit just to the right!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TI-SO-DAO-THU-TU",
+   "en": "The ratio of a to b: write a first (on top), then b (below)!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TONG-TI-QUEN-TONG-PHAN",
+   "en": "Draw a bar model and count the parts: add the parts for a sum problem, subtract them for a difference problem!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "TI-LE-BD-QUEN-DOI-DV",
+   "en": "Multiply by the scale to get centimeters first. Then change to meters or kilometers!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "STP-TACH-PHAN-NGUYEN",
+   "en": "100 hundredths make 1 whole! When the decimal part makes a whole, carry it to the ones place.",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PT-KHAC-CO-SO",
+   "en": "The number you compare with is 100%. After each increase or decrease, the new number is the new 100%!",
+   "trangThai": "cho-duyet"
+  },
+  {
+   "ma": "PT-CHI-TIM-PHAN-TANG-GIAM",
+   "en": "After you find the increase (or decrease), add it to (or subtract it from) the starting number!",
+   "trangThai": "cho-duyet"
+  }
+ ]
+}
