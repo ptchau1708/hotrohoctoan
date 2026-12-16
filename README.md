@@ -1,4 +1,4 @@
-# Hỗ trợ học toán — bộ quy tắc sai, file mẫu nạp, thiết kế cơ sở dữ liệu
+# Hỗ trợ học toán — app web, bộ quy tắc sai, file mẫu nạp, thiết kế cơ sở dữ liệu
 
 App giúp học sinh lớp 5 (SGK Kết nối tri thức) tìm và lấp lỗ hổng kiến thức Toán; cắm vào OPEN-EDU.
 Thư mục này là phần lõi đã viết và kiểm thử. **Ngày 13/12/2026 đã cài schema `hotrotoan` và dữ liệu khởi tạo lên OPEN-LMS-V2** (dữ liệu khớp từng dòng với bản gốc). Migration song ngữ (`20261213…`) cũng đã cài cùng ngày (dữ liệu khớp từng dòng); nội dung tiếng Anh vẫn chờ giáo viên duyệt.
@@ -7,6 +7,8 @@ Thư mục này là phần lõi đã viết và kiểm thử. **Ngày 13/12/2026
 
 | Thư mục | Nội dung |
 | --- | --- |
+| `src/` | App web (React 18 + Vite + TypeScript). Hiện có **bài khởi động (sàng lọc)**, bản chạy thử: chấm ngay trên máy, chưa nối OPEN-EDU, kết quả lưu trên máy |
+| `src/ui/` | Giao diện chép từ `@openedu/ui` (OPEN-LMS): token màu "Trời quê", nút nổi khối, thẻ, nút loa, âm thanh, phông Nunito/Baloo 2 (SIL OFL) |
 | `engine/` | Bộ quy tắc sai (TypeScript, chạy trên Deno/Edge Function, Node 22+, trình duyệt) |
 | `engine/quy-tac-sai.ts` | 26 dạng bài (có biểu thức nhiều bước – tính thuận tiện, đoán sai ở từng bước), 27 quy tắc: giải đúng, đoán đáp án sai, chẩn đoán câu trả lời, xuất sang OPEN-EDU |
 | `engine/ma-sai-lam.ts` | 27 mã sai lầm: 17 mã có sẵn trên OPEN-EDU (chép nguyên văn) + 10 mã đề xuất |
@@ -20,18 +22,34 @@ Thư mục này là phần lõi đã viết và kiểm thử. **Ngày 13/12/2026
 | `sql/20261209000100_hotrotoan_seed.sql` | Dữ liệu khởi tạo: 75 bài KNTT, 27 mã, 7 nhà toán học, 72 câu (chờ duyệt) |
 | `sql/20261216000000_hotrotoan_view_openedu.sql` | 5 view chỉ đọc `hotrotoan.openedu_*` trên `v2.skills`, `v2.misconceptions`, `v2.classes`, `v2.class_members`, `v2.profiles` (đã cài 16/12/2026) |
 | `sql/test/` | Giả lập OPEN-EDU (có RLS như OPEN-LMS-V2) + kiểm thử quyền; chạy bằng PGlite hoặc PostgreSQL 16 |
-| `tests/` | 60 bài kiểm thử: bộ quy tắc, bộ nạp, chẩn đoán ngược |
+| `tests/` | 63 bài kiểm thử: bộ quy tắc, bộ nạp, chẩn đoán ngược, đọc to đề bài |
 | `data/song-ngu/` | Song ngữ Anh–Việt (chờ duyệt): 83 thuật ngữ đối chiếu sách Bennett và cộng sự (2012), đề tiếng Anh 72 câu, 27 gợi ý tiếng Anh |
 | `templates/Duyet-song-ngu.xlsx` | File để giáo viên Toán và tiếng Anh duyệt bản song ngữ |
 | `sql/20261213000000_hotrotoan_song_ngu.sql` | Migration song ngữ: bảng thuật ngữ, cột tiếng Anh, chế độ song ngữ (đã cài 13/12/2026) |
 | `tai-lieu/` | Bản Word của tài liệu kế hoạch |
 | `tools/` | Script dựng lại file Excel, câu sàng lọc, dữ liệu khởi tạo, dữ liệu song ngữ |
 
+## Chạy app
+
+```
+npm install
+npm run dev        # mở http://localhost:5173
+npm run build      # bản dựng trong dist/ (đưa lên Vercel)
+```
+
+Bài khởi động: học sinh chọn một chủ đề (Phân số, Số thập phân, Các phép tính với số thập phân, Tỉ số – tỉ số phần trăm) hoặc cả 4.
+App bắt đầu từ các kĩ năng "đỉnh" của chủ đề, dò ngược xuống tiên quyết theo `engine/chan-doan-nguoc.ts`,
+tối đa 15 câu mỗi lần, lần sau làm tiếp. Học sinh không thấy đúng/sai từng câu (đây là bài chẩn đoán);
+cuối bài có mục "Dành cho thầy/cô" ghi lỗ hổng gốc, mã sai lầm, kĩ năng lớp 4 nên kiểm tra thêm và từng câu trả lời.
+
+**Bản chạy thử chưa an toàn để dùng với học sinh thật**: đáp án nằm trong mã trang. Khi nối OPEN-EDU, việc chấm và
+chẩn đoán chuyển sang Edge Function (cùng các hàm trong `engine/`), kết quả ghi vào `hotrotoan.sessions`, `attempts`, `skill_states`.
+
 ## Chạy kiểm thử
 
 ```
 npm install
-npm test                                                     # 60 bài
+npm test                                                     # 63 bài
 npm run test:sql                                             # migration + kiểm thử quyền, không cần cài PostgreSQL (PGlite)
 PGHOST=... PGUSER=postgres sh sql/test/chay-thu.sh           # cách cũ: cần PostgreSQL 16 trống
 ```

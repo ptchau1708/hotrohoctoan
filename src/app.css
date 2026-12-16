@@ -1,0 +1,116 @@
+/* Hỗ trợ học toán — giao diện riêng của app (tiền tố ht-). Mọi màu lấy từ token OPEN-EDU (ui/tokens.css).
+   Như kid.css: không :has(), không container query, không flex gap (Chrome 109, Safari 14). */
+html, body, #root { height: 100%; margin: 0; }
+body { background: var(--k-bg); }
+
+.ht-app { min-height: 100%; padding-bottom: env(safe-area-inset-bottom); }
+.ht-dau {
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 720px; margin: 0 auto; padding: 14px 16px 0;
+}
+.ht-dau__ten { font-family: var(--f-kid-display); font-weight: 800; font-size: 20px; color: var(--k-sky-deep); }
+.ht-nhan {
+  font-size: 13px; font-weight: 700; color: var(--k-ink); background: var(--k-sun-soft);
+  border-radius: 999px; padding: 4px 12px;
+}
+.ht-than { max-width: 720px; margin: 0 auto; padding: 12px 16px 32px; }
+.ht-trang > * + * { margin-top: 16px; }
+
+/* Lời chào */
+.ht-chao { display: flex; align-items: flex-start; justify-content: space-between; }
+.ht-chao > :first-child { margin-right: 12px; }
+.ht-chao__loi { margin: 8px 0 0; }
+.ht-tieude { margin-top: 24px !important; }
+
+/* Bài cũ */
+.ht-baicu__ten { font-weight: 800; font-size: 20px; margin: 0; }
+.ht-baicu .k-small { margin: 4px 0 12px; }
+
+/* Lưới chủ đề */
+.ht-luoi { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 12px; gap: 12px; }
+@media (max-width: 380px) { .ht-luoi { grid-template-columns: 1fr; } }
+.ht-chude { min-height: 96px; display: flex; align-items: center; }
+.ht-chude__ten { font-family: var(--f-kid-display); font-weight: 700; font-size: 21px; line-height: 1.2; }
+.ht-chu-y { text-align: center; }
+
+/* Tiến độ */
+.ht-tiendo > .k-small { display: block; margin-bottom: 6px; }
+
+/* Câu hỏi */
+.ht-cau { padding: 20px; }
+.ht-cau__dau { display: flex; align-items: flex-start; justify-content: space-between; }
+.ht-cau__dau > :first-child { margin-right: 12px; flex: 1 1 auto; }
+.ht-cau__dau .k-speak { flex: none; }
+.ht-de { font-size: calc(22px * var(--k-scale)); font-weight: 700; line-height: 1.7; margin: 0; }
+
+/* Phân số chồng tử/mẫu */
+.ht-hs { display: inline-flex; align-items: center; vertical-align: middle; white-space: nowrap; }
+.ht-hs__nguyen { margin-right: 3px; }
+.ht-ps { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.15; margin: 0 2px; font-size: 0.92em; }
+.ht-ps__tu { padding: 0 4px; }
+.ht-ps__mau { padding: 0 4px; border-top: 2px solid currentColor; }
+
+/* Ô số + bàn phím */
+.ht-nhap { margin-top: 18px; }
+.ht-nhap__dong { display: flex; align-items: center; justify-content: center; }
+.ht-nhap__o {
+  width: 100%; max-width: 260px; min-height: 64px; text-align: center;
+  font: 800 30px var(--f-kid-display); color: var(--k-ink);
+  background: var(--k-sky-soft); border: 3px solid var(--k-line); border-radius: var(--k-radius-sm); padding: 4px 12px;
+}
+.ht-nhap__o:focus { border-color: var(--k-sky); }
+.ht-nhap__donvi { margin-left: 10px; font-weight: 800; font-size: 22px; }
+.ht-phim { display: grid; grid-template-columns: repeat(3, 1fr); grid-gap: 10px; gap: 10px; max-width: 340px; margin: 16px auto 0; }
+.ht-phim__nut {
+  min-height: var(--k-touch); border: 0; border-bottom: 4px solid var(--k-press); border-radius: var(--k-radius-sm);
+  background: var(--k-card); box-shadow: inset 0 0 0 2px var(--k-line); color: var(--k-ink);
+  font: 800 24px var(--f-kid-display); cursor: pointer; touch-action: manipulation;
+}
+.ht-phim__nut:active { transform: translateY(2px); border-bottom-width: 2px; margin-bottom: 2px; }
+.ht-phim__nut--phu { background: var(--k-bg-2); }
+.ht-phim__nut--rong { grid-column: span 2; font-size: 19px; }
+.ht-goiy { text-align: center; margin: 10px 0 0; }
+
+/* Dấu so sánh */
+.ht-dauss { display: flex; justify-content: center; margin-top: 18px; }
+.ht-dauss__nut {
+  width: 84px; height: 84px; margin: 0 8px; border: 0; border-bottom: 5px solid var(--k-press); border-radius: var(--k-radius);
+  background: var(--k-card); box-shadow: inset 0 0 0 3px var(--k-line); color: var(--k-ink);
+  font: 800 40px var(--f-kid-display); cursor: pointer; touch-action: manipulation;
+}
+.ht-dauss__nut.is-chon { background: var(--k-sky); color: var(--k-on-color); box-shadow: none; border-bottom-color: var(--k-press-deep); }
+
+/* Xếp thứ tự */
+.ht-xep { margin-top: 14px; }
+.ht-xep__hang { list-style: none; padding: 0; margin: 12px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; }
+.ht-xep__cho { display: flex; align-items: center; margin: 4px 0; }
+.ht-xep__trong {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 76px; height: var(--k-touch);
+  border: 3px dashed var(--k-line); border-radius: var(--k-radius-sm); color: var(--k-sub); font-weight: 700;
+}
+.ht-xep__be { margin: 0 6px; font-weight: 800; font-size: 22px; color: var(--k-sub); }
+.ht-xep__kho { display: flex; flex-wrap: wrap; justify-content: center; }
+.ht-the {
+  min-width: 76px; min-height: var(--k-touch); margin: 6px; padding: 0 14px; border: 0; border-bottom: 4px solid var(--k-press);
+  border-radius: var(--k-radius-sm); background: var(--k-sun-soft); box-shadow: inset 0 0 0 2px var(--k-sun); color: var(--k-ink);
+  font: 800 22px var(--f-kid-display); cursor: pointer; touch-action: manipulation;
+}
+.ht-the--da { margin: 0; background: var(--k-sea-soft); box-shadow: inset 0 0 0 2px var(--k-sea); }
+
+.ht-nhaclai { margin: 16px 0 0; padding: 12px 14px; border-radius: var(--k-radius-sm); background: var(--k-try-soft); color: var(--k-ink); }
+
+.ht-hang-nut { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.ht-hang-nut > * { margin-top: 8px; }
+
+/* Kết quả cho thầy/cô */
+.ht-xong p { margin: 10px 0 4px; }
+.ht-gv { background: var(--k-card); border-radius: var(--k-radius); box-shadow: var(--k-shadow); padding: 4px 18px; font-family: var(--f-pro); font-size: 15px; }
+.ht-gv summary { min-height: var(--k-touch); display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+.ht-gv__than { padding-bottom: 16px; }
+.ht-gv h3 { font-family: var(--f-pro); font-size: 16px; margin: 18px 0 6px; }
+.ht-ds { margin: 0; padding-left: 20px; }
+.ht-ds li { margin: 6px 0; }
+.ht-ma { font-family: var(--f-mono); font-size: 12px; color: var(--k-sub); }
+.ht-bang-cuon { overflow-x: auto; }
+.ht-bang { border-collapse: collapse; width: 100%; font-size: 14px; }
+.ht-bang th, .ht-bang td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--k-line); }

@@ -3,13 +3,24 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.app.json && vite build",
+    "preview": "vite preview",
     "test": "node --experimental-strip-types --test tests/*.test.ts",
-    "typecheck": "tsc -p .",
-    "test:sql": "node sql/test/chay-thu-pglite.mjs"
+    "test:sql": "node sql/test/chay-thu-pglite.mjs",
+    "typecheck": "tsc -p . && tsc -p tsconfig.app.json"
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.6.3",
     "@types/node": "^22",
-    "typescript": "^5"
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5",
+    "vite": "^6.4.6"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   }
 }

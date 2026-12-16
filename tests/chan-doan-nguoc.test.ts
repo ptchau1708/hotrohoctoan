@@ -9,7 +9,7 @@ import { giaiDung, duDoanSai, chanDoan } from '../engine/quy-tac-sai.ts';
 import { MA_SAI_LAM } from '../engine/ma-sai-lam.ts';
 import {
   type DoThiKiNang, type TrangThaiChanDoan, type KetLuan,
-  batDauChanDoan, cauTiepTheo, ghiTraLoi, tongKet, phienMoi, dungDoThi, CAI_DAT_MAC_DINH,
+  batDauChanDoan, cauTiepTheo, ghiTraLoi, tongKet, phienMoi, dungDoThi, kiNangDinh, CAI_DAT_MAC_DINH,
 } from '../engine/chan-doan-nguoc.ts';
 
 const docJson = (f: string) => JSON.parse(readFileSync(new URL(f, import.meta.url), 'utf8'));
@@ -173,4 +173,14 @@ test('kĩ năng đã biết từ trước không bị hỏi lại; mục tiêu c
   const tk = tongKet(tt, DT);
   assert.deepEqual(tk.mucTieuChuaCoCau, ['T5.DL.VAN-TOC']);
   assert.deepEqual(tk.loHongGoc.map((l) => l.kiNang), ['T5.STPPT.CHIA']);
+});
+
+/* ---------- 6. Kĩ năng đỉnh của chủ đề (điểm bắt đầu của bài khởi động) ---------- */
+test('kĩ năng đỉnh của 4 chủ đề lớp 5', () => {
+  const chuDe = (tienTo: string) => KN_CO_CAU.filter((k) => k.startsWith(tienTo + '.'));
+  assert.deepEqual(kiNangDinh(DT, chuDe('T5.PS')).sort(), ['T5.PS.CONG-KHAC-MAU', 'T5.PS.GIAI-TOAN', 'T5.PS.RUT-GON', 'T5.PS.THAP-PHAN-HON-SO']);
+  assert.deepEqual(kiNangDinh(DT, chuDe('T5.STP')).sort(), ['T5.STP.LAM-TRON', 'T5.STP.SAP-XEP', 'T5.STP.SO-DO']);
+  assert.deepEqual(kiNangDinh(DT, chuDe('T5.STPPT')).sort(), ['T5.STPPT.GIAI-TOAN', 'T5.STPPT.NHAM-10', 'T5.STPPT.TINH-CHAT']);
+  assert.deepEqual(kiNangDinh(DT, chuDe('T5.TSPT')).sort(), ['T5.TSPT.MAY-TINH', 'T5.TSPT.TI-LE-BAN-DO', 'T5.TSPT.TONG-HIEU-TI']);
+  assert.ok(!kiNangDinh(DT, KN_CO_CAU).includes('T5.STP.CAU-TAO'), 'cả 24: kĩ năng nền không là đỉnh');
 });

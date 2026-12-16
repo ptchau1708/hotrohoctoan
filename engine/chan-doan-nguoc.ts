@@ -214,3 +214,22 @@ export function dungDoThi(input: {
   for (const m of input.maSaiLam) kiNangCuaMa[m.ma] = m.kiNangGoc || m.kiNang;
   return { tienQuyet: input.tienQuyet, cau, kiNangCuaMa };
 }
+
+/**
+ * Kĩ năng "đỉnh" của một nhóm (thường là một chủ đề): kĩ năng có câu hỏi và không là tiên quyết
+ * (trực tiếp hay gián tiếp) của kĩ năng nào khác trong nhóm. Bắt đầu chẩn đoán ngược từ đây, giữ thứ tự đầu vào.
+ */
+export function kiNangDinh(dt: DoThiKiNang, nhom: readonly string[]): string[] {
+  const trong = new Set(nhom.filter((k) => coCau(dt, k)));
+  const duoi = new Set<string>();
+  const di = (k: string, da: Set<string>) => {
+    for (const t of dt.tienQuyet[k] ?? []) {
+      if (da.has(t)) continue;
+      da.add(t);
+      if (trong.has(t)) duoi.add(t);
+      di(t, da);
+    }
+  };
+  for (const k of trong) di(k, new Set());
+  return [...trong].filter((k) => !duoi.has(k));
+}
