@@ -47,6 +47,8 @@ chẩn đoán chuyển sang Edge Function (cùng các hàm trong `engine/`), k�
 
 ## Đưa lên Vercel
 
+Đang chạy tại **https://hotrohoctoan.vercel.app** (dự án Vercel `hotrohoctoan`, nhóm CHAUphan, tạo 16/12/2026).
+
 `vercel.json` đã ghi sẵn cách dựng (`npm ci`, `npm run build`, thư mục `dist`) và header bảo mật
 (CSP chỉ cho trang nói chuyện với chính nó và Supabase OPEN-LMS-V2; tệp trong `/assets` được lưu đệm lâu dài).
 
