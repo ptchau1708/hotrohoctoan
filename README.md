@@ -45,6 +45,18 @@ cuối bài có mục "Dành cho thầy/cô" ghi lỗ hổng gốc, mã sai lầ
 **Bản chạy thử chưa an toàn để dùng với học sinh thật**: đáp án nằm trong mã trang. Khi nối OPEN-EDU, việc chấm và
 chẩn đoán chuyển sang Edge Function (cùng các hàm trong `engine/`), kết quả ghi vào `hotrotoan.sessions`, `attempts`, `skill_states`.
 
+## Đưa lên Vercel
+
+`vercel.json` đã ghi sẵn cách dựng (`npm ci`, `npm run build`, thư mục `dist`) và header bảo mật
+(CSP chỉ cho trang nói chuyện với chính nó và Supabase OPEN-LMS-V2; tệp trong `/assets` được lưu đệm lâu dài).
+
+1. Vào vercel.com → **Add New… → Project** → **Import** kho GitHub `ptchau1708/hotrohoctoan`.
+2. Để nguyên mọi ô (Vercel đọc `vercel.json`), không cần biến môi trường → **Deploy**.
+3. Từ đó mỗi lần `git push` lên `main`, Vercel tự dựng lại.
+
+Khi app được mở bên trong OPEN-EDU (LTI, khung iframe), thêm địa chỉ OPEN-EDU vào `frame-ancestors` trong `vercel.json`.
+Khi gọi Edge Function, thêm địa chỉ Vercel của app vào `CORS_ORIGINS` của Supabase.
+
 ## Chạy kiểm thử
 
 ```
